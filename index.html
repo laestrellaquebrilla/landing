@@ -1,0 +1,230 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Estrella que Brilla</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Cuentos sencillos sobre cosas grandes. Libros para descubrir la fe, para niños de 3 a 6 años y para quien se los lee.">
+<link rel="icon" href="img/favicon.png">
+<style>
+/* Letras autoalojadas (sin Google): Mali, letra de marca; Cardo, voz adulta y citas. Licencia OFL. */
+@font-face { font-family: 'Cardo'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/cardo-400-italic.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Cardo'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/cardo-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Mali'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/mali-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Mali'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/mali-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* Una sola columna centrada, como una página del cuento: azul noche y bandas color papel que se alternan */
+:root {
+  --azul: #162D46;
+  --dorado: #F5B639;
+  --papel: #FAF7F0;
+  --tinta-suave: #E8E2D4;
+  --blanco: #FFFFFF;
+  /* Letra de marca: Mali (decisión 28-nov-2026). Regular para texto, Bold para títulos. */
+  --letra-marca: 'Mali', 'Comic Sans MS', system-ui, sans-serif;
+  /* Voz adulta y citas: Cardo (validada 27-nov-2026) */
+  --letra-adulto: 'Cardo', Georgia, serif;
+  color-scheme: dark;
+}
+/* La identidad es la misma en tema claro y oscuro: se repiten los mismos valores a propósito */
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --azul: #162D46; --dorado: #F5B639; --papel: #FAF7F0; color-scheme: dark } }
+:root[data-theme="dark"], :root[data-theme="light"] { --azul: #162D46; --dorado: #F5B639; --papel: #FAF7F0; color-scheme: dark }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--azul); color: var(--papel); font-family: var(--letra-marca); font-size: 1.15rem; line-height: 1.5; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--dorado); }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--dorado); outline-offset: 3px; }
+h1, h2 { font-weight: 700; margin: 0; text-wrap: balance; line-height: 1.15; }
+p { margin: 0; }
+
+.banda { padding-block: 4.5rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.banda--papel { background: var(--papel); color: var(--azul); }
+.columna { max-width: 1040px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1.6rem; }
+.columna--estrecha { max-width: 640px; }
+
+/* Portada */
+.portada { padding-top: 3.5rem; }
+.logo { width: 180px; }
+.lema { color: var(--dorado); font-size: 1.25rem; }
+h1 { font-size: clamp(2.1rem, 5.2vw, 3.5rem); max-width: 18ch; }
+.entrada { font-size: 1.3rem; max-width: 36ch; color: var(--tinta-suave); }
+.entrada strong { color: var(--papel); font-weight: 400; border-bottom: 2px solid var(--dorado); }
+.en-camino { color: var(--dorado); font-size: 1.5rem; }
+.boton { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.7rem 2rem; border-radius: 999px; border: 0; background: var(--dorado); color: var(--azul); font: inherit; font-size: 1.3rem; text-decoration: none; cursor: pointer; transition: transform .2s ease; }
+.boton:hover { transform: translateY(-2px); }
+.libro { width: min(560px, 100%); border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,.35); margin-top: 1rem; }
+
+/* Escenas */
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+.escenas { list-style: none; margin: 0.5rem 0 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+.escenas figure { margin: 0; display: flex; flex-direction: column; gap: 0.7rem; }
+.escenas img { border-radius: 14px; width: 100%; }
+.escenas figcaption { font-size: 1.2rem; }
+.sigue { font-size: 1.3rem; }
+
+/* Cómo son */
+.rasgos { list-style: none; margin: 0.5rem 0 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+.rasgos li { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 0 0.5rem; }
+.estrellita { width: 34px; height: 34px; color: var(--dorado); }
+.rasgos h3 { margin: 0; font-weight: 700; font-size: 1.45rem; color: var(--dorado); }
+.rasgos p { color: var(--tinta-suave); font-size: 1.15rem; }
+.rasgos .adulto { font-family: var(--letra-adulto); font-size: 1.08rem; }
+.ficha { font-size: 1.1rem; color: var(--tinta-suave); border-top: 1px dashed rgba(245,182,57,.5); padding-top: 1.4rem; }
+
+/* Autora */
+.autora p { font-size: 1.25rem; }
+
+/* Aviso */
+.aviso { max-width: 540px; margin: 0 auto; background: var(--papel); color: var(--azul); border-radius: 28px; padding: 2.4rem 1.6rem; display: flex; flex-direction: column; gap: 1.1rem; }
+.aviso h2, .aviso > p { text-align: center; }
+.aviso form { display: flex; flex-direction: column; gap: 1rem; }
+.campo { display: flex; flex-direction: column; gap: 0.3rem; font-size: 1.1rem; }
+.campo input { min-height: 48px; border: 2px solid var(--azul); border-radius: 12px; padding: 0.5rem 0.9rem; font: inherit; background: var(--blanco); color: var(--azul); }
+.permiso { display: flex; gap: 0.6rem; align-items: flex-start; font-family: var(--letra-adulto); font-size: 0.98rem; line-height: 1.4; }
+.permiso input { width: 22px; height: 22px; margin-top: 2px; flex-shrink: 0; accent-color: var(--azul); }
+.permiso a { color: var(--azul); }
+.aviso .boton { background: var(--azul); color: var(--papel); }
+.aviso .boton[disabled] { opacity: .6; cursor: wait; }
+.mensaje { text-align: center; font-size: 1.15rem; }
+.mensaje--error { color: #9B2C1F; }
+
+footer { padding-block: 2rem 3rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); text-align: center; display: flex; flex-direction: column; gap: 0.4rem; align-items: center; }
+footer p { font-size: 1rem; color: var(--tinta-suave); }
+footer .marca { color: var(--dorado); font-size: 1.15rem; }
+
+@media (max-width: 720px) {
+  .escenas, .rasgos { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
+  .banda { padding-block: 3.5rem; }
+}
+@media (prefers-reduced-motion: reduce) { .boton { transition: none; } .boton:hover { transform: none; } }
+</style>
+</head><body>
+
+<main>
+  <section class="banda portada">
+    <div class="columna">
+      <img class="logo" src="img/logo.png" alt="La Estrella que Brilla" width="320" height="320">
+      <p class="lema">Cuentos sencillos sobre cosas grandes</p>
+      <h1>¿Qué pasa cuando parece que no pasa nada de nada?</h1>
+      <p class="entrada">Así empieza <strong>Las tres montañas hermanas</strong>, nuestro primer cuento. Un libro para descubrir la fe, para niños de 3 a 6 años y para quien se lo lee.</p>
+      <p class="en-camino">El primer cuento ya está en camino.</p>
+      <a class="boton" href="#aviso">Quiero que la estrella me avise</a>
+      <img class="libro" src="img/portada.jpg" alt="Portada de Las tres montañas hermanas: tres montañas verdes en acuarela bajo un sol dorado, sobre fondo azul" width="900" height="900">
+    </div>
+  </section>
+
+  <section class="banda banda--papel">
+    <div class="columna">
+      <h2>Un cuento que también se mira</h2>
+      <p class="columna--estrecha">La escena no cambia de sitio: es la historia la que va creciendo sobre ella. Por eso los más pequeños pueden seguir el cuento solo mirando.</p>
+      <ul class="escenas">
+        <li><figure>
+          <img src="img/escena-1.jpg" alt="Las tres montañas, todavía vacías, bajo el sol" width="900" height="900" loading="lazy">
+          <figcaption>Érase una vez tres montañas hermanas.</figcaption>
+        </figure></li>
+        <li><figure>
+          <img src="img/escena-2.jpg" alt="En la primera montaña se alza un castillo y en la segunda crecen flores y árboles" width="900" height="900" loading="lazy">
+          <figcaption>Una se llena de torres; otra, de flores.</figcaption>
+        </figure></li>
+        <li><figure>
+          <img src="img/escena-3.jpg" alt="Las dos primeras montañas llenas de vida y la tercera, vacía, con cara preocupada" width="900" height="900" loading="lazy">
+          <figcaption>Y la tercera… espera.</figcaption>
+        </figure></li>
+      </ul>
+      <p class="sigue">Lo que pasa después lo descubriréis pasando las páginas.</p>
+    </div>
+  </section>
+
+  <section class="banda">
+    <div class="columna">
+      <h2>Así son nuestros cuentos</h2>
+      <ul class="rasgos">
+        <li>
+          <svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.4 6.1 6.3.6-4.8 4.2 1.5 6.3L12 16.3l-5.4 3.4 1.5-6.3-4.8-4.2 6.3-.6z"/></svg>
+          <h3>Para cualquier niño</h3>
+          <p>Una historia sencilla que se entiende y se disfruta por sí sola.</p>
+        </li>
+        <li>
+          <svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.4 6.1 6.3.6-4.8 4.2 1.5 6.3L12 16.3l-5.4 3.4 1.5-6.3-4.8-4.2 6.3-.6z"/></svg>
+          <h3>Con una verdad grande</h3>
+          <p>Detrás de cada cuento hay una verdad de fe, para quien quiera descubrirla.</p>
+        </li>
+        <li>
+          <svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.4 6.1 6.3.6-4.8 4.2 1.5 6.3L12 16.3l-5.4 3.4 1.5-6.3-4.8-4.2 6.3-.6z"/></svg>
+          <h3>Para quien acompaña</h3>
+          <p class="adulto">Al final, una página para el adulto: una reflexión de fe, sin sermón ni moraleja.</p>
+        </li>
+      </ul>
+      <p class="ficha">18 × 18 cm · espiral azul · material lavable, pensado para manos pequeñas</p>
+    </div>
+  </section>
+
+  <section class="banda banda--papel autora">
+    <div class="columna columna--estrecha">
+      <h2>Hechos a mano, en casa</h2>
+      <p>Cada cuento lo escribe y lo dibuja a mano Paula García Mora, madre de dos niños pequeños. Nacen de las preguntas que surgen en casa y de una mirada cristiana de la vida, contadas con palabras que un niño entiende.</p>
+    </div>
+  </section>
+
+  <section class="banda" id="aviso">
+    <div class="aviso">
+      <h2>Que la estrella os avise</h2>
+      <p>Dejadnos vuestro correo. El día que llegue el cuento os escribiremos a vosotros antes de contarlo en ningún otro sitio.</p>
+      <form id="form-aviso" novalidate>
+        <label class="campo" for="nombre">Nombre
+          <input id="nombre" type="text" name="nombre" autocomplete="given-name">
+        </label>
+        <label class="campo" for="email">Correo electrónico
+          <input id="email" type="email" name="email" autocomplete="email" required>
+        </label>
+        <label class="permiso" for="permiso">
+          <input id="permiso" type="checkbox" name="permiso" required>
+          <span>Quiero recibir el aviso y las cartas de La Estrella que Brilla. Podéis darme de baja cuando queráis. He leído la <a href="#politica-privacidad">política de privacidad</a>.</span>
+        </label>
+        <button class="boton" type="submit" id="enviar">Avisadme</button>
+        <p class="mensaje" id="mensaje" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="marca">La Estrella que Brilla</p>
+  <p>Cuentos sencillos sobre cosas grandes · <a href="https://www.instagram.com/laestrellaquebrilla.editorial/">Instagram</a></p>
+</footer>
+
+<script>
+/* Datos del formulario de MailerLite (se rellenan cuando Paula cree el formulario). Mientras estén vacíos, la página funciona como vista previa. */
+/* Se activa cuando esté publicada la política de privacidad: cuenta '2096244', formulario '205408710353225134'. */
+var MAILERLITE = { cuenta: '', formulario: '' };
+
+(function () {
+  var form = document.getElementById('form-aviso');
+  var msg = document.getElementById('mensaje');
+  var btn = document.getElementById('enviar');
+  function decir(texto, error) { msg.textContent = texto; msg.className = 'mensaje' + (error ? ' mensaje--error' : ''); }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = form.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisad el correo: parece que le falta algo.', true); form.email.focus(); return; }
+    if (!form.permiso.checked) { decir('Marcad la casilla para que podamos escribiros.', true); return; }
+
+    var gracias = '¡Gracias! Mirad vuestro correo: os hemos enviado un mensaje para confirmar la suscripción.';
+    if (!MAILERLITE.cuenta || !MAILERLITE.formulario) { decir('Muy pronto podréis dejarnos aquí vuestro correo. ¡Gracias por la paciencia!'); return; }
+
+    btn.disabled = true;
+    var datos = new FormData();
+    datos.append('fields[email]', email);
+    datos.append('fields[name]', form.nombre.value.trim());
+    datos.append('ml-submit', '1');
+    datos.append('anticsrf', 'true');
+    fetch('https://assets.mailerlite.com/jsonp/' + MAILERLITE.cuenta + '/forms/' + MAILERLITE.formulario + '/subscribe', { method: 'POST', body: datos })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (r && r.success) { form.reset(); decir(gracias); }
+        else { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); }
+      })
+      .catch(function () { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); })
+      .then(function () { btn.disabled = false; });
+  });
+})();
+</script>
+</body></html>
