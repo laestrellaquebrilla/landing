@@ -176,7 +176,7 @@ footer .marca { color: var(--dorado); font-size: 1.15rem; }
         </label>
         <label class="permiso" for="permiso">
           <input id="permiso" type="checkbox" name="permiso" required>
-          <span>Quiero recibir el aviso y las cartas de La Estrella que Brilla. Podéis darme de baja cuando queráis. He leído la <a href="#politica-privacidad">política de privacidad</a>.</span>
+          <span>Quiero recibir el aviso y las cartas de La Estrella que Brilla. Podéis darme de baja cuando queráis. He leído la <a href="legal.html#privacidad">política de privacidad</a>.</span>
         </label>
         <button class="boton" type="submit" id="enviar">Avisadme</button>
         <p class="mensaje" id="mensaje" role="status" aria-live="polite"></p>
@@ -187,13 +187,12 @@ footer .marca { color: var(--dorado); font-size: 1.15rem; }
 
 <footer>
   <p class="marca">La Estrella que Brilla</p>
-  <p>Cuentos sencillos sobre cosas grandes · <a href="https://www.instagram.com/laestrellaquebrilla.editorial/">Instagram</a></p>
+  <p>Cuentos sencillos sobre cosas grandes · <a href="https://www.instagram.com/laestrellaquebrilla.editorial/">Instagram</a> · <a href="legal.html">Aviso legal y privacidad</a></p>
 </footer>
 
 <script>
 /* Datos del formulario de MailerLite (se rellenan cuando Paula cree el formulario). Mientras estén vacíos, la página funciona como vista previa. */
-/* Se activa cuando esté publicada la política de privacidad: cuenta '2096244', formulario '205408710353225134'. */
-var MAILERLITE = { cuenta: '', formulario: '' };
+var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
 
 (function () {
   var form = document.getElementById('form-aviso');
@@ -208,7 +207,7 @@ var MAILERLITE = { cuenta: '', formulario: '' };
     if (!form.permiso.checked) { decir('Marcad la casilla para que podamos escribiros.', true); return; }
 
     var gracias = '¡Gracias! Mirad vuestro correo: os hemos enviado un mensaje para confirmar la suscripción.';
-    if (!MAILERLITE.cuenta || !MAILERLITE.formulario) { decir('Muy pronto podréis dejarnos aquí vuestro correo. ¡Gracias por la paciencia!'); return; }
+    if (!MAILERLITE.cuenta || !MAILERLITE.formulario) { decir('Vista previa: así se verá el mensaje. ' + gracias); return; }
 
     btn.disabled = true;
     var datos = new FormData();
