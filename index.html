@@ -13,9 +13,9 @@
 :root {
   --azul: #162D46;
   --dorado: #F5B639;
-  --papel: #FAF7F0;
-  --tinta-suave: #E8E2D4;
-  --blanco: #FFFFFF;
+  --papel: #F8F7F2;
+  --tinta-suave: #F8F7F2;
+  --blanco: #F8F7F2;
   /* Letra de marca: Mali (decisión 28-nov-2026). Regular para texto, Bold para títulos. */
   --letra-marca: 'Mali', 'Comic Sans MS', system-ui, sans-serif;
   /* Voz adulta y citas: Cardo (validada 27-nov-2026) */
@@ -23,13 +23,14 @@
   color-scheme: dark;
 }
 /* La identidad es la misma en tema claro y oscuro: se repiten los mismos valores a propósito */
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --azul: #162D46; --dorado: #F5B639; --papel: #FAF7F0; color-scheme: dark } }
-:root[data-theme="dark"], :root[data-theme="light"] { --azul: #162D46; --dorado: #F5B639; --papel: #FAF7F0; color-scheme: dark }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --azul: #162D46; --dorado: #F5B639; --papel: #F8F7F2; color-scheme: dark } }
+:root[data-theme="dark"], :root[data-theme="light"] { --azul: #162D46; --dorado: #F5B639; --papel: #F8F7F2; color-scheme: dark }
 
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--azul); color: var(--papel); font-family: var(--letra-marca); font-size: 1.15rem; line-height: 1.5; }
 img { max-width: 100%; height: auto; display: block; }
-a { color: var(--dorado); }
+a { color: var(--papel); text-decoration-color: var(--dorado); text-underline-offset: 3px; }
+.aviso a { color: var(--azul); }
 a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--dorado); outline-offset: 3px; }
 h1, h2 { font-weight: 700; margin: 0; text-wrap: balance; line-height: 1.15; }
 p { margin: 0; }
@@ -42,11 +43,11 @@ p { margin: 0; }
 /* Portada */
 .portada { padding-top: 3.5rem; }
 .logo { width: 180px; }
-.lema { color: var(--dorado); font-size: 1.25rem; }
+.lema { color: var(--papel); font-size: 1.25rem; }
 h1 { font-size: clamp(2.1rem, 5.2vw, 3.5rem); max-width: 18ch; }
 .entrada { font-size: 1.3rem; max-width: 36ch; color: var(--tinta-suave); }
 .entrada strong { color: var(--papel); font-weight: 400; border-bottom: 2px solid var(--dorado); }
-.en-camino { color: var(--dorado); font-size: 1.5rem; }
+.en-camino { color: var(--papel); font-size: 1.5rem; }
 .boton { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.7rem 2rem; border-radius: 999px; border: 0; background: var(--dorado); color: var(--azul); font: inherit; font-size: 1.3rem; text-decoration: none; cursor: pointer; transition: transform .2s ease; }
 .boton:hover { transform: translateY(-2px); }
 .libro { width: min(560px, 100%); border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,.35); margin-top: 1rem; }
@@ -63,7 +64,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 .rasgos { list-style: none; margin: 0.5rem 0 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
 .rasgos li { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 0 0.5rem; }
 .estrellita { width: 34px; height: 34px; color: var(--dorado); }
-.rasgos h3 { margin: 0; font-weight: 700; font-size: 1.45rem; color: var(--dorado); }
+.rasgos h3 { margin: 0; font-weight: 700; font-size: 1.45rem; color: var(--papel); }
 .rasgos p { color: var(--tinta-suave); font-size: 1.15rem; }
 .rasgos .adulto { font-family: var(--letra-adulto); font-size: 1.08rem; }
 .ficha { font-size: 1.1rem; color: var(--tinta-suave); border-top: 1px dashed rgba(245,182,57,.5); padding-top: 1.4rem; }
@@ -87,7 +88,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 
 footer { padding-block: 2rem 3rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); text-align: center; display: flex; flex-direction: column; gap: 0.4rem; align-items: center; }
 footer p { font-size: 1rem; color: var(--tinta-suave); }
-footer .marca { color: var(--dorado); font-size: 1.15rem; }
+footer .marca { color: var(--papel); font-size: 1.15rem; }
 
 @media (max-width: 720px) {
   .escenas, .rasgos { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
