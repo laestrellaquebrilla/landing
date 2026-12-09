@@ -1,7 +1,7 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>La Estrella que Brilla</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Cuentos sencillos sobre cosas grandes. Libros para descubrir la fe, para niños de 3 a 6 años y para quien se los lee.">
+<meta name="description" content="Cuentos sencillos sobre cosas grandes, para niños de 3 a 6 años y para quien se los lee. Nuestro primer cuento, Las tres montañas hermanas, llega el 6 de enero.">
 <link rel="icon" href="img/favicon.png">
 <style>
 /* Letras autoalojadas (sin Google): Mali, letra de marca; Cardo, voz adulta y citas. Licencia OFL. */
@@ -90,6 +90,39 @@ footer { padding-block: 2rem 3rem; padding-left: max(16px, env(safe-area-inset-l
 footer p { font-size: 1rem; color: var(--tinta-suave); }
 footer .marca { color: var(--papel); font-size: 1.15rem; }
 
+
+/* Página del proyecto (9-dic-2026) */
+p, h1, h2, h3 { text-wrap: balance; }
+.portada { padding-top: 2.2rem; padding-bottom: 0; overflow: hidden; position: relative; }
+.entrada { max-width: 40ch; font-size: clamp(1.2rem, 2.4vw, 1.4rem); line-height: 1.55; }
+.entrada span { display: block; margin-top: 0.6rem; font-size: 0.92em; opacity: .92; }
+.cielo { position: absolute; inset: 0; pointer-events: none; }
+.chispa { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: var(--dorado); box-shadow: 0 0 8px 2px rgba(245,182,57,.55); opacity: .2; animation: titilar 4.5s ease-in-out infinite; }
+@keyframes titilar { 0%,100% { opacity: .15; transform: scale(.7); } 50% { opacity: .95; transform: scale(1); } }
+.paisaje { position: relative; width: max(100vw, 130vw - 300px); margin: clamp(5.5rem, 13vw, 12rem) 0 0 50%; transform: translateX(-50%); }
+.portada .columna { position: relative; z-index: 3; gap: 1.3rem; }
+.portada .logo { width: 150px; }
+.paisaje .montanas { width: 100%; height: auto; display: block; position: relative; z-index: 1; animation: asomar 1.6s cubic-bezier(.2,.7,.2,1) both; will-change: transform; }
+.paisaje::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 38%; z-index: 2; background: linear-gradient(to bottom, rgba(248,247,242,0) 0%, rgba(248,247,242,.55) 55%, var(--papel) 100%); }
+.sol { position: absolute; z-index: 0; left: 61.3%; top: -10.1%; width: 18%; transform: translate(-50%, -50%); animation: asomar-sol 2.4s .2s cubic-bezier(.2,.7,.2,1) both; }
+.sol img { width: 100%; height: auto; display: block; position: relative; animation: flotar 7s ease-in-out infinite; }
+.sol::before { content: ""; position: absolute; inset: -20%; border-radius: 50%; background: radial-gradient(circle, rgba(245,182,57,.22) 0%, rgba(245,182,57,0) 62%); animation: halo 7s ease-in-out infinite; }
+@keyframes flotar { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-6%) rotate(8deg); } }
+@keyframes brillar { 0%,100% { filter: brightness(1); } 50% { filter: brightness(1.08); } }
+@keyframes halo { 0%,100% { transform: scale(.92); opacity: .7; } 50% { transform: scale(1.08); opacity: 1; } }
+@keyframes asomar { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes asomar-sol { from { top: 22%; opacity: 0; } to { top: -10.1%; opacity: 1; } }
+.portada + .banda--papel { padding-top: 2.5rem; }
+.banda--papel .rasgos h3, .banda--papel .rasgos p { color: var(--azul); }
+.banda--papel .ficha { color: var(--azul); }
+.pregunta { font-size: clamp(1.6rem, 3.6vw, 2.3rem); font-weight: 700; max-width: 20ch; }
+.empieza { font-size: 1.35rem; margin-top: 1rem; }
+.escenas--cuatro { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sorpresa { font-weight: 700; }
+.nw { white-space: nowrap; }
+@media (max-width: 720px) { .banda.portada { padding-bottom: 0; } .escenas.escenas--cuatro { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; gap: 0.9rem; } }
+@media (prefers-reduced-motion: reduce) { .chispa, .sol, .sol img, .sol::before, .paisaje .montanas { animation: none; opacity: 1; } .chispa { opacity: .6; } }
+
 @media (max-width: 720px) {
   .escenas, .rasgos { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
   .banda { padding-block: 3.5rem; }
@@ -100,40 +133,21 @@ footer .marca { color: var(--papel); font-size: 1.15rem; }
 
 <main>
   <section class="banda portada">
+    <div class="cielo" aria-hidden="true"><i class="chispa" style="left:6%;top:10%;animation-delay:0s"></i><i class="chispa" style="left:14%;top:30%;animation-delay:1.6s"></i><i class="chispa" style="left:22%;top:6%;animation-delay:3.1s"></i><i class="chispa" style="left:90%;top:9%;animation-delay:0.8s"></i><i class="chispa" style="left:82%;top:26%;animation-delay:2.4s"></i><i class="chispa" style="left:94%;top:40%;animation-delay:3.8s"></i><i class="chispa" style="left:5%;top:48%;animation-delay:2.9s"></i><i class="chispa" style="left:76%;top:5%;animation-delay:1.2s"></i><i class="chispa" style="left:18%;top:62%;animation-delay:4.2s"></i><i class="chispa" style="left:88%;top:58%;animation-delay:0.4s"></i><i class="chispa" style="left:30%;top:16%;animation-delay:2.2s"></i><i class="chispa" style="left:70%;top:18%;animation-delay:3.4s"></i></div>
     <div class="columna">
       <img class="logo" src="img/logo.png" alt="La Estrella que Brilla" width="320" height="320">
       <p class="lema">Cuentos sencillos sobre cosas grandes</p>
-      <h1>¿Qué pasa cuando parece que no pasa nada de nada?</h1>
-      <p class="entrada">Así empieza <strong>Las tres montañas hermanas</strong>, nuestro primer cuento. Un libro para descubrir la fe, para niños de 3 a 6 años y para quien se lo lee.</p>
-      <p class="en-camino">El primer cuento ya está en camino.</p>
-      <a class="boton" href="#aviso">Quiero ser de los primeros</a>
-      <img class="libro" src="img/portada.jpg" alt="Portada de Las tres montañas hermanas: tres montañas verdes en acuarela bajo un sol dorado, sobre fondo azul" width="900" height="900">
+      <h1>Nuestro primer cuento llega el 6 de enero</h1>
+      <p class="entrada">Cuentos para niños de 3 a 6 años que se entienden solos y esconden una verdad de fe.<span>Al final, una página para quien los lee con ellos.</span></p>
+      <a class="boton" href="#aviso">Avisadme cuando salga</a>
+    </div>
+    <div class="paisaje" aria-hidden="true">
+      <div class="sol"><img src="img/sol.png" alt="" width="230" height="230"></div>
+      <img class="montanas" id="montanas" src="img/montanas.webp" alt="" width="1280" height="789">
     </div>
   </section>
 
   <section class="banda banda--papel">
-    <div class="columna">
-      <h2>Un cuento que también se mira</h2>
-      <p class="columna--estrecha">La escena no cambia de sitio: es la historia la que va creciendo sobre ella. Por eso los más pequeños pueden seguir el cuento solo mirando.</p>
-      <ul class="escenas">
-        <li><figure>
-          <img src="img/escena-1.jpg" alt="Las tres montañas, todavía vacías, bajo el sol" width="900" height="900" loading="lazy">
-          <figcaption>Érase una vez tres montañas hermanas.</figcaption>
-        </figure></li>
-        <li><figure>
-          <img src="img/escena-2.jpg" alt="En la primera montaña se alza un castillo y en la segunda crecen flores y árboles" width="900" height="900" loading="lazy">
-          <figcaption>Una se llena de torres; otra, de flores.</figcaption>
-        </figure></li>
-        <li><figure>
-          <img src="img/escena-3.jpg" alt="Las dos primeras montañas llenas de vida y la tercera, vacía, con cara preocupada" width="900" height="900" loading="lazy">
-          <figcaption>Y la tercera… espera.</figcaption>
-        </figure></li>
-      </ul>
-      <p class="sigue">Lo que pasa después lo descubriréis pasando las páginas.</p>
-    </div>
-  </section>
-
-  <section class="banda">
     <div class="columna">
       <h2>Así son nuestros cuentos</h2>
       <ul class="rasgos">
@@ -153,7 +167,24 @@ footer .marca { color: var(--papel); font-size: 1.15rem; }
           <p class="adulto">Al final, una página para el adulto: una reflexión de fe, sin sermón ni moraleja.</p>
         </li>
       </ul>
-      <p class="ficha">18 × 18 cm · espiral azul · material lavable, pensado para manos pequeñas</p>
+      <p class="ficha"><span class="nw">Escritos y dibujados a mano</span> · <span class="nw">Impresos en España</span></p>
+    </div>
+  </section>
+
+  <section class="banda">
+    <div class="columna">
+      <h2>Las tres montañas hermanas</h2>
+      <p class="pregunta">¿Qué pasa cuando parece que no pasa nada de nada?</p>
+      <img class="libro" src="img/portada.jpg" alt="Portada de Las tres montañas hermanas: tres montañas verdes en acuarela bajo un sol dorado, sobre fondo azul" width="1000" height="1000" loading="lazy">
+      <p class="empieza">Así empieza el cuento:</p>
+      <ul class="escenas escenas--cuatro">
+        <li><img src="img/escena-01.jpg" alt="Tres montañas hermanas, todavía vacías, bajo el sol" width="900" height="900" loading="lazy"></li>
+        <li><img src="img/escena-02.jpg" alt="En la primera montaña aparece un castillo" width="900" height="900" loading="lazy"></li>
+        <li><img src="img/escena-03.jpg" alt="En la segunda montaña crecen árboles, plantas y flores" width="900" height="900" loading="lazy"></li>
+        <li><img src="img/escena-04.jpg" alt="La tercera montaña sigue vacía y frunce el ceño" width="900" height="900" loading="lazy"></li>
+      </ul>
+      <p class="sigue">Lo que pasa después lo descubriréis pasando las páginas.</p>
+      <p class="ficha"><span class="nw">Primera edición de 100 ejemplares</span> · <span class="nw">18 × 18 cm</span> · <span class="nw">espiral azul</span> · <span class="nw">material lavable,</span> <span class="nw">pensado para manos pequeñas</span></p>
     </div>
   </section>
 
@@ -167,7 +198,8 @@ footer .marca { color: var(--papel); font-size: 1.15rem; }
   <section class="banda" id="aviso">
     <div class="aviso">
       <h2>Antes que a nadie</h2>
-      <p>Las tres montañas hermanas ya casi está. Dejadnos vuestro correo y el día que llegue os escribiremos primero a vosotros.</p>
+      <p>Dejadnos vuestro correo y el 6 de enero os escribiremos primero a vosotros.</p>
+      <p class="sorpresa">Y os guardamos una sorpresa.</p>
       <form id="form-aviso" novalidate>
         <label class="campo" for="nombre">Nombre
           <input id="nombre" type="text" name="nombre" autocomplete="given-name">
@@ -189,6 +221,7 @@ footer .marca { color: var(--papel); font-size: 1.15rem; }
 <footer>
   <p class="marca">La Estrella que Brilla</p>
   <p>Cuentos sencillos sobre cosas grandes · <a href="https://www.instagram.com/laestrellaquebrilla.editorial/">Instagram</a> · <a href="legal.html">Aviso legal y privacidad</a></p>
+  <p><a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a></p>
 </footer>
 
 <script>
@@ -207,7 +240,7 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisad el correo: parece que le falta algo.', true); form.email.focus(); return; }
     if (!form.permiso.checked) { decir('Marcad la casilla para que podamos escribiros.', true); return; }
 
-    var gracias = '¡Gracias! Mirad vuestro correo: os hemos enviado un mensaje para confirmar la suscripción.';
+    var gracias = 'Gracias por estar aquí desde el principio. Os acabamos de escribir: confirmad vuestro correo y seréis de los primeros. Si no lo veis, mirad en Promociones o en Spam.';
     if (!MAILERLITE.cuenta || !MAILERLITE.formulario) { decir('Vista previa: así se verá el mensaje. ' + gracias); return; }
 
     btn.disabled = true;
@@ -225,6 +258,16 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
       .catch(function () { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); })
       .then(function () { btn.disabled = false; });
   });
+})();
+
+/* Las montañas se mueven un poco al bajar por la página */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var m = document.getElementById('montanas'); var pend = false;
+  window.addEventListener('scroll', function () {
+    if (pend) return; pend = true;
+    requestAnimationFrame(function () { var y = Math.min(window.scrollY, 900); m.style.transform = 'translateY(' + (y * -0.06) + 'px) scale(' + (1 + y * 0.00008) + ')'; pend = false; });
+  }, { passive: true });
 })();
 </script>
 </body></html>
