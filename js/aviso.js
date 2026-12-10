@@ -13,7 +13,7 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisad el correo: parece que le falta algo.', true); form.email.focus(); return; }
     if (!form.permiso.checked) { decir('Marcad la casilla para que podamos escribiros.', true); return; }
 
-    var gracias = 'Gracias por estar aquí desde el principio. Os acabamos de escribir: confirmad vuestro correo y seréis de los primeros.';
+    var gracias = 'Gracias por estar aquí desde el principio.';
     if (!MAILERLITE.cuenta || !MAILERLITE.formulario) { decir('Vista previa: así se verá el mensaje. ' + gracias); return; }
 
     btn.disabled = true;
@@ -25,7 +25,7 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
     fetch('https://assets.mailerlite.com/jsonp/' + MAILERLITE.cuenta + '/forms/' + MAILERLITE.formulario + '/subscribe', { method: 'POST', body: datos })
       .then(function (r) { return r.json(); })
       .then(function (r) {
-        if (r && r.success) { form.reset(); decir(gracias); }
+        if (r && r.success) { form.reset(); decir(gracias); window.location.href = 'gracias.html'; }
         else { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); }
       })
       .catch(function () { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); })
