@@ -223,3 +223,18 @@ h1 .nada { background: linear-gradient(transparent 74%, #F5B639 74%, #F5B639 92%
 .separador::before, .separador::after { content: ""; flex: 1; height: 1px; background: rgba(22,45,70,.22); }
 .separador img { width: 26px; }
 .ficha { border: 1.5px solid rgba(22,45,70,.18); border-radius: 26px; padding: 2.4rem clamp(1.2rem, 4vw, 2.6rem); background: #FFFFFF; max-width: 1100px; }
+
+/* Despedida tras el formulario */
+.despedida { padding-block: 1rem 3rem; }
+.despedida .columna { gap: .6rem; }
+.hasta { font-family: var(--mali); font-weight: 700; font-size: clamp(1.6rem, 4vw, 2.2rem); }
+.instagram { width: 54px; height: 54px; border-radius: 50%; background: var(--papel); color: var(--azul); display: inline-flex; align-items: center; justify-content: center; margin-top: .6rem; transition: transform .25s ease; }
+.instagram:hover { transform: translateY(-2px); }
+.instagram svg { width: 28px; height: 28px; }
+footer { border-top: 1px solid rgba(248,247,242,.12); max-width: 1040px; margin: 0 auto; }
+/* Logo con presencia, sin gritar */
+.inicio .logo-grande { width: min(220px, 56vw); }
+.libro-portada .logo-grande { width: min(180px, 46vw); }
+.gracias .logo-grande { width: min(170px, 44vw); }
+.llegamos { max-width: 100%; text-align: left; }
+.llegamos img { flex: none; }
