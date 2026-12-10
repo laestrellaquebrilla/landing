@@ -39,10 +39,11 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 
 /* Cielo: estrellitas que titilan y se mueven despacio */
 .cielo { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
-.chispa { position: absolute; color: #FBE3A6; animation: titilar var(--t, 5s) ease-in-out infinite, derivar var(--d, 18s) ease-in-out infinite alternate; animation-delay: var(--r, 0s), calc(var(--r, 0s) * -2); filter: drop-shadow(0 0 4px rgba(245,182,57,.7)); }
-.chispa svg { width: 100%; height: 100%; display: block; }
+.chispa { position: absolute; color: #FBE3A6; animation: titilar var(--t, 5s) ease-in-out infinite, derivar var(--d, 18s) ease-in-out infinite alternate; animation-delay: var(--r, 0s), calc(var(--r, 0s) * -2); }
+.chispa img { width: 100%; height: 100%; display: block; }
 .punto { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #F8F7F2; opacity: .35; animation: titilar var(--t, 6s) ease-in-out infinite; animation-delay: var(--r, 0s); }
-@keyframes titilar { 0%,100% { opacity: .25; transform: scale(.75); } 50% { opacity: 1; transform: scale(1); } }
+@keyframes titilar { 0%,100% { opacity: .5; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.05); } }
+.chispa img { filter: brightness(1.15) drop-shadow(0 0 3px rgba(245,182,57,.6)); }
 @keyframes derivar { from { translate: 0 0; } to { translate: var(--dx, 6px) var(--dy, -8px); } }
 
 /* Portada del proyecto */
@@ -62,8 +63,8 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 
 /* Primer cuento (tarjeta) */
 .primer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; max-width: 940px; margin: 0 auto; position: relative; z-index: 2; }
-.primer .tapa { border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.4); transition: transform .4s ease; }
-.primer a:hover .tapa { transform: rotate(-1.5deg) translateY(-4px); }
+.primer .tapa { border-radius: 14px; transform: rotate(-2deg); box-shadow: 0 0 0 1px rgba(248,247,242,.18), 0 0 70px rgba(245,182,57,.22), 0 34px 70px rgba(0,0,0,.55); transition: transform .4s ease; }
+.primer a:hover .tapa { transform: rotate(0) translateY(-6px); }
 .primer .texto { display: flex; flex-direction: column; gap: 1.1rem; align-items: flex-start; text-align: left; }
 .cuento { font-family: var(--mali); font-size: 1.3rem; line-height: 1.5; }
 .cuento strong { font-weight: 700; }
@@ -162,3 +163,20 @@ footer .marca { font-family: var(--mali); font-size: 1.15rem; }
 }
 .aviso { color-scheme: light; }
 @media (min-width: 1000px) { .detalles { grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 1100px; } }
+/* Página del libro, 2.ª versión (10-dic): portada con la pregunta */
+.libro-portada { overflow: hidden; padding-top: 3.5rem; }
+.libro-portada .logo-grande { width: min(240px, 60vw); }
+.libro-portada h1 { font-size: clamp(2.1rem, 5.2vw, 3.5rem); max-width: 18ch; }
+.libro-tapa { width: min(540px, 100%); border-radius: 16px; margin-top: 1.5rem; transform: rotate(-2deg); box-shadow: 0 0 0 1px rgba(248,247,242,.18), 0 0 80px rgba(245,182,57,.22), 0 34px 70px rgba(0,0,0,.55); }
+.sinopsis .etiqueta { margin-bottom: -.3rem; }
+.cuento-largo { display: flex; flex-direction: column; gap: 1.1rem; font-family: var(--mali); font-size: clamp(1.15rem, 2.6vw, 1.4rem); line-height: 1.6; }
+.cuento-largo .primera { font-weight: 700; font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.25; }
+.cuento-largo .espera { font-weight: 700; }
+.frase { font-style: italic; font-size: 1.3rem; border-top: 1px solid rgba(22,45,70,.2); padding-top: 1.3rem; max-width: 34ch; }
+#paginas .estrecha { opacity: .95; }
+#paginas .flecha { border-color: var(--papel); color: var(--papel); }
+#paginas .puntos button { border-color: var(--papel); }
+.caja-frase { max-width: 640px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.1rem; position: relative; z-index: 2; font-size: clamp(1.2rem, 2.6vw, 1.45rem); line-height: 1.6; }
+.caja-frase img { width: 84px; animation: flotar 7s ease-in-out infinite; }
+.caja-frase .mali { font-weight: 700; font-size: clamp(1.25rem, 2.8vw, 1.55rem); }
+@media (max-width: 720px) { .cuento-largo br { display: none; } }
