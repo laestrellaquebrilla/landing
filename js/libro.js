@@ -17,4 +17,9 @@
   caja.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) ir(i + (dx < 0 ? 1 : -1)); x0 = null; });
   caja.addEventListener('click', function () { ir(i + 1); });
   ir(0);
+  /* La primera vez que se ve el carrusel, la página asoma un poco para que se entienda que se puede pasar */
+  if ('IntersectionObserver' in window) {
+    var visto = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { caja.classList.add('asomo'); visto.disconnect(); } }, { threshold: 0.6 });
+    visto.observe(caja);
+  }
 })();

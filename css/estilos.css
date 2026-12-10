@@ -197,3 +197,24 @@ h1 .nada { background: linear-gradient(transparent 74%, #F5B639 74%, #F5B639 92%
 #paginas .puntos button { border-color: var(--papel); }
 .sobre-caja { padding-top: clamp(8.5rem, 22vw, 10.5rem); }
 #paginas .subtitulo { margin-top: -.8rem; }
+/* Página de gracias */
+.gracias { min-height: 100vh; overflow: hidden; }
+.gracias .logo-grande { width: min(200px, 50vw); }
+.tarjeta-gracias { background: var(--papel); color: var(--azul); border-radius: 26px; overflow: hidden; max-width: 520px; width: 100%; box-shadow: 0 22px 40px rgba(0,0,0,.45); }
+.escena-gracias { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 60%; }
+.texto-gracias { padding: 0 1.6rem 2.2rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.estrella-gracias { width: 60px; margin-top: -30px; position: relative; }
+.texto-gracias h1 { font-size: clamp(1.9rem, 5vw, 2.4rem); }
+.texto-gracias .boton { background: var(--azul); color: var(--papel); box-shadow: none; font-size: 1.1rem; }
+.volver-inicio { font-family: var(--mali); font-size: 1rem; }
+/* Fecha sin pastilla */
+.llegamos { border: 0; padding: 0; font-size: 1.2rem; }
+/* Ayuda del carrusel */
+.pasad { font-family: var(--mali); font-size: 1rem; opacity: .9; display: inline-flex; align-items: center; gap: .4rem; }
+.pasad span { display: inline-block; animation: empujar 1.6s ease-in-out infinite; }
+@keyframes empujar { 0%,100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+.hojas.asomo .hoja.activa { animation: asomo 1.4s ease-in-out .6s 1; }
+@keyframes asomo { 0%,100% { transform: translateX(0); } 40% { transform: translateX(-9%); } }
+.precio { font-family: var(--mali); font-size: 1.15rem; margin-top: .4rem; }
+.precio strong { font-weight: 700; font-size: 1.35rem; }
+@media (prefers-reduced-motion: reduce) { .pasad span, .hojas.asomo .hoja.activa { animation: none; } }
