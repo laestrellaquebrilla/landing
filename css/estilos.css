@@ -196,3 +196,4 @@ h1 .nada { background: linear-gradient(transparent 74%, #F5B639 74%, #F5B639 92%
 #paginas .flecha { border-color: var(--papel); color: var(--papel); }
 #paginas .puntos button { border-color: var(--papel); }
 .sobre-caja { padding-top: clamp(8.5rem, 22vw, 10.5rem); }
+#paginas .subtitulo { margin-top: -.8rem; }
