@@ -215,6 +215,5 @@ h1 .nada { background: linear-gradient(transparent 74%, #F5B639 74%, #F5B639 92%
 @keyframes empujar { 0%,100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
 .hojas.asomo .hoja.activa { animation: asomo 1.4s ease-in-out .6s 1; }
 @keyframes asomo { 0%,100% { transform: translateX(0); } 40% { transform: translateX(-9%); } }
-.precio { font-family: var(--mali); font-size: 1.15rem; margin-top: .4rem; }
-.precio strong { font-weight: 700; font-size: 1.35rem; }
+.precio { align-self: center; font-family: var(--mali); font-weight: 700; font-size: 1.3rem; background: var(--azul); color: var(--papel); padding: .35rem 1.3rem; border-radius: 999px; margin-top: .3rem; }
 @media (prefers-reduced-motion: reduce) { .pasad span, .hojas.asomo .hoja.activa { animation: none; } }
