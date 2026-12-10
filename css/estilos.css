@@ -236,5 +236,6 @@ footer { border-top: 1px solid rgba(248,247,242,.12); max-width: 1040px; margin:
 .inicio .logo-grande { width: min(220px, 56vw); }
 .libro-portada .logo-grande { width: min(180px, 46vw); }
 .gracias .logo-grande { width: min(170px, 44vw); }
-.llegamos { max-width: 100%; text-align: left; }
+.llegamos { max-width: 100%; text-align: center; justify-content: center; }
 .llegamos img { flex: none; }
+@media (max-width: 480px) { .llegamos img { display: none; } .llegamos { display: block; } }
