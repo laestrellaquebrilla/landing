@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aviso legal y privacidad · La Estrella que Brilla</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="img/favicon.png">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
 <style>
 @font-face { font-family: 'Mali'; font-weight: 400; font-display: swap; src: url(fonts/mali-400-normal.woff2) format('woff2'); }
 @font-face { font-family: 'Mali'; font-weight: 700; font-display: swap; src: url(fonts/mali-700-normal.woff2) format('woff2'); }
@@ -13,9 +14,19 @@
 :root { --azul: #162D46; --dorado: #F5B639; --papel: #F8F7F2; color-scheme: light; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--papel); color: var(--azul); font-family: 'Cardo', Georgia, serif; font-size: 1.1rem; line-height: 1.6; }
-header { background: var(--azul); padding: 1.5rem 16px; text-align: center; }
+header { background: var(--azul); padding: 2rem 16px; text-align: center; position: relative; overflow: hidden; }
 header a { display: inline-block; }
-header img { width: 110px; height: auto; display: block; }
+header > a img { width: 170px; height: auto; display: block; position: relative; z-index: 2; }
+.cielo { position: absolute; inset: 0; pointer-events: none; }
+.chispa { position: absolute; animation: titilar var(--t,5s) ease-in-out infinite; animation-delay: var(--r,0s); }
+.chispa img { width: 100%; height: 100%; display: block; }
+.punto { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #F8F7F2; opacity: .35; }
+@keyframes titilar { 0%,100% { opacity: .5; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.05); } }
+footer { background: var(--azul); color: var(--papel); text-align: center; padding: 2rem 16px 2.5rem; font-size: 1rem; }
+footer a { color: var(--papel); text-decoration-color: var(--dorado); }
+footer .marca { font-family: 'Mali', sans-serif; font-size: 1.15rem; margin: 0 0 .3rem; }
+footer p { margin: .2rem 0; }
+@media (prefers-reduced-motion: reduce) { .chispa { animation: none; } }
 main { max-width: 720px; margin: 0 auto; padding: 2.5rem 16px 4rem; }
 h1, h2, h3 { font-family: 'Mali', 'Comic Sans MS', sans-serif; font-weight: 700; line-height: 1.2; }
 h1 { font-size: 2rem; margin: 0 0 1.5rem; }
@@ -27,7 +38,7 @@ ul { padding-left: 1.2rem; }
 </style>
 </head>
 <body>
-<header><a href="./"><img src="img/logo.png" alt="La Estrella que Brilla · volver al inicio" width="320" height="320"></a></header>
+<header><div class="cielo" data-n="10" aria-hidden="true"></div><a href="./"><img src="img/logo-transparente.png" alt="La Estrella que Brilla · volver al inicio" width="520" height="400"></a></header>
 <main>
 <h1>Aviso legal y privacidad</h1>
 <p>Última actualización: 29 de noviembre de 2026</p>
@@ -67,5 +78,11 @@ ul { padding-left: 1.2rem; }
 
 <p class="volver"><a href="./">Volver a La Estrella que Brilla</a></p>
 </main>
+<footer>
+  <p class="marca">La Estrella que Brilla</p>
+  <p>Cuentos sencillos sobre cosas grandes · <a href="https://www.instagram.com/laestrellaquebrilla.editorial/">Instagram</a></p>
+  <p><a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a></p>
+</footer>
+<script src="js/cielo.js"></script>
 </body>
 </html>

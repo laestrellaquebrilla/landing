@@ -1,50 +1,32 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ya sois de los primeros · La Estrella que Brilla</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="img/favicon.png">
-<style>
-@font-face { font-family: 'Mali'; font-weight: 400; font-display: swap; src: url(fonts/mali-400-normal.woff2) format('woff2'); }
-@font-face { font-family: 'Mali'; font-weight: 700; font-display: swap; src: url(fonts/mali-700-normal.woff2) format('woff2'); }
-:root { --azul: #162D46; --dorado: #F5B639; --papel: #F8F7F2; color-scheme: light; }
-* { box-sizing: border-box; }
-html, body { min-height: 100%; }
-body { margin: 0; background: var(--azul); color: var(--papel); font-family: 'Mali', 'Comic Sans MS', system-ui, sans-serif; font-size: 1.15rem; line-height: 1.55; display: flex; flex-direction: column; min-height: 100vh; }
-header { padding: 2rem 16px 1.5rem; text-align: center; }
-header a { display: inline-block; }
-header img { width: 150px; height: auto; display: block; }
-main { flex: 1; display: flex; justify-content: center; padding: 0 16px 3rem; }
-.tarjeta { max-width: 560px; width: 100%; background: var(--papel); color: var(--azul); border-radius: 28px; overflow: hidden; text-align: center; }
-.tarjeta img { width: 100%; height: auto; display: block; }
-.texto { padding: 2rem 1.6rem 2.4rem; display: flex; flex-direction: column; gap: 1rem; align-items: center; }
-.estrella { width: 30px; height: 30px; color: var(--dorado); }
-h1 { margin: 0; font-weight: 700; font-size: 2rem; line-height: 1.2; }
-p { margin: 0; max-width: 38ch; }
-.insta { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .6rem 1.6rem; border-radius: 999px; background: var(--azul); color: var(--papel); text-decoration: none; font-size: 1.15rem; margin-top: .4rem; }
-.insta:hover { transform: translateY(-1px); }
-.volver { color: var(--azul); font-size: 1rem; text-underline-offset: 3px; text-decoration-color: var(--dorado); margin-top: .6rem; }
-a:focus-visible { outline: 3px solid var(--dorado); outline-offset: 3px; }
-footer { text-align: center; padding: 0 16px 2rem; font-size: .95rem; }
-</style>
-</head>
-<body>
-<header><a href="./"><img src="img/logo.png" alt="La Estrella que Brilla" width="320" height="320"></a></header>
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="stylesheet" href="css/estilos.css">
+</head><body>
 <main>
-  <div class="tarjeta">
-    <img src="img/escena-1.jpg" alt="Ilustración de Las tres montañas hermanas: tres montañas verdes bajo un sol amarillo.">
-    <div class="texto">
-      <svg class="estrella" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.6 6.3 6.8.6-5.2 4.5 1.6 6.6L12 16.6 6.2 20l1.6-6.6L2.6 8.9l6.8-.6z"/></svg>
-      <h1>Ya sois de los primeros</h1>
-      <p>El día que llegue Las tres montañas hermanas, os escribiremos a vosotros antes de contarlo en ningún otro sitio.</p>
-      <p>Mientras tanto, os esperamos en Instagram.</p>
-      <a class="insta" href="https://www.instagram.com/laestrellaquebrilla.editorial/">@laestrellaquebrilla.editorial</a>
-      <a class="volver" href="./">Volver al inicio</a>
+  <section class="banda gracias">
+    <div class="cielo" data-n="28" aria-hidden="true"></div>
+    <div class="columna">
+      <a href="./"><img class="logo-grande" src="img/logo-transparente.png" alt="La Estrella que Brilla, ir a la página principal" width="520" height="400"></a>
+      <div class="tarjeta-gracias">
+        <img class="escena-gracias" src="img/escena-01.jpg" alt="Las tres montañas hermanas, una al lado de otra, bajo el sol" width="900" height="900">
+        <div class="texto-gracias">
+          <img class="estrella-gracias" src="img/estrella.png" alt="" width="209" height="203">
+          <h1>Ya sois de los primeros</h1>
+          <p>La mañana del 6 de enero, día de Reyes, os escribiremos a vosotros antes que a nadie.</p>
+          <p>Mientras tanto, os esperamos en Instagram.</p>
+          <a class="boton" href="https://www.instagram.com/laestrellaquebrilla.editorial/">@laestrellaquebrilla.editorial</a>
+          <a class="volver-inicio" href="./">Volver al inicio</a>
+        </div>
+      </div>
     </div>
-  </div>
+  </section>
 </main>
-<footer>La Estrella que Brilla · Cuentos sencillos sobre cosas grandes</footer>
-</body>
-</html>
+<footer>
+  <p class="marca">La Estrella que Brilla</p>
+  <p>Cuentos sencillos sobre cosas grandes · <a href="legal.html">Aviso legal y privacidad</a></p>
+</footer>
+<script src="js/cielo.js"></script>
+</body></html>
