@@ -63,7 +63,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 
 /* Primer cuento (tarjeta) */
 .primer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; max-width: 940px; margin: 0 auto; position: relative; z-index: 2; }
-.primer .tapa { border-radius: 14px; transform: rotate(-2deg); box-shadow: 0 0 0 1px rgba(248,247,242,.18), 0 0 70px rgba(245,182,57,.22), 0 34px 70px rgba(0,0,0,.55); transition: transform .4s ease; }
+.primer .tapa { border-radius: 14px; transform: rotate(-2deg); box-shadow: 0 22px 40px rgba(0,0,0,.6), 0 6px 12px rgba(0,0,0,.35); transition: transform .4s ease; }
 .primer a:hover .tapa { transform: rotate(0) translateY(-6px); }
 .primer .texto { display: flex; flex-direction: column; gap: 1.1rem; align-items: flex-start; text-align: left; }
 .cuento { font-family: var(--mali); font-size: 1.3rem; line-height: 1.5; }
@@ -167,16 +167,23 @@ footer .marca { font-family: var(--mali); font-size: 1.15rem; }
 .libro-portada { overflow: hidden; padding-top: 3.5rem; }
 .libro-portada .logo-grande { width: min(240px, 60vw); }
 .libro-portada h1 { font-size: clamp(2.1rem, 5.2vw, 3.5rem); max-width: 18ch; }
-.libro-tapa { width: min(540px, 100%); border-radius: 16px; margin-top: 1.5rem; transform: rotate(-2deg); box-shadow: 0 0 0 1px rgba(248,247,242,.18), 0 0 80px rgba(245,182,57,.22), 0 34px 70px rgba(0,0,0,.55); }
+.libro-tapa { width: min(540px, 100%); border-radius: 16px; margin-top: 1.5rem; transform: rotate(-2deg); box-shadow: 0 22px 40px rgba(0,0,0,.6), 0 6px 12px rgba(0,0,0,.35); transition: transform .4s ease; }
 .sinopsis .etiqueta { margin-bottom: -.3rem; }
 .cuento-largo { display: flex; flex-direction: column; gap: 1.1rem; font-family: var(--mali); font-size: clamp(1.15rem, 2.6vw, 1.4rem); line-height: 1.6; }
 .cuento-largo .primera { font-weight: 700; font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.25; }
 .cuento-largo .espera { font-weight: 700; }
 .frase { font-style: italic; font-size: 1.3rem; border-top: 1px solid rgba(22,45,70,.2); padding-top: 1.3rem; max-width: 34ch; }
 #paginas .estrecha { opacity: .95; }
-#paginas .flecha { border-color: var(--papel); color: var(--papel); }
-#paginas .puntos button { border-color: var(--papel); }
 .caja-frase { max-width: 640px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.1rem; position: relative; z-index: 2; font-size: clamp(1.2rem, 2.6vw, 1.45rem); line-height: 1.6; }
 .caja-frase img { width: 84px; animation: flotar 7s ease-in-out infinite; }
 .caja-frase .mali { font-weight: 700; font-size: clamp(1.25rem, 2.8vw, 1.55rem); }
 @media (max-width: 720px) { .cuento-largo br { display: none; } }
+
+.nada { font-weight: 700; color: inherit; background: linear-gradient(transparent 62%, rgba(245,182,57,.55) 62%); padding: 0 .1em; }
+h1 .nada { background: linear-gradient(transparent 70%, rgba(245,182,57,.6) 70%); }
+.tapa-enlace { display: block; border-radius: 16px; }
+.tapa-enlace:hover .libro-tapa { transform: rotate(0) translateY(-6px); }
+.explica { font-size: 1.15rem; margin-top: .3rem; }
+.sinopsis .cuento-largo { color: var(--papel); }
+.nada { white-space: nowrap; }
+.libro-portada .tapa-enlace { display: inline-block; }
