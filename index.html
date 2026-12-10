@@ -117,6 +117,7 @@ p, h1, h2, h3 { text-wrap: balance; }
 .banda--papel .ficha { color: var(--azul); }
 .pregunta { font-size: clamp(1.6rem, 3.6vw, 2.3rem); font-weight: 700; max-width: 20ch; }
 .empieza { font-size: 1.35rem; margin-top: 1rem; }
+.sobre { font-size: 1.3rem; max-width: 30ch; }
 .escenas--cuatro { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .sorpresa { font-weight: 700; }
 .nw { white-space: nowrap; }
@@ -176,14 +177,15 @@ p, h1, h2, h3 { text-wrap: balance; }
       <h2>Las tres montañas hermanas</h2>
       <p class="pregunta">¿Qué pasa cuando parece que no pasa nada de nada?</p>
       <img class="libro" src="img/portada.jpg" alt="Portada de Las tres montañas hermanas: tres montañas verdes en acuarela bajo un sol dorado, sobre fondo azul" width="1000" height="1000" loading="lazy">
-      <p class="empieza">Así empieza el cuento:</p>
+      <p class="sobre">Un cuento sobre esperar cuando parece que no pasa nada.</p>
+      <p class="empieza">Así empieza el cuento</p>
       <ul class="escenas escenas--cuatro">
         <li><img src="img/escena-01.jpg" alt="Tres montañas hermanas, todavía vacías, bajo el sol" width="900" height="900" loading="lazy"></li>
         <li><img src="img/escena-02.jpg" alt="En la primera montaña aparece un castillo" width="900" height="900" loading="lazy"></li>
         <li><img src="img/escena-03.jpg" alt="En la segunda montaña crecen árboles, plantas y flores" width="900" height="900" loading="lazy"></li>
         <li><img src="img/escena-04.jpg" alt="La tercera montaña sigue vacía y frunce el ceño" width="900" height="900" loading="lazy"></li>
       </ul>
-      <p class="sigue">Lo que pasa después lo descubriréis pasando las páginas.</p>
+      <p class="sigue">Lo que pasa después, lo descubriréis en casa.</p>
       <p class="ficha"><span class="nw">Primera edición de 100 ejemplares</span> · <span class="nw">18 × 18 cm</span> · <span class="nw">espiral azul</span> · <span class="nw">material lavable,</span> <span class="nw">pensado para manos pequeñas</span></p>
     </div>
   </section>
@@ -240,7 +242,7 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisad el correo: parece que le falta algo.', true); form.email.focus(); return; }
     if (!form.permiso.checked) { decir('Marcad la casilla para que podamos escribiros.', true); return; }
 
-    var gracias = 'Gracias por estar aquí desde el principio. Os acabamos de escribir: confirmad vuestro correo y seréis de los primeros. Si no lo veis, mirad en Promociones o en Spam.';
+    var gracias = 'Gracias por estar aquí desde el principio. Os acabamos de escribir: confirmad vuestro correo y seréis de los primeros.';
     if (!MAILERLITE.cuenta || !MAILERLITE.formulario) { decir('Vista previa: así se verá el mensaje. ' + gracias); return; }
 
     btn.disabled = true;
