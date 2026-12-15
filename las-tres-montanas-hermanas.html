@@ -1,141 +1,98 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Las tres montañas hermanas · La Estrella que Brilla</title>
-<meta name="description" content="Una historia para aprender a confiar, incluso cuando parece que no pasa nada de nada. Cuento ilustrado para niños de 3 a 6 años. Llega el 6 de enero.">
-<meta property="og:title" content="Las tres montañas hermanas · La Estrella que Brilla"><meta property="og:description" content="Una historia para aprender a confiar, incluso cuando parece que no pasa nada de nada."><meta property="og:image" content="https://www.laestrellaquebrilla.com/img/portada.jpg">
-<link rel="icon" href="img/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="img/icono-180.png">
-<link rel="stylesheet" href="css/estilos.css">
-</head><body>
-
-<main>
-  <section class="banda libro-portada">
-    <div class="cielo" data-n="10" aria-hidden="true"></div>
-    <div class="columna">
-      <a href="./"><img class="logo-grande" src="img/logo-transparente.png" alt="La Estrella que Brilla, ir a la página principal" width="520" height="400"></a>
-      <h1>¿Qué pasa cuando parece que no pasa <strong class="nada">nada de nada</strong>?</h1>
-      <p class="subtitulo">Las tres montañas hermanas, nuestro primer cuento.</p>
-      <a class="boton" href="#aviso">Quiero ser de los primeros en tenerlo</a>
-      <a href="#paginas" class="tapa-enlace"><img class="libro-tapa" src="img/portada.jpg" alt="Portada de Las tres montañas hermanas: tres montañas verdes en acuarela bajo un sol dorado, sobre fondo azul" width="1000" height="1000"></a>
-    </div>
-  </section>
-
-  <section class="banda banda--papel sinopsis">
-    <div class="columna estrecha">
-      <p class="etiqueta">La historia de tres hermanas</p>
-      <div class="cuento-largo">
-        <p class="primera">Érase una vez tres montañas hermanas.</p>
-        <p>En la primera montaña se construyó un precioso palacio. <br>La segunda montaña se llenó de árboles, animales y flores. <br>Pero en la tercera montaña… no pasó <strong class="nada">nada de nada</strong>.</p>
-        <p class="espera">Mientras sus hermanas se llenaban de vida, <br>ella seguía allí, esperando.</p>
+---
+layout: web
+landing: true
+permalink: /las-tres-montanas-hermanas.html
+title: Las tres montañas hermanas
+description: Una historia para aprender a confiar, incluso cuando parece que no pasa nada de nada. Cuento ilustrado para niños de 3 a 6 años. Llega el 6 de enero.
+image: /img/portada.jpg
+menu: cuento
+clase: pagina-libro
+css: [/css/caja.css]
+scripts: [/js/aviso.js, /js/web.js]
+---
+<section class="seccion libro-portada">
+  <div class="envoltorio">
+    <div>
+      <p class="antetitulo">Nuestro primer cuento · De 3 a 6 años</p>
+      <h1>¿Qué pasa cuando parece que no pasa <span class="nada">nada de nada</span>?</h1>
+      <p class="ficha-linea">Las tres montañas hermanas llega el 6 de enero.</p>
+      <div class="ini-botones" style="margin-top:2rem">
+        <a class="boton" href="#aviso">Quiero ser de los primeros en tenerlo</a>
+        <a class="enlace-mali" href="#paginas">Ver las primeras páginas</a>
       </div>
     </div>
-  </section>
+    <img src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas: tres montañas verdes en acuarela bajo un sol dorado, sobre fondo azul" width="1000" height="1000">
+  </div>
+</section>
 
-  <section class="banda" id="paginas">
-    <div class="columna">
-      <h2>Así empieza este cuento</h2>
-      <p class="subtitulo">Os enseñamos las primeras páginas</p>
-      <div class="visor">
-        <div class="hojas" aria-live="polite">
-          <figure class="hoja activa" style="margin:0"><img src="img/escena-01.jpg" alt="Tres montañas hermanas, una al lado de otra, bajo el sol" width="900" height="900"></figure>
-          <figure class="hoja" style="margin:0"><img src="img/escena-02.jpg" alt="En la primera montaña hay un palacio" width="900" height="900" loading="lazy"></figure>
-          <figure class="hoja" style="margin:0"><img src="img/escena-03.jpg" alt="La segunda montaña se ha llenado de árboles, animales y flores" width="900" height="900" loading="lazy"></figure>
-          <figure class="hoja" style="margin:0"><img src="img/escena-04.jpg" alt="La tercera montaña sigue igual: no ha pasado nada" width="900" height="900" loading="lazy"></figure>
-          <div class="hoja hoja--misterio"><img src="img/estrella.png" alt="" width="209" height="203"><p>¿Y la tercera montaña?</p><p>Lo que pasa después, lo descubriréis en casa.</p></div>
-          <span class="numero">1 de 5</span>
-        </div>
-        <p class="pasad">Pasad las páginas <span aria-hidden="true">→</span></p>
-        <div class="mandos">
-          <button class="flecha" type="button" data-paso="-1" aria-label="Página anterior">‹</button>
-          <div class="puntos"></div>
-          <button class="flecha" type="button" data-paso="1" aria-label="Página siguiente">›</button>
-        </div>
-      </div>
-      <p class="estrecha explica">La escena no cambia de sitio: la historia crece sobre ella. Así, los que aún no saben leer la siguen solo mirando.</p>
+<section class="seccion seccion--arena sinopsis-web">
+  <div class="envoltorio">
+    <p class="antetitulo centro">La historia de tres hermanas</p>
+    <div class="cuento-texto">
+      <p>Érase una vez tres montañas hermanas.</p>
+      <p>En la primera montaña se construyó un precioso palacio.<br>La segunda montaña se llenó de árboles, animales y flores.<br>Pero en la tercera montaña… no pasó <span class="nada">nada de nada</span>.</p>
+      <p>Mientras sus hermanas se llenaban de vida,<br>ella seguía allí, esperando.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="banda caja-seccion" id="caja">
-    <div class="columna">
-      <p class="etiqueta">La caja</p>
-      <h2>Cada cuento llega en una caja</h2>
-      <div class="caja-escena">
-        <div class="caja-luz" aria-hidden="true"></div>
-        <div class="caja-base">
-          <div class="caja-dentro">
-            <p>Junto al libro van unos detalles para que la historia siga fuera de sus páginas: unos para los pequeños y otros, para los mayores.</p>
-            <p class="mali caja-final">Lo que hay dentro, lo descubriréis al abrirla.</p>
-          </div>
-        </div>
-        <div class="caja-tapa" aria-hidden="true"><img src="img/estrella.png" alt=""></div>
-        <i class="vuela vuela--1" aria-hidden="true"><img src="img/sol-estrella.png" alt=""></i>
-        <i class="vuela vuela--2" aria-hidden="true"><img src="img/sol-estrella.png" alt=""></i>
-        <i class="vuela vuela--3" aria-hidden="true"><img src="img/sol-estrella.png" alt=""></i>
+<section class="seccion paginas" id="paginas">
+  <div class="envoltorio">
+    <h2 class="centro">Os enseñamos las primeras páginas</h2>
+    <div class="pasador" data-pasador>
+      <div class="pasador-hojas">
+        <img class="activa" src="/img/escena-01.jpg" alt="Tres montañas hermanas, una al lado de otra, bajo el sol" width="900" height="900">
+        <img src="/img/escena-02.jpg" alt="En la primera montaña hay un palacio" width="900" height="900" loading="lazy">
+        <img src="/img/escena-03.jpg" alt="La segunda montaña se ha llenado de árboles, animales y flores" width="900" height="900" loading="lazy">
+        <img src="/img/escena-04.jpg" alt="La tercera montaña sigue igual: no ha pasado nada" width="900" height="900" loading="lazy">
+        <div class="pasador-final"><img src="/img/estrella.png" alt="" width="209" height="203"><p class="t">¿Y la tercera montaña?</p><p>Lo que pasa después, lo descubriréis en casa.</p></div>
+      </div>
+      <div class="pasador-mandos">
+        <button type="button" data-paso="-1" aria-label="Página anterior">‹</button>
+        <span data-numero>1 de 5</span>
+        <button type="button" data-paso="1" aria-label="Página siguiente">›</button>
       </div>
     </div>
-  </section>
+    <p class="centro explica">La escena no cambia de sitio: la historia crece sobre ella. Así, los que aún no saben leer la siguen solo mirando.</p>
+  </div>
+</section>
 
-  <section class="banda banda--papel">
-    <div class="columna">
-      <h2>Un cuento para leer juntos</h2>
-      <ul class="rasgos">
-        <li><img src="img/estrella.png" alt="" width="209" height="203"><h3>Lo siguen ellos solos</h3><p>Pocas palabras, y rimadas. Al poco tiempo serán ellos los que os lo «lean» a vosotros.</p></li>
-        <li><img src="img/estrella.png" alt="" width="209" height="203"><h3>Para hablar de esperar</h3><p>Cada uno tiene su espera. Este cuento os da una manera sencilla de hablar con ellos de confiar en Dios mientras tanto.</p></li>
-        <li><img src="img/estrella.png" alt="" width="209" height="203"><h3>Una página para vosotros</h3><p>Al final, una reflexión para los mayores: para seguir la conversación en casa y para vuestras propias esperas.</p></li>
-      </ul>
+<section class="seccion caja-seccion" id="caja">
+  <div class="envoltorio">
+    <p class="antetitulo">La caja</p>
+    <h2>Cada cuento llega en una caja</h2>
+    <div class="caja-escena">
+      <div class="caja-luz" aria-hidden="true"></div>
+      <div class="caja-base">
+        <div class="caja-dentro">
+          <p>Junto al libro van unos detalles para que la historia siga fuera de sus páginas: unos para los pequeños y otros, para los mayores.</p>
+          <p class="mali caja-final">Lo que hay dentro, lo descubriréis al abrirla.</p>
+        </div>
+      </div>
+      <div class="caja-tapa" aria-hidden="true"><img src="/img/estrella.png" alt=""></div>
+      <i class="vuela vuela--1" aria-hidden="true"><img src="/img/sol-estrella.png" alt=""></i>
+      <i class="vuela vuela--2" aria-hidden="true"><img src="/img/sol-estrella.png" alt=""></i>
+      <i class="vuela vuela--3" aria-hidden="true"><img src="/img/sol-estrella.png" alt=""></i>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="banda banda--papel pequena ficha-libro">
-    <div class="separador" aria-hidden="true"><img src="img/estrella.png" alt="" width="209" height="203"></div>
-    <div class="columna ficha">
-      <h2>Hecho para manos pequeñas</h2>
-      <ul class="detalles">
-        <li><img src="img/estrella.png" alt="" width="209" height="203"><span><strong>18 × 18 cm, 24 páginas</strong>Un tamaño cómodo para que lo sujeten y pasen las páginas ellos solos.</span></li>
-        <li><img src="img/estrella.png" alt="" width="209" height="203"><span><strong>Para leerlo una y otra vez</strong>Imposible de romper o rasgar: páginas de plástico libre de PVC que aguantan el agua y se limpian con un paño. Sí, también si estáis merendando plátano.</span></li>
-        <li><img src="img/estrella.png" alt="" width="209" height="203"><span><strong>Espiral y esquinas redondeadas</strong>Se abre del todo y se queda abierto solo, en la mesa o en el suelo, donde os pille. Y sin picos que se claven.</span></li>
-        <li><img src="img/estrella.png" alt="" width="209" height="203"><span><strong>Escrito e ilustrado a mano</strong>Por una madre que lo hizo primero para sus hijos.</span></li>
-        <li><img src="img/estrella.png" alt="" width="209" height="203"><span><strong>Impreso en España</strong>En tiradas pequeñas y cuidadas.</span></li>
-      </ul>
+<section class="seccion seccion--arena">
+  <div class="envoltorio">
+    <h2 class="centro">Un cuento para leer juntos</h2>
+    <div class="tres-col">
+      <div><h3>Lo siguen ellos solos</h3><p>Pocas palabras, y rimadas. Al poco tiempo serán ellos los que os lo «lean» a vosotros.</p></div>
+      <div><h3>Para hablar de esperar</h3><p>Cada uno tiene su espera. Este cuento os da una manera sencilla de hablar con ellos de confiar en Dios mientras tanto.</p></div>
+      <div><h3>Una página para vosotros</h3><p>Al final, una reflexión para los mayores: para seguir la conversación en casa y para vuestras propias esperas.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="banda" id="aviso">
-    <div class="cielo" data-n="14" aria-hidden="true"></div>
-    <div class="aviso">
-      <img class="estrella-aviso" src="img/estrella.png" alt="" width="209" height="203">
-      <h2>Antes que a nadie</h2>
-      <p>Dejadnos vuestro correo. La mañana del 6 de enero, día de Reyes, os escribiremos primero a vosotros.</p>
-      <form id="form-aviso" novalidate>
-        <label class="campo" for="nombre">Tu nombre
-          <input id="nombre" type="text" name="nombre" autocomplete="given-name">
-        </label>
-        <label class="campo" for="email">Tu correo
-          <input id="email" type="email" name="email" autocomplete="email" required>
-        </label>
-        <label class="permiso" for="permiso">
-          <input id="permiso" type="checkbox" name="permiso" required>
-          <span>Quiero que me aviséis el 6 de enero. Podéis darme de baja cuando queráis. He leído la <a href="legal.html#privacidad">política de privacidad</a>.</span>
-        </label>
-        <button class="boton" type="submit" id="enviar">Quiero ser de los primeros</button>
-        <p class="mensaje" id="mensaje" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-  <section class="banda despedida">
-    <div class="columna">
-      <p class="hasta">Nos vemos el 6 de enero.</p>
-      <p>Mientras tanto, os esperamos en Instagram.</p>
-      <a class="instagram" href="https://www.instagram.com/laestrellaquebrilla.editorial/" aria-label="Seguir a La Estrella que Brilla en Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
-    </div>
-  </section>
-</main>
+<section class="seccion">
+  <div class="envoltorio">
+    <h2 class="centro">Hecho para manos pequeñas</h2>
+    {% include detalles.html %}
+  </div>
+</section>
 
-<footer>
-  <p class="marca">La Estrella que Brilla</p>
-  <p>Cuentos sencillos sobre cosas grandes · <a href="legal.html">Aviso legal y privacidad</a></p>
-  <p>Si queréis contarnos algo, escribidnos a <a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a></p>
-</footer>
-<script src="js/cielo.js"></script>
-<script src="js/aviso.js"></script>
-<script src="js/libro.js"></script>
-</body></html>
+{% include aviso.html %}
