@@ -74,7 +74,7 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
 .cg-frase { font-size: clamp(1.35rem, 2.4vw, 1.7rem); font-style: italic; line-height: 1.4; max-width: 24ch; }
 .cg-quien { margin: 1.4rem 0 2rem; max-width: 40ch; }
 .cg-datos { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: 1.2rem; font-size: 1rem; font-style: italic; opacity: .85; }
-.cg-datos span::before { content: ''; display: inline-block; width: 14px; height: 14px; margin-right: .4rem; vertical-align: -1px; background: url(/img/sol-estrella.png) center / contain no-repeat; }
+.cg-datos span::before { content: ''; display: inline-block; width: 14px; height: 14px; margin-right: .4rem; vertical-align: -1px; background: url(/img/estrella.png) center / contain no-repeat; }
 /* Así es un correo: muestra, no explica */
 .cg-correo { background: #fff; border-radius: 18px; box-shadow: 0 30px 60px rgba(22,45,70,.16), 0 2px 6px rgba(22,45,70,.08); overflow: hidden; transform: rotate(1.5deg); max-width: 460px; justify-self: center; width: 100%; }
 .cg-correo-cab { background: var(--azul); color: var(--papel); text-align: center; padding: 1.6rem 1rem 1.3rem; }
@@ -251,7 +251,7 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
 .envio-linea { font-size: 1.02rem; margin-bottom: 1.4rem; }
 .boton--grande { width: 100%; min-height: 60px; font-size: 1.3rem; }
 .confianza { list-style: none; margin: 1.4rem 0 .6rem; padding: 0; display: grid; gap: .7rem; font-size: 1.05rem; line-height: 1.45; }
-.confianza li { padding-left: 1.7rem; background: url(/img/sol-estrella.png) 0 .2rem / 18px no-repeat; }
+.confianza li { padding-left: 1.7rem; background: url(/img/estrella.png) 0 .2rem / 18px no-repeat; }
 .ficha-mini { font-size: .95rem; font-style: italic; opacity: .8; border-top: 1px solid var(--linea); padding-top: 1rem; margin-top: .6rem; }
 .cuento-texto { max-width: 34ch; margin: 1.5rem auto 0; font-family: var(--mali); font-size: clamp(1.35rem, 2.6vw, 1.75rem); line-height: 1.6; text-align: center; display: grid; gap: 1.4rem; }
 .paginas h2 { font-size: clamp(2rem, 4vw, 2.7rem); }
@@ -331,3 +331,27 @@ details p { margin-top: .6rem; }
 .libro-portada img { border-radius: 12px; box-shadow: 0 30px 60px rgba(22,45,70,.25); transform: rotate(2deg); }
 @media (max-width: 860px) { .libro-portada .envoltorio { grid-template-columns: minmax(0, 1fr); } .libro-portada img { max-width: 360px; } }
 .mali { font-family: var(--mali); }
+
+/* Ajustes 15-dic (Paula): logo protagonista y centrado, iconos con la estrella del logo y centrados */
+.cab--landing { position: static; text-align: center; padding: clamp(1.6rem, 4vw, 2.6rem) 20px 0; }
+.cab-logo-grande { display: inline-block; }
+.cab-logo-grande img { width: clamp(150px, 20vw, 210px); }
+.ini-portada--centrada { padding-top: clamp(1.5rem, 4vw, 2.5rem); }
+.ini-portada--centrada .envoltorio { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
+.ini-portada--centrada h1 { max-width: 14ch; margin-inline: auto; }
+.ini-portada--centrada .ini-sub { margin: 1rem auto 1.6rem; }
+.ini-portada--centrada .llegamos-web { margin-bottom: 2rem; }
+.ini-cuento--primero { padding-top: clamp(2rem, 5vw, 3.5rem); }
+.ini-cuento--primero .ini-cuento-img img { border-radius: 12px; box-shadow: 0 30px 60px rgba(22,45,70,.25); transform: rotate(-2deg); }
+.rasgos-web > div, .detalles-web li { justify-items: center; text-align: center; }
+.rasgos-web img, .detalles-web img { width: 42px; height: auto; }
+.confianza li { background-size: 18px auto; }
+.ini-montanas .ini-sol { right: auto; left: 30%; top: 2%; }
+@media (max-width: 860px) {
+  .ini-cuento--primero .envoltorio, .aviso-web .texto { text-align: center; justify-items: center; }
+  .ini-cuento--primero .ini-cuento-img img { max-width: 320px; margin: 0 auto; }
+  .ini-cuento--primero .ini-botones, .libro-portada .ini-botones { justify-content: center; }
+  .aviso-web .texto { margin-inline: auto; }
+  .libro-portada .envoltorio { text-align: center; justify-items: center; }
+  .llegamos-web { font-size: .95rem; }
+}
