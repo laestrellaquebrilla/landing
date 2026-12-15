@@ -1,0 +1,24 @@
+---
+layout: articulo
+title: Blog
+description: Ideas sencillas para vivir la fe en casa con los más pequeños, contadas por una madre.
+permalink: /blog/
+---
+<h1>Blog</h1>
+<p class="entradilla">Ideas sencillas para vivir la fe en casa con los más pequeños.</p>
+{% assign articulos = site.posts %}
+{% if articulos.size == 0 %}
+<p class="vacio">Muy pronto, los primeros artículos.</p>
+{% else %}
+<ul class="lista">
+{% for a in articulos %}
+  <li>
+    <a href="{{ a.url }}">
+      {% if a.image %}<img src="{{ a.image }}" alt="" loading="lazy">{% endif %}
+      <span class="t">{{ a.title }}</span>
+      <span class="d">{{ a.description }}</span>
+    </a>
+  </li>
+{% endfor %}
+</ul>
+{% endif %}

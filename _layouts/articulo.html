@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/icono-180.png">
+<link rel="stylesheet" href="/css/blog.css">
+</head>
+<body>
+<header><div class="cielo" data-n="10" aria-hidden="true"></div><a href="/"><img src="/img/logo-transparente.png" alt="La Estrella que Brilla · volver al inicio" width="520" height="400"></a></header>
+<main>
+{% if page.layout == "articulo" %}
+<article>
+  <p class="migas"><a href="/blog/">Blog</a></p>
+  <h1>{{ page.title }}</h1>
+  <p class="fecha">{{ page.date | date: "%-d" }} de {% assign m = page.date | date: "%-m" | minus: 1 %}{{ site.data.meses[m] }} de {{ page.date | date: "%Y" }}</p>
+  {% if page.image %}<img class="principal" src="{{ page.image }}" alt="{{ page.image_alt }}">{% endif %}
+  <div class="texto">{{ content }}</div>
+</article>
+<aside class="libro">
+  <a href="/las-tres-montanas-hermanas.html"><img src="/img/portada.jpg" alt="" width="1000" height="1000" loading="lazy"></a>
+  <div>
+    <p class="etiqueta">Nuestro primer cuento</p>
+    <p class="titulo">Las tres montañas hermanas</p>
+    <p>Una historia para aprender a confiar, incluso cuando parece que no pasa nada de nada.</p>
+    <a class="boton" href="/las-tres-montanas-hermanas.html">Ver el cuento por dentro</a>
+  </div>
+</aside>
+{% else %}
+{{ content }}
+{% endif %}
+</main>
+<footer>
+  <p class="marca">La Estrella que Brilla</p>
+  <p>Cuentos sencillos sobre cosas grandes · <a href="/legal.html">Aviso legal y privacidad</a></p>
+  <p>Si queréis contarnos algo, escribidnos a <a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a></p>
+</footer>
+<script src="/js/cielo.js"></script>
+</body>
+</html>

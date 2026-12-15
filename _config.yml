@@ -1,0 +1,14 @@
+# Configuración de la web (GitHub Pages construye el blog con Jekyll).
+title: La Estrella que Brilla
+description: Cuentos sencillos sobre cosas grandes. Historias para descubrir la fe desde pequeños.
+url: https://www.laestrellaquebrilla.com
+lang: es_ES
+timezone: Europe/Madrid
+permalink: /blog/:title/
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: articulo }
+exclude: [README.md, .pages.yml]
