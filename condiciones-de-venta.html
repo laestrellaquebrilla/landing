@@ -1,46 +1,13 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Condiciones de venta · La Estrella que Brilla</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="img/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="img/icono-180.png">
-<style>
-@font-face { font-family: 'Mali'; font-weight: 400; font-display: swap; src: url(fonts/mali-400-normal.woff2) format('woff2'); }
-@font-face { font-family: 'Mali'; font-weight: 700; font-display: swap; src: url(fonts/mali-700-normal.woff2) format('woff2'); }
-@font-face { font-family: 'Cardo'; font-weight: 400; font-display: swap; src: url(fonts/cardo-400-normal.woff2) format('woff2'); }
-:root { --azul: #162D46; --dorado: #F5B639; --papel: #F8F7F2; color-scheme: light; }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--papel); color: var(--azul); font-family: 'Cardo', Georgia, serif; font-size: 1.1rem; line-height: 1.6; }
-header { background: var(--azul); padding: 2rem 16px; text-align: center; position: relative; overflow: hidden; }
-header a { display: inline-block; }
-header > a img { width: 170px; height: auto; display: block; position: relative; z-index: 2; }
-.cielo { position: absolute; inset: 0; pointer-events: none; }
-.chispa { position: absolute; animation: titilar var(--t,5s) ease-in-out infinite; animation-delay: var(--r,0s); }
-.chispa img { width: 100%; height: 100%; display: block; }
-.punto { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #F8F7F2; opacity: .35; }
-@keyframes titilar { 0%,100% { opacity: .5; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.05); } }
-footer { background: var(--azul); color: var(--papel); text-align: center; padding: 2rem 16px 2.5rem; font-size: 1rem; }
-footer a { color: var(--papel); text-decoration-color: var(--dorado); }
-footer .marca { font-family: 'Mali', sans-serif; font-size: 1.15rem; margin: 0 0 .3rem; }
-footer p { margin: .2rem 0; }
-@media (prefers-reduced-motion: reduce) { .chispa { animation: none; } }
-main { max-width: 720px; margin: 0 auto; padding: 2.5rem 16px 4rem; }
-h1, h2, h3 { font-family: 'Mali', 'Comic Sans MS', sans-serif; font-weight: 700; line-height: 1.2; }
-h1 { font-size: 2rem; margin: 0 0 1.5rem; }
-h2 { font-size: 1.5rem; margin: 2.5rem 0 1rem; }
-h3 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; }
-a { color: var(--azul); }
-ul { padding-left: 1.2rem; }
-mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
-.volver { font-family: 'Mali', sans-serif; }
-</style>
-</head>
-<body>
-<header><div class="cielo" data-n="10" aria-hidden="true"></div><a href="./"><img src="img/logo-transparente.png" alt="La Estrella que Brilla · volver al inicio" width="520" height="400"></a></header>
-<main>
+---
+layout: web
+permalink: /condiciones-de-venta.html
+title: Condiciones de venta
+description: Cómo se compra en La Estrella que Brilla, envíos, devoluciones y garantía.
+noindex: true
+clase: pagina-legal
+scripts: []
+---
+<article class="legal">
 <h1>Condiciones de venta</h1>
 <p>Última actualización: <mark>[PENDIENTE: fecha de publicación]</mark></p>
 <p>Estas condiciones explican cómo se compra en www.laestrellaquebrilla.com, qué pasa con tu pedido y qué puedes hacer si algo no va bien. Al hacer un pedido las aceptas, así que te pedimos que las leas con calma.</p>
@@ -50,12 +17,12 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
 
 <h2>Qué vendemos y a qué precio</h2>
 <p>Cuentos ilustrados para niños, editados por La Estrella que Brilla. Cada cuento llega en su caja. El precio de cada cuento aparece en su página e incluye el IVA (4 %). Los gastos de envío se suman aparte y los ves antes de pagar.</p>
-<p>Al comprar te pedimos el nombre del niño o de los niños a los que va el cuento, porque lo escribimos a mano en la caja. Si no quieres darlo, puedes dejarlo en blanco o poner otra cosa.</p>
+<p>Al comprar te pedimos el nombre del niño o de los niños a los que va el cuento. Es obligatorio porque lo escribimos a mano, en dorado, en su sobre de la caja. Si son varios, escribe todos los nombres.</p>
 
 <h2>Cómo se paga</h2>
-<p>El pago se hace en la página segura de Stripe, nuestro proveedor de pagos, con tarjeta, Apple Pay, Google Pay o Bizum. Nosotros no vemos ni guardamos los datos de tu tarjeta. Cuando el pago se completa, recibes un recibo por correo y tu pedido queda confirmado.</p>
+<p>El pago se hace en la página segura de Stripe, nuestro proveedor de pagos, con tarjeta, Apple Pay o Google Pay. Nosotros no vemos ni guardamos los datos de tu tarjeta. Cuando el pago se completa, recibes un recibo por correo y tu pedido queda confirmado.</p>
 
-<h2>Envíos</h2>
+<h2 id="envios">Envíos</h2>
 <ul>
   <li>Enviamos a <mark>[PENDIENTE: zonas: península y Baleares; Canarias, Ceuta, Melilla y fuera de España más adelante]</mark>.</li>
   <li>Gastos de envío: <mark>[PENDIENTE: precio fijo por pedido]</mark>.</li>
@@ -63,7 +30,7 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
   <li>Si el paquete llega dañado, escríbenos con una foto en las primeras 48 horas y lo solucionamos.</li>
 </ul>
 
-<h2>Si cambias de opinión: 14 días para devolverlo</h2>
+<h2 id="desistimiento">Si cambias de opinión: 14 días para devolverlo</h2>
 <p>Tienes 14 días naturales desde que recibes el pedido para desistir de la compra sin dar ninguna explicación. Para hacerlo, escríbenos a <a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a> diciendo que quieres devolverlo (puedes usar el modelo de abajo, aunque no es obligatorio).</p>
 <ul>
   <li>Envíanos el cuento, con su caja, en los 14 días siguientes a avisarnos, a la dirección de arriba. Los gastos de la devolución corren de tu cuenta.</li>
@@ -84,13 +51,4 @@ Por la presente te comunico que desisto de mi contrato de venta del siguiente bi
 <h2>Si tienes un problema</h2>
 <p>Escríbenos a <a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a>: contestamos todos los correos. Si no llegamos a un acuerdo, puedes acudir a los servicios de consumo de tu comunidad autónoma. Estas condiciones se rigen por la ley española.</p>
 
-<p class="volver"><a href="./">Volver a La Estrella que Brilla</a></p>
-</main>
-<footer>
-  <p class="marca">La Estrella que Brilla</p>
-  <p>Cuentos sencillos sobre cosas grandes · <a href="https://www.instagram.com/laestrellaquebrilla.editorial/">Instagram</a></p>
-  <p>Si queréis contarnos algo, escribidnos a <a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a></p>
-</footer>
-<script src="js/cielo.js"></script>
-</body>
-</html>
+</article>

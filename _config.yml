@@ -10,5 +10,5 @@ plugins:
   - jekyll-seo-tag
 defaults:
   - scope: { path: "", type: posts }
-    values: { layout: articulo }
+    values: { layout: articulo, menu: blog }
 exclude: [README.md, .pages.yml]

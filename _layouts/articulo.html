@@ -2,16 +2,15 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
 <link rel="icon" href="/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/img/icono-180.png">
-<link rel="stylesheet" href="/css/blog.css">
+<link rel="stylesheet" href="/css/web.css">
 </head>
-<body>
-<header><div class="cielo" data-n="10" aria-hidden="true"></div><a href="/"><img src="/img/logo-transparente.png" alt="La Estrella que Brilla · volver al inicio" width="520" height="400"></a></header>
-<main>
+<body class="pagina-blog">
+{% include cabecera.html %}
+<main class="blog">
 {% if page.layout == "articulo" %}
 <article>
   <p class="migas"><a href="/blog/">Blog</a></p>
@@ -33,11 +32,6 @@
 {{ content }}
 {% endif %}
 </main>
-<footer>
-  <p class="marca">La Estrella que Brilla</p>
-  <p>Cuentos sencillos sobre cosas grandes · <a href="/legal.html">Aviso legal y privacidad</a></p>
-  <p>Si queréis contarnos algo, escribidnos a <a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a></p>
-</footer>
-<script src="/js/cielo.js"></script>
+{% include pie.html %}
 </body>
 </html>

@@ -1,0 +1,11 @@
+<header class="cab">
+  <div class="cab-dentro">
+    <a class="cab-logo" href="/"><img src="/img/logo-transparente.png" alt="La Estrella que Brilla, ir al inicio" width="520" height="400"></a>
+    <nav class="cab-menu" aria-label="Menú principal">
+      <a href="/las-tres-montanas-hermanas.html"{% if page.menu == "cuento" %} aria-current="page"{% endif %}>El cuento</a>
+      <a href="/cosas-grandes/"{% if page.menu == "cosas-grandes" %} aria-current="page"{% endif %}>Cosas grandes</a>
+      <a href="/blog/"{% if page.menu == "blog" %} aria-current="page"{% endif %}>Blog</a>
+    </nav>
+    <a class="cab-comprar" href="/las-tres-montanas-hermanas.html">Comprar el cuento</a>
+  </div>
+</header>

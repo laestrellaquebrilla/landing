@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{% seo %}
+{% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/icono-180.png">
+<link rel="stylesheet" href="/css/web.css">
+</head>
+<body class="{{ page.clase }}">
+{% include cabecera.html %}
+<main>
+{{ content }}
+</main>
+{% include pie.html %}
+{% for s in page.scripts %}<script src="{{ s }}"></script>
+{% endfor %}
+</body>
+</html>
