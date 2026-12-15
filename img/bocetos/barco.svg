@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img"><title>Portada provisional de El barco</title>
+<defs><filter id="lapiz"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter></defs>
+<rect x="6" y="6" width="388" height="388" rx="28" fill="#FFFDF7" stroke="#162D46" stroke-opacity=".25" stroke-width="2" stroke-dasharray="8 8"/>
+<g filter="url(#lapiz)" fill="none" stroke="#4A5D73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M100 250 L300 250 L270 300 L130 300 Z"/><path d="M200 250 L200 110 L285 230 L200 230"/><path d="M200 120 L130 230 L200 230"/><path d="M50 320 q25 -12 50 0 q25 12 50 0 q25 -12 50 0 q25 12 50 0 q25 -12 50 0 q25 12 50 0" stroke="#5B86B0"/></g><text x="200" y="378" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#4A5D73">Boceto · lo dibuja Paula</text></svg>
