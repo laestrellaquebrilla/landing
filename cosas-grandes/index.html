@@ -1,0 +1,79 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="/">
+<title>Cosas grandes · Un correo al mes de La Estrella que Brilla</title>
+<meta name="description" content="Un correo al mes para preparar con tiempo lo que viene. Lo escribe Paula, madre de Sofía y de Lucas, que también escribe los cuentos de La Estrella que Brilla.">
+<meta property="og:title" content="Cosas grandes · La Estrella que Brilla"><meta property="og:description" content="Un correo al mes para preparar con tiempo lo que viene."><meta property="og:image" content="https://www.laestrellaquebrilla.com/img/escena-01.jpg">
+<link rel="canonical" href="https://www.laestrellaquebrilla.com/cosas-grandes/">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/cosas-grandes.css">
+</head><body>
+<main>
+  <section class="banda cg-cabecera">
+    <div class="cielo" data-n="10" aria-hidden="true"></div>
+    <div class="columna">
+      <a href="./" class="cg-logo"><img src="img/logo-transparente.png" alt="La Estrella que Brilla, ir al inicio" width="520" height="400"></a>
+      <img class="cg-estrella" src="img/estrella.png" alt="" width="209" height="203">
+      <h1>Cosas grandes</h1>
+      <p class="subtitulo">Un correo al mes para preparar con tiempo lo que viene.</p>
+      <a class="boton" href="cosas-grandes/#apuntarse">Quiero recibirla cada mes</a>
+    </div>
+  </section>
+
+  <section class="banda banda--papel">
+    <div class="columna estrecha cg-carta">
+      <p>Soy Paula, madre de Sofía y de Lucas y esposa antes de nada. También escribo los cuentos de La Estrella que Brilla.</p>
+      <p>Me gusta llegar con tiempo a lo que viene: la Cuaresma, el mes de mayo, la vuelta al cole. Por eso, una vez al mes, unos días antes, te cuento cómo lo estoy viviendo yo, con lo que voy aprendiendo y con lo que todavía me cuesta.</p>
+      <p>Lo que pienso. Una idea para vivirlo como madre y otra como esposa. Algo divertido para hacer con los pequeños en dos minutos, sin materiales. Y al final, rezamos unas por otras: mándame tu intención y ese mes la llevamos entre todas.</p>
+      <img class="cg-firma" src="img/correo/firma-paula.png" alt="Paula" width="300" height="120">
+    </div>
+  </section>
+
+  <section class="banda">
+    <div class="columna">
+      <h2>Lo que viene este año</h2>
+      <ol class="cg-ano">
+        <li><span>Febrero</span>Cuaresma</li>
+        <li><span>Marzo</span>Semana Santa</li>
+        <li><span>Mayo</span>El mes de María</li>
+        <li><span>Septiembre</span>Vuelta al cole</li>
+        <li><span>Noviembre</span>Todos los Santos</li>
+        <li><span>Diciembre</span>Adviento</li>
+      </ol>
+      <p class="cg-nota">Un correo unos días antes de cada momento. Se lee en dos o tres minutos.</p>
+    </div>
+  </section>
+
+  <section class="banda" id="apuntarse">
+    <div class="cielo" data-n="12" aria-hidden="true"></div>
+    <div class="aviso">
+      <img class="estrella-aviso" src="img/estrella.png" alt="" width="209" height="203">
+      <h2>Cosas grandes</h2>
+      <p>El primero llega antes de la Cuaresma.</p>
+      <form id="form-cg" novalidate>
+        <label class="campo" for="nombre">Tu nombre
+          <input id="nombre" type="text" name="nombre" autocomplete="given-name">
+        </label>
+        <label class="campo" for="email">Tu correo
+          <input id="email" type="email" name="email" autocomplete="email" required>
+        </label>
+        <label class="permiso" for="permiso">
+          <input id="permiso" type="checkbox" name="permiso" required>
+          <span>Quiero recibir Cosas grandes una vez al mes. Puedo darme de baja cuando quiera. He leído la <a href="legal.html#privacidad">política de privacidad</a>.</span>
+        </label>
+        <button class="boton" type="submit" id="enviar">Quiero recibirla cada mes</button>
+        <p class="mensaje" id="mensaje" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="marca">La Estrella que Brilla</p>
+  <p>Cuentos sencillos sobre cosas grandes · <a href="legal.html">Aviso legal y privacidad</a></p>
+  <p>Si quieres contarme algo, escríbeme a <a href="mailto:hola@laestrellaquebrilla.com">hola@laestrellaquebrilla.com</a></p>
+</footer>
+<script src="js/cielo.js"></script>
+<script src="js/cosas-grandes.js"></script>
+</body></html>
