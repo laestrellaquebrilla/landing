@@ -22,4 +22,12 @@
     var visto = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { caja.classList.add('asomo'); visto.disconnect(); } }, { threshold: 0.6 });
     visto.observe(caja);
   }
+  /* La caja se abre cuando se ve */
+  var escena = document.querySelector('.caja-escena');
+  if (escena) {
+    if ('IntersectionObserver' in window) {
+      var abre = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { escena.classList.add('abierta'); abre.disconnect(); } }, { threshold: 0.55 });
+      abre.observe(escena);
+    } else { escena.classList.add('abierta'); }
+  }
 })();
