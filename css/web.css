@@ -242,7 +242,7 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
 .envio-linea { font-size: 1.02rem; margin-bottom: 1.4rem; }
 .boton--grande { width: 100%; min-height: 60px; font-size: 1.3rem; }
 .confianza { list-style: none; margin: 1.4rem 0 .6rem; padding: 0; display: grid; gap: .7rem; font-size: 1.05rem; line-height: 1.45; }
-.confianza li { padding-left: 1.7rem; background: url(/img/sol-estrella.png) 0 .2rem / 18px no-repeat; }
+.confianza li { padding-left: 1.7rem; background: url(/img/estrella.png) 0 .2rem / 18px no-repeat; }
 .ficha-mini { font-size: .95rem; font-style: italic; opacity: .8; border-top: 1px solid var(--linea); padding-top: 1rem; margin-top: .6rem; }
 .cuento-texto { max-width: 34ch; margin: 1.5rem auto 0; font-family: var(--mali); font-size: clamp(1.35rem, 2.6vw, 1.75rem); line-height: 1.6; text-align: center; display: grid; gap: 1.4rem; }
 .paginas h2 { font-size: clamp(2rem, 4vw, 2.7rem); }
@@ -357,3 +357,6 @@ details p { margin-top: .6rem; }
 .boton.enviando::before { content: ''; width: 18px; height: 18px; background: url(/img/estrella.png) center / contain no-repeat; animation: girar 1.4s linear infinite; }
 @keyframes girar { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .boton.enviando::before { animation: none; } }
+.detalles-web li, .pilares-lista > div { justify-items: center; text-align: center; }
+.detalles-web img { width: 42px; height: auto; }
+.ini-cg .antetitulo { color: var(--papel); opacity: .8; margin: 0; }
