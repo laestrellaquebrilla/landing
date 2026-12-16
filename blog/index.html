@@ -1,15 +1,18 @@
 ---
 layout: articulo
-title: Blog
-description: Ideas sencillas para vivir la fe en casa con los más pequeños, contadas por una madre.
+title: Preguntas grandes
+description: Lo que preguntan los pequeños, y lo que nos preguntamos los mayores, contado sencillo. Con la fe y con lo que sabemos de cómo crecen los niños.
 permalink: /blog/
 menu: blog
 ---
-<h1>Blog</h1>
-<p class="entradilla">Ideas sencillas para vivir la fe en casa con los más pequeños.</p>
+<div class="pg-cab">
+  <img src="/img/estrella.png" alt="" width="209" height="203">
+  <h1>Preguntas grandes</h1>
+  <p class="entradilla">Lo que preguntan los pequeños, y lo que nos preguntamos los mayores, contado sencillo.</p>
+</div>
 {% assign articulos = site.posts %}
 {% if articulos.size == 0 %}
-<p class="vacio">Muy pronto, los primeros artículos.</p>
+<p class="vacio">Muy pronto, las primeras.</p>
 {% else %}
 <ul class="lista">
 {% for a in articulos %}
@@ -23,3 +26,5 @@ menu: blog
 {% endfor %}
 </ul>
 {% endif %}
+{% include tarjeta-cg.html %}
+<p class="pg-insta">En Instagram compartimos las preguntas que hacen otros niños: <a href="https://www.instagram.com/laestrellaquebrilla.editorial/" target="_blank" rel="noopener">@laestrellaquebrilla.editorial</a></p>

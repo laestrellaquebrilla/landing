@@ -41,7 +41,7 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
   .cab-dentro { flex-wrap: wrap; gap: .2rem 1rem; padding-block: .4rem .2rem; }
   .cab-logo img { width: 64px; }
   .cab-comprar { margin-left: auto; font-size: .95rem; padding: .45rem 1rem; }
-  .cab-menu { order: 3; width: 100%; margin: 0; justify-content: space-between; gap: .5rem; font-size: .9rem; padding-bottom: .3rem; white-space: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .cab-menu { order: 3; width: 100%; margin: 0; justify-content: center; flex-wrap: wrap; gap: 0 1.1rem; font-size: .9rem; padding-bottom: .3rem; white-space: nowrap; }
   .cab { position: static; }
 }
 
@@ -338,3 +338,13 @@ details p { margin-top: .6rem; }
 .qs-escena h3 { font-family: var(--mali); font-weight: 400; font-size: clamp(1.5rem, 3vw, 1.9rem); margin: 0 0 .8rem; }
 .qs-escena p { margin: 0 0 .8rem; font-size: 1.15rem; }
 @media (max-width: 860px) { .qs-escena { grid-template-columns: minmax(0, 1fr); } }
+/* Preguntas grandes (blog) */
+.pg-cab { text-align: center; }
+.pg-cab img { width: 50px; margin: 0 auto 1rem; }
+.pg-insta { text-align: center; margin-top: 2.5rem; font-size: 1.05rem; }
+.tarjeta-cg { margin-top: 3rem; }
+.tarjeta-cg .titulo-cg { font-family: var(--mali); font-weight: 700; font-size: clamp(2rem, 4vw, 2.4rem); line-height: 1.1; margin: .2rem 0 .8rem; }
+.autora { margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid var(--linea); display: flex; gap: 1.2rem; align-items: center; }
+.autora img { width: 110px; flex-shrink: 0; }
+.autora p { margin: 0; font-style: italic; font-size: 1.05rem; }
+.blog .texto h2 + ol, .blog .texto ol:last-child { font-size: .98rem; }
