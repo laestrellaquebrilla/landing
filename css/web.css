@@ -91,7 +91,7 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
 .cg-dia li p { margin: 0; font-size: 1.08rem; line-height: 1.5; }
 .cg-para { text-align: center; }
 .cg-para .texto { max-width: 34ch; margin: 0 auto; display: grid; gap: 1rem; font-size: clamp(1.25rem, 2.4vw, 1.45rem); line-height: 1.55; }
-.cg-para .corto { font-family: var(--mali); color: var(--dorado); }
+.cg-para .corto { font-family: var(--mali); }
 .cg-abajo { text-align: center; }
 .cg-abajo .compartir { margin-top: 2.4rem; font-size: 1.12rem; }
 .cg-abajo .compartir button { font: inherit; font-family: var(--mali); background: none; border: 0; color: var(--azul); text-decoration: underline; text-decoration-color: var(--dorado); text-decoration-thickness: 2px; text-underline-offset: 4px; cursor: pointer; padding: 0; }
@@ -293,3 +293,20 @@ details p { margin-top: .6rem; }
 .error-404 img { width: min(300px, 70%); margin: 0 auto 1.5rem; mix-blend-mode: multiply; }
 .error-404 h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); margin-bottom: 1rem; }
 .error-404 .ini-botones { margin-top: 2rem; }
+
+/* Voz de Paula en primera persona, con su firma */
+.cita-paula { font-style: italic; font-size: 1.3rem; line-height: 1.55; }
+.quien-hace .firma { width: 140px; margin: .2rem 0 1rem; }
+.qs-grande { text-align: center; }
+.qs-grande blockquote { margin: 0 auto; max-width: 30ch; font-family: var(--mali); font-size: clamp(1.6rem, 3.6vw, 2.3rem); line-height: 1.35; }
+.qs-grande cite { display: block; margin-top: 1rem; font-family: var(--cardo); font-style: italic; font-size: 1.05rem; opacity: .85; }
+.qs-grande .estrella { width: 54px; margin: 0 auto 1.4rem; }
+.qs-grande .debajo { max-width: 40ch; margin: 2.2rem auto 0; font-size: 1.25rem; }
+.qs-carta .texto { display: grid; gap: 1rem; font-size: 1.2rem; }
+.qs-carta .firma { width: 150px; }
+.qs-cg { text-align: center; }
+.qs-cg img { width: 50px; margin: 0 auto 1rem; }
+.qs-cg h2 { font-family: var(--mali); font-size: clamp(2rem, 4vw, 2.6rem); margin: 0 0 .8rem; }
+.qs-cg p { max-width: 34ch; margin: 0 auto 1.6rem; font-size: 1.25rem; }
+.pilares .tres-col > div { text-align: center; }
+.icono-estrella { width: 40px; height: 40px; margin: 0 auto .8rem; display: block; }
