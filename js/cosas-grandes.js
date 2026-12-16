@@ -1,5 +1,5 @@
 /* Formularios de «Cosas grandes» (arriba y abajo). Mientras falte el id del formulario de MailerLite, la página funciona como vista previa. */
-var MAILERLITE_CG = { cuenta: '2096244', formulario: '' };
+var MAILERLITE_CG = { cuenta: '2096244', formulario: '207012193511671291' };
 
 (function () {
   document.querySelectorAll('.form-cg').forEach(function (form) {
