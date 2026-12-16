@@ -348,3 +348,7 @@ details p { margin-top: .6rem; }
 .autora img { width: 110px; flex-shrink: 0; }
 .autora p { margin: 0; font-style: italic; font-size: 1.05rem; }
 .blog .texto h2 + ol, .blog .texto ol:last-child { font-size: .98rem; }
+.blog .vacio { text-align: center; margin-top: 2.5rem; }
+.blog .vacio img { width: min(320px, 80%); border-radius: 16px; margin: 0 auto 1rem; }
+.blog .vacio p { font-style: italic; font-size: 1.2rem; }
+.qs-cg-tarjeta .boton, .cg-form .boton { white-space: nowrap; padding-inline: 1.3rem; }
