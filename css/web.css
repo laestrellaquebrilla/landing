@@ -360,3 +360,8 @@ details p { margin-top: .6rem; }
 .detalles-web li, .pilares-lista > div { justify-items: center; text-align: center; }
 .detalles-web img { width: 42px; height: auto; }
 .ini-cg .antetitulo { color: var(--papel); opacity: .8; margin: 0; }
+/* Visor de páginas como libro abierto */
+.pasador { max-width: 1000px; }
+.pasador-hojas { aspect-ratio: 2 / 1; background: var(--arena); }
+.pasador-hojas > img.sola { object-fit: contain; object-position: right center; }
+.pasador-hojas::after { content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 30px; transform: translateX(-50%); background: linear-gradient(to right, transparent, rgba(22,45,70,.12), transparent); pointer-events: none; z-index: 2; }
