@@ -12,7 +12,7 @@ var MAILERLITE_CG = { cuenta: '2096244', formulario: '207012193511671291' };
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisa el correo: parece que le falta algo.', true); form.email.focus(); return; }
       if (!form.permiso.checked) { decir('Marca la casilla para que pueda escribirte.', true); return; }
       if (!MAILERLITE_CG.formulario) { decir('Vista previa: todavía no guarda correos. Al apuntarse se abrirá la página de gracias.'); return; }
-      btn.disabled = true;
+      btn.disabled = true; btn.classList.add('enviando');
       var datos = new FormData();
       datos.append('fields[email]', email);
       datos.append('fields[name]', form.nombre.value.trim());
@@ -22,9 +22,9 @@ var MAILERLITE_CG = { cuenta: '2096244', formulario: '207012193511671291' };
         .then(function (r) { return r.json(); })
         .then(function (r) {
           if (r && r.success) { window.location.href = '/cosas-grandes/gracias/'; }
-          else { decir('No he podido guardar tu correo. Prueba otra vez en un momento.', true); btn.disabled = false; }
+          else { decir('Algo se ha quedado por el camino. Prueba otra vez en un momento.', true); btn.disabled = false; btn.classList.remove('enviando'); }
         })
-        .catch(function () { decir('No he podido guardar tu correo. Prueba otra vez en un momento.', true); btn.disabled = false; });
+        .catch(function () { decir('Algo se ha quedado por el camino. Prueba otra vez en un momento.', true); btn.disabled = false; btn.classList.remove('enviando'); });
     });
   });
 

@@ -16,7 +16,7 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
     var gracias = 'Gracias por estar aquí desde el principio.';
     if (!MAILERLITE.cuenta || !MAILERLITE.formulario) { decir('Vista previa: así se verá el mensaje. ' + gracias); return; }
 
-    btn.disabled = true;
+    btn.disabled = true; btn.classList.add('enviando');
     var datos = new FormData();
     datos.append('fields[email]', email);
     datos.append('fields[name]', form.nombre.value.trim());
@@ -26,10 +26,10 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
       .then(function (r) { return r.json(); })
       .then(function (r) {
         if (r && r.success) { form.reset(); decir(gracias); window.location.href = 'gracias.html'; }
-        else { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); }
+        else { decir('Algo se ha quedado por el camino. Probad otra vez en un momento.', true); }
       })
-      .catch(function () { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); })
-      .then(function () { btn.disabled = false; });
+      .catch(function () { decir('Algo se ha quedado por el camino. Probad otra vez en un momento.', true); })
+      .then(function () { btn.disabled = false; btn.classList.remove('enviando'); });
   });
 })();
 

@@ -352,3 +352,8 @@ details p { margin-top: .6rem; }
 .blog .vacio img { width: min(320px, 80%); border-radius: 16px; margin: 0 auto 1rem; }
 .blog .vacio p { font-style: italic; font-size: 1.2rem; }
 .qs-cg-tarjeta .boton, .cg-form .boton { white-space: nowrap; padding-inline: 1.3rem; }
+/* Detalles del universo */
+::selection { background: rgba(245,182,57,.45); color: var(--azul); }
+.boton.enviando::before { content: ''; width: 18px; height: 18px; background: url(/img/estrella.png) center / contain no-repeat; animation: girar 1.4s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .boton.enviando::before { animation: none; } }
