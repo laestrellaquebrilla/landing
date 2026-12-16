@@ -1,0 +1,36 @@
+{%- comment -%}
+Ficha del libro para Google (Book + Product). Se activa con «libro: true» en la página.
+Si cambia el precio o la disponibilidad, cambiadlo aquí.
+{%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Book", "Product"],
+  "@id": "{{ site.url }}/las-tres-montanas-hermanas/#libro",
+  "name": "Las tres montañas hermanas",
+  "description": "Un cuento sobre esperar cuando parece que no pasa nada. Para niños de 3 a 6 años, ilustrado a mano. Se vende en su caja, con detalles para los pequeños y para los mayores.",
+  "url": "{{ site.url }}/las-tres-montanas-hermanas/",
+  "image": ["{{ site.url }}/img/portada.jpg", "{{ site.url }}/img/escena-01.jpg", "{{ site.url }}/img/escena-02.jpg"],
+  "isbn": "9791399349801",
+  "gtin13": "9791399349801",
+  "sku": "9791399349801",
+  "numberOfPages": 24,
+  "inLanguage": "es",
+  "typicalAgeRange": "3-6",
+  "genre": ["Infantil", "Religión"],
+  "author": {"@type": "Person", "name": "{{ site.author.name }}", "url": "{{ site.author.url }}"},
+  "illustrator": {"@type": "Person", "name": "{{ site.author.name }}", "url": "{{ site.author.url }}"},
+  "publisher": {"@type": "Organization", "name": "La Estrella que Brilla", "url": "{{ site.url }}/", "logo": "{{ site.url }}{{ site.logo }}"},
+  "brand": {"@type": "Brand", "name": "La Estrella que Brilla"},
+  "countryOfOrigin": "ES",
+  "offers": {
+    "@type": "Offer",
+    "url": "{{ site.url }}/las-tres-montanas-hermanas/",
+    "price": "24.90",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {"@type": "Organization", "name": "La Estrella que Brilla"}
+  }
+}
+</script>

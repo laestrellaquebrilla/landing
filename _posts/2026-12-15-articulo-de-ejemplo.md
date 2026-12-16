@@ -8,7 +8,7 @@ Este es un artículo de ejemplo para ver cómo queda el diseño.
 
 ## Un subtítulo
 
-Un párrafo con **negrita**, *cursiva* y un [enlace al cuento](/las-tres-montanas-hermanas.html).
+Un párrafo con **negrita**, *cursiva* y un [enlace al cuento](/las-tres-montanas-hermanas/).
 
 > Una cita destacada queda así.
 

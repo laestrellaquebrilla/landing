@@ -8,7 +8,19 @@ permalink: /blog/:title/
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
+  - jekyll-redirect-from
+# Para Google: quién firma, logo y redes de la editorial.
+logo: /img/logo.png
+author:
+  name: Paula
+  url: https://www.laestrellaquebrilla.com/quienes-somos/
+social:
+  name: La Estrella que Brilla
+  links:
+    - https://www.instagram.com/laestrellaquebrilla.editorial/
 defaults:
+  - scope: { path: "gracias.html" }
+    values: { sitemap: false }
   - scope: { path: "", type: posts }
     values: { layout: articulo, menu: blog }
 exclude: [README.md, .pages.yml]

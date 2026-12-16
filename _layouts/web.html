@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {% seo %}
 {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+{% if page.libro %}{% include datos-libro.html %}{% endif %}
 <link rel="icon" href="/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/img/icono-180.png">
 <link rel="stylesheet" href="/css/web.css">

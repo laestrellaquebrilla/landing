@@ -15,7 +15,7 @@
 <article>
   <p class="migas"><a href="/blog/">Preguntas grandes</a></p>
   <h1>{{ page.title }}</h1>
-  <p class="fecha">{{ page.date | date: "%-d" }} de {% assign m = page.date | date: "%-m" | minus: 1 %}{{ site.data.meses[m] }} de {{ page.date | date: "%Y" }}</p>
+  <p class="fecha">{{ page.date | date: "%-d" }} de {% assign m = page.date | date: "%-m" | minus: 1 %}{{ site.data.meses[m] }} de {{ page.date | date: "%Y" }} · <a href="/quienes-somos/" rel="author">Escrito por {{ site.author.name }}</a></p>
   {% if page.image %}<img class="principal" src="{{ page.image }}" alt="{{ page.image_alt }}">{% endif %}
   <div class="texto">{{ content }}</div>
   <footer class="autora">
@@ -24,12 +24,12 @@
   </footer>
 </article>
 <aside class="libro">
-  <a href="/las-tres-montanas-hermanas.html"><img src="/img/portada.jpg" alt="" width="1000" height="1000" loading="lazy"></a>
+  <a href="/las-tres-montanas-hermanas/"><img src="/img/portada.jpg" alt="" width="1000" height="1000" loading="lazy"></a>
   <div>
     <p class="etiqueta">Nuestro primer cuento</p>
     <p class="titulo">Las tres montañas hermanas</p>
     <p>Un cuento sobre esperar cuando parece que no pasa nada.</p>
-    <a class="boton" href="/las-tres-montanas-hermanas.html">Ver el cuento por dentro</a>
+    <a class="boton" href="/las-tres-montanas-hermanas/">Ver el cuento por dentro</a>
   </div>
 </aside>
 {% include tarjeta-cg.html %}
