@@ -16,7 +16,7 @@
   <p class="migas"><a href="/blog/">Preguntas grandes</a></p>
   <h1>{{ page.title }}</h1>
   <p class="fecha">{{ page.date | date: "%-d" }} de {% assign m = page.date | date: "%-m" | minus: 1 %}{{ site.data.meses[m] }} de {{ page.date | date: "%Y" }} · <a href="/quienes-somos/" rel="author">Escrito por {{ site.author.name }}</a></p>
-  {% if page.image %}<img class="principal" src="{{ page.image }}" alt="{{ page.image_alt }}">{% endif %}
+  {% assign img_existe = site.static_files | where: "path", page.image | first %}{% if img_existe %}<img class="principal" src="{{ page.image }}" alt="{{ page.image_alt }}">{% endif %}
   <div class="texto">{{ content }}</div>
   <footer class="autora">
     <img src="/img/correo/firma-paula.png" alt="Paula" width="420" height="365" loading="lazy">

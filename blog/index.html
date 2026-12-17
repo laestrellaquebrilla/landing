@@ -18,7 +18,7 @@ menu: blog
 {% for a in articulos %}
   <li>
     <a href="{{ a.url }}">
-      {% if a.image %}<img src="{{ a.image }}" alt="" loading="lazy">{% endif %}
+      {% assign img_existe = site.static_files | where: "path", a.image | first %}{% if img_existe %}<img src="{{ a.image }}" alt="" loading="lazy">{% endif %}
       <span class="t">{{ a.title }}</span>
       <span class="d">{{ a.description }}</span>
     </a>
