@@ -3,7 +3,7 @@ title: "¿Dónde está Dios? Cómo explicárselo a un niño pequeño"
 description: "Cómo explicar a un niño de 3 a 6 años dónde está Dios: una respuesta sencilla para hoy, lo que enseña la Iglesia y cómo piensa un niño a esta edad."
 date: 2027-01-06
 image: /img/blog/donde-esta-dios-ninos.jpg
-image_alt: "Dibujo de un niño en la hierba que mira el cielo, con el sol y el viento"
+image_alt: "El sol y el viento sobre unas colinas verdes"
 published: false
 ---
 

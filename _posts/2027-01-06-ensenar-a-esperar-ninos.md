@@ -3,7 +3,7 @@ title: "Cómo enseñar a esperar a un niño pequeño (y por qué le cuesta tanto
 description: "Por qué a un niño de 3 a 6 años le cuesta tanto esperar, qué dice la ciencia sobre la paciencia y cómo enseñarle a esperar en casa, también desde la fe."
 date: 2027-01-06
 image: /img/blog/ensenar-a-esperar-ninos.jpg
-image_alt: "Dibujo de una maceta con un brote pequeño y tres círculos para contar los días"
+image_alt: "Una maceta con un brote pequeño y tres círculos para contar los días"
 published: false
 ---
 
