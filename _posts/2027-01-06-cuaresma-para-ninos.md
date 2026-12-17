@@ -3,7 +3,7 @@ title: "Cómo explicar la Cuaresma a los niños pequeños y vivirla en casa"
 description: "Qué es la Cuaresma explicado a niños de 3 a 6 años, qué enseña la Iglesia y ideas sencillas para vivirla en casa, sin materiales y sin agobios."
 date: 2027-01-06
 image: /img/blog/cuaresma-para-ninos.jpg
-image_alt: "PENDIENTE: describir la ilustración cuando esté hecha"
+image_alt: "Dibujo de un camino morado que sube por una colina verde hacia el sol"
 published: false
 ---
 

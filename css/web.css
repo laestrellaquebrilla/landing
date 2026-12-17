@@ -369,3 +369,7 @@ details p { margin-top: .6rem; }
 .qs-coleccion .taller { border: 1.5px dashed rgba(248,247,242,.4); }
 .taller img { width: 46px; }
 .taller span { font-family: var(--mali); color: var(--papel); font-size: 1.1rem; }
+.dibujo { margin: 0; }
+.dibujo img { width: 100%; height: auto; display: block; }
+.pilares-lista .dibujo { max-width: 260px; width: 100%; }
+.quien-hace .dibujo, .caja-web .dibujo { max-width: 440px; width: 100%; justify-self: center; }
