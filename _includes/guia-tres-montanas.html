@@ -10,7 +10,7 @@
 <article class="seccion guia">
   <div class="envoltorio estrecho">
     <nav class="preg-indice" aria-label="Partes de la guía">
-      <a href="#de-que-habla">De qué habla</a><a href="#detras">Lo que hay detrás</a><a href="#no-dice">Lo que no dice</a><a href="#hablar">Para hablar con ellos</a><a href="#juegos">Los juegos</a><a href="#oracion">Una oración</a>
+      <a href="#de-que-habla">De qué habla</a><a href="#detras">Lo que hay detrás</a><a href="#no-dice">Lo que no dice</a><a href="#hablar">Para hablar con ellos</a><a href="#juegos">Los juegos</a>
     </nav>
 
     <h2 id="de-que-habla">De qué habla el cuento</h2>
@@ -62,21 +62,12 @@
   </div>
 </article>
 
-<section class="seccion seccion--arena guia-oracion" id="oracion">
-  <div class="envoltorio estrecho centro">
-    <img src="/img/sol-estrella.png" alt="" width="120" height="120" class="sol">
-    <h2>Una oración para los días de tercera montaña</h2>
-    <p class="versos">Cuando a mi alrededor<br>todo florece menos yo,<br>llena mis vacíos<br>con tu Amor;<br>enséñame a esperar<br>sin miedo y dame paz<br>en el silencio.</p>
-    <p class="jaculatoria">Jesús, en Ti confío.</p>
-    <p class="nota">Es la oración de la tarjeta «Para los mayores» que va en la caja.</p>
-  </div>
-</section>
-
 <section class="seccion guia-final">
   <div class="envoltorio estrecho centro">
     <img src="/img/estrella.png" alt="" width="209" height="203" class="estrella">
-    <p class="guia-destacada">Esperar y confiar se aprende poco a poco, también de mayores.</p>
-    <p>Cada día 1 llega <b>Cosas grandes</b>: un correo para vivir con ojos de niño el mes que empieza. Se lee en tres minutos.</p>
-    {% include form-cg.html aqui=true %}
+    <p class="guia-destacada">A esperar se aprende poco a poco, también de mayores. Y a confiar, también.</p>
+    <p>Por eso, cada día 1 os escribimos <b>Cosas grandes</b>: un correo para vivir con ojos de niño el mes que empieza. Una reflexión para acercarnos a Dios, una idea para casa y un juego de dos minutos con los pequeños. Se lee en tres minutos.</p>
+    {% include form-cg.html solo_correo=true aqui=true %}
+    {% if site.data.cg_publicada or page.enlace_cg %}<p class="guia-ver"><a href="/cosas-grandes/">Ver cómo es Cosas grandes</a></p>{% endif %}
   </div>
 </section>
