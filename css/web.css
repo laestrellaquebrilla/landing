@@ -373,3 +373,12 @@ details p { margin-top: .6rem; }
 .dibujo img { width: 100%; height: auto; display: block; }
 .pilares-lista .dibujo { max-width: 260px; width: 100%; }
 .quien-hace .dibujo, .caja-web .dibujo { max-width: 440px; width: 100%; justify-self: center; }
+.preg-indice { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: 1.6rem 0 1rem; }
+.preg-indice a { font-family: var(--mali); font-size: .98rem; text-decoration: none; border: 1.5px solid var(--linea); border-radius: 999px; padding: .35rem .9rem; }
+.preg-indice a:hover { border-color: var(--dorado); }
+.preguntas-web h2 { scroll-margin-top: 90px; }
+.preg-final { text-align: center; margin-top: 3rem; font-style: italic; }
+.preg-cuento .envoltorio { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 3rem); align-items: center; max-width: 760px; }
+.preg-cuento img { width: 100%; border-radius: 16px; box-shadow: 0 20px 40px rgba(22,45,70,.15); }
+.preg-cuento h2 { font-family: var(--mali); font-size: clamp(1.8rem, 4vw, 2.4rem); margin: .2rem 0 .5rem; }
+@media (max-width: 600px) { .preg-cuento .envoltorio { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; } .preg-cuento img { max-width: 220px; } }
