@@ -21,7 +21,7 @@ var MAILERLITE_CG = { cuenta: '2096244', formulario: '207012193511671291' };
       fetch('https://assets.mailerlite.com/jsonp/' + MAILERLITE_CG.cuenta + '/forms/' + MAILERLITE_CG.formulario + '/subscribe', { method: 'POST', body: datos })
         .then(function (r) { return r.json(); })
         .then(function (r) {
-          if (r && r.success) { window.location.href = '/cosas-grandes/gracias/'; }
+          if (r && r.success) { if (form.dataset.gracias === 'aqui') { form.innerHTML = '<p class="cg-hecho">Ya estás dentro. El día 1 te llega la primera.</p>'; } else { window.location.href = '/cosas-grandes/gracias/'; } }
           else { decir('Algo se ha quedado por el camino. Prueba otra vez en un momento.', true); btn.disabled = false; btn.classList.remove('enviando'); }
         })
         .catch(function () { decir('Algo se ha quedado por el camino. Prueba otra vez en un momento.', true); btn.disabled = false; btn.classList.remove('enviando'); });
