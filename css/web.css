@@ -409,3 +409,17 @@ details p { margin-top: .6rem; }
 .guia-ver { margin-top: 1.2rem; font-size: 1.05rem; }
 .cg-form input, .cg-form .boton { box-sizing: border-box; max-width: 100%; } .cg-form .mensaje:empty { display: none; }
 .cg-form { grid-template-columns: minmax(0, 1fr); } .cg-form > * { min-width: 0; }
+/* La zarzamora: el próximo cuento, con moras que maduran */
+.zarza { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: clamp(2rem, 6vw, 4.5rem); align-items: center; max-width: 1000px; margin: 0 auto; }
+.zarza-portada { width: 100%; border-radius: 18px; box-shadow: 0 24px 50px rgba(22,45,70,.18); transform: rotate(-2deg); }
+.zarza h2 { font-size: clamp(2.2rem, 5vw, 3rem); margin: .2rem 0 .8rem; }
+.moras { display: flex; gap: .55rem; margin: 1.4rem 0 .4rem; }
+.mora { width: 34px; height: 40px; color: #C8424E; }
+.mora--madura { color: #2A2240; }
+.moras-nota { font-style: italic; opacity: .85; margin: 0 0 1.2rem; }
+.form-aviso-libro { display: grid; gap: .8rem; max-width: 420px; }
+.form-aviso-libro .mensaje:empty { display: none; }
+.taller-linea { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 2rem; align-items: center; max-width: 760px; margin: clamp(3rem, 7vw, 5rem) auto 0; padding-top: 2.5rem; border-top: 1.5px dashed var(--linea); }
+.taller-linea h3 { font-size: 1.5rem; margin-bottom: .4rem; }
+.taller-linea p { margin: 0 0 .6rem; }
+@media (max-width: 760px) { .zarza, .taller-linea { grid-template-columns: minmax(0, 1fr); } .zarza-portada { max-width: 340px; margin: 0 auto; } .taller-linea .taller { max-width: 160px; } }

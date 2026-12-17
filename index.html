@@ -6,7 +6,7 @@ description: Historias para descubrir la fe desde pequeños. Cuentos ilustrados 
 image: /img/portada.jpg
 menu: inicio
 clase: pagina-inicio
-scripts: []
+scripts: [/js/aviso-libro.js]
 ---
 <section class="ini-portada">
   <div class="envoltorio">
@@ -73,11 +73,27 @@ scripts: []
 
 <section class="seccion proximamente">
   <div class="envoltorio">
-    <p class="antetitulo centro">Lo que viene</p>
-    <h2 class="centro">Los próximos cuentos</h2>
-    <div class="proximos">
-      <article>{% include boceto.html img="zarzamora" texto="Portada de La zarzamora" %}<h3>La zarzamora</h3><p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p><span class="etiqueta-pronto">Ilustrándose</span></article>
-      <article><div class="taller"><img src="/img/estrella.png" alt="" width="209" height="203"><span>En el taller</span></div><h3>El tercer cuento</h3><p>Érase un barco nuevo y reluciente, hasta que un buen día se lo llevó una corriente… y se perdió.</p><span class="etiqueta-pronto">Escribiéndose</span></article>
+    <div class="zarza">
+      <img class="zarza-portada" src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora: una zarzamora sonriente junto a una valla, de noche" width="1000" height="1000" loading="lazy">
+      <div class="zarza-texto">
+        <p class="antetitulo">El próximo cuento</p>
+        <h2>La zarzamora</h2>
+        <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
+        <div class="moras" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">
+          {% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}
+        </div>
+        <p class="moras-nota">Siete moras. Cuando estén todas maduras, el cuento estará listo.</p>
+        <form class="form-aviso-libro" data-formulario="{{ site.data.zarzamora.formulario_mailerlite }}" novalidate>
+          <label class="campo">Tu correo<input type="email" name="email" autocomplete="email" required></label>
+          <label class="permiso"><input type="checkbox" name="permiso" required><span>He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span></label>
+          <button class="boton" type="submit">Avisadme cuando salga</button>
+          <p class="mensaje" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="taller-linea">
+      <div class="taller"><img src="/img/estrella.png" alt="" width="209" height="203"><span>En el taller</span></div>
+      <div><h3>Y un tercer cuento</h3><p>Érase un barco nuevo y reluciente, hasta que un buen día se lo llevó una corriente… y se perdió.</p><span class="etiqueta-pronto">Escribiéndose</span></div>
     </div>
   </div>
 </section>
