@@ -15,7 +15,7 @@ var MAILERLITE_CG = { cuenta: '2096244', formulario: '207012193511671291' };
       btn.disabled = true; btn.classList.add('enviando');
       var datos = new FormData();
       datos.append('fields[email]', email);
-      datos.append('fields[name]', form.nombre.value.trim());
+      if (form.nombre) datos.append('fields[name]', form.nombre.value.trim());
       datos.append('ml-submit', '1');
       datos.append('anticsrf', 'true');
       fetch('https://assets.mailerlite.com/jsonp/' + MAILERLITE_CG.cuenta + '/forms/' + MAILERLITE_CG.formulario + '/subscribe', { method: 'POST', body: datos })

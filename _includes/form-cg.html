@@ -1,12 +1,14 @@
 <form class="cg-form form-cg" novalidate>
-  <div class="fila">
+  {% if include.solo_correo %}<label class="campo">Tu correo
+    <input type="email" name="email" autocomplete="email" required>
+  </label>{% else %}<div class="fila">
     <label class="campo">Tu nombre
       <input type="text" name="nombre" autocomplete="given-name">
     </label>
     <label class="campo">Tu correo
       <input type="email" name="email" autocomplete="email" required>
     </label>
-  </div>
+  </div>{% endif %}
   <label class="permiso">
     <input type="checkbox" name="permiso" required>
     <span>Quiero recibir Cosas grandes cada día 1. He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span>
