@@ -355,3 +355,44 @@ details p { margin-top: .6rem; }
   .libro-portada .envoltorio { text-align: center; justify-items: center; }
   .llegamos-web { font-size: .95rem; }
 }
+
+/* Formulario de Cosas grandes y guía para los mayores */
+.cg-form { background: #fff; border-radius: 22px; padding: clamp(1.4rem, 4vw, 2.2rem); display: grid; gap: 1rem; box-shadow: 0 24px 60px rgba(22,45,70,.14); max-width: 520px; margin-inline: auto; width: 100%; box-sizing: border-box; text-align: left; }
+.cg-form .fila { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 1rem; }
+.cg-form .boton { width: 100%; }
+.cg-form .baja { text-align: center; font-size: .98rem; font-style: italic; opacity: .75; margin: 0; }
+.cg-form .fila { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 1rem; }
+.boton.enviando::before { content: ''; width: 18px; height: 18px; background: url(/img/estrella.png) center / contain no-repeat; animation: girar 1.4s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+/* Detalles del universo */
+::selection { background: rgba(245,182,57,.45); color: var(--azul); }
+.boton.enviando::before { content: ''; width: 18px; height: 18px; background: url(/img/estrella.png) center / contain no-repeat; animation: girar 1.4s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .boton.enviando::before { animation: none; } }
+.preg-indice { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: 1.6rem 0 1rem; }
+.preg-indice a { font-family: var(--mali); font-size: .98rem; text-decoration: none; border: 1.5px solid var(--linea); border-radius: 999px; padding: .35rem .9rem; }
+.preg-indice a:hover { border-color: var(--dorado); }
+/* Guía para los mayores */
+.guia-cabecera { background: var(--azul); color: var(--papel); text-align: center; padding-top: clamp(2.5rem, 6vw, 4rem); overflow: hidden; }
+.guia-cabecera .antetitulo { color: var(--dorado); }
+.guia-cabecera h1 { font-family: var(--mali); font-weight: 700; font-size: clamp(2.4rem, 7vw, 4.2rem); line-height: 1.1; margin: .3rem 0 .8rem; }
+.guia-cabecera .entrada { font-style: italic; opacity: .9; max-width: 34ch; margin: 0 auto; }
+.guia-escena { display: block; width: min(560px, 90%); margin: 2rem auto 0; border-radius: 24px 24px 0 0; }
+.guia h2 { font-family: var(--mali); font-size: clamp(1.7rem, 4vw, 2.3rem); margin: 3rem 0 1rem; scroll-margin-top: 90px; }
+.guia h3 { font-family: var(--mali); font-weight: 400; font-size: 1.3rem; margin: 1.8rem 0 .6rem; }
+.guia p, .guia li { font-size: 1.18rem; line-height: 1.65; }
+.guia-lista { padding: 0; list-style: none; display: grid; gap: 1rem; }
+.guia-lista li { padding-left: 1.7rem; background: url(/img/estrella.png) no-repeat 0 .35em / 1rem; }
+.guia-preguntas { padding-left: 1.4rem; display: grid; gap: .5rem; font-family: var(--mali); }
+.guia-preguntas li { font-size: 1.22rem; }
+.guia-preguntas span { font-family: var(--cardo, inherit); font-style: italic; opacity: .75; }
+.guia-destacada { font-family: var(--mali); font-size: clamp(1.3rem, 3vw, 1.6rem) !important; line-height: 1.4; margin: 1.6rem 0; }
+.guia-oracion .sol { width: 70px; margin: 0 auto 1rem; }
+.guia-oracion h2 { font-family: var(--mali); font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 1.6rem; }
+.guia-oracion .versos { font-style: italic; font-size: 1.35rem; line-height: 1.7; }
+.guia-oracion .jaculatoria { font-family: var(--mali); font-weight: 700; font-size: 1.45rem; margin: 1.4rem 0 1rem; }
+.guia-oracion .nota { font-size: 1rem; opacity: .75; }
+.guia-final .estrella { width: 54px; margin: 0 auto .6rem; }
+.guia-final .cg-form { margin-top: 2rem; }
+.cg-hecho { font-family: var(--mali); font-size: 1.3rem; text-align: center; margin: 0; }
+.guia p { margin: 0 0 1rem; }
