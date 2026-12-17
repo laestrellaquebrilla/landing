@@ -423,3 +423,7 @@ details p { margin-top: .6rem; }
 .taller-linea h3 { font-size: 1.5rem; margin-bottom: .4rem; }
 .taller-linea p { margin: 0 0 .6rem; }
 @media (max-width: 760px) { .zarza, .taller-linea { grid-template-columns: minmax(0, 1fr); } .zarza-portada { max-width: 340px; margin: 0 auto; } .taller-linea .taller { max-width: 160px; } }
+.zarza--espejo { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); margin-top: clamp(3.5rem, 8vw, 6rem); }
+.zarza--espejo .zarza-portada { order: 2; transform: rotate(2deg); }
+.zarza--espejo .zarza-texto { order: 1; }
+@media (max-width: 760px) { .zarza--espejo { grid-template-columns: minmax(0, 1fr); } .zarza--espejo .zarza-portada { order: 0; } }
