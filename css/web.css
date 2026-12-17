@@ -365,3 +365,7 @@ details p { margin-top: .6rem; }
 .pasador-hojas { aspect-ratio: 2 / 1; background: var(--arena); }
 .pasador-hojas > img.sola { object-fit: contain; object-position: right center; }
 .pasador-hojas::after { content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 30px; transform: translateX(-50%); background: linear-gradient(to right, transparent, rgba(22,45,70,.12), transparent); pointer-events: none; z-index: 2; }
+.taller { aspect-ratio: 1; width: 100%; border-radius: 16px; background: var(--azul); display: grid; place-content: center; justify-items: center; gap: .8rem; }
+.qs-coleccion .taller { border: 1.5px dashed rgba(248,247,242,.4); }
+.taller img { width: 46px; }
+.taller span { font-family: var(--mali); color: var(--papel); font-size: 1.1rem; }
