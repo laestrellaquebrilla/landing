@@ -1,11 +1,10 @@
-# Editor del blog (Pages CMS): app.pagescms.org
+# Configuración de Pages CMS (app.pagescms.org): qué puede editar Paula desde el navegador.
 media:
   input: img/blog
   output: /img/blog
-  categories: [image]
 content:
   - name: articulos
-    label: Artículos del blog
+    label: Preguntas grandes (artículos)
     type: collection
     path: _posts
     filename: "{year}-{month}-{day}-{primary}.md"
@@ -13,12 +12,33 @@ content:
       fields: [title, date, published]
       primary: title
       sort: [date]
-      default: { sort: date, order: desc }
+      default:
+        sort: date
+        order: desc
     fields:
-      - { name: title, label: Título, type: string, required: true }
-      - { name: description, label: "Resumen para Google (una o dos frases, unos 150 caracteres)", type: text, required: true }
-      - { name: date, label: Fecha, type: date, required: true }
-      - { name: image, label: "Imagen principal (también la que se ve al compartir)", type: image }
-      - { name: image_alt, label: "Qué se ve en la imagen (para quien no la ve)", type: string }
-      - { name: published, label: Publicado, type: boolean, default: false, description: "Déjalo apagado mientras sea un borrador" }
-      - { name: body, label: Texto, type: rich-text }
+      - name: title
+        label: Título (con la frase que la gente busca al principio)
+        type: string
+        required: true
+      - name: description
+        label: Resumen para Google (unos 150 caracteres)
+        type: text
+        required: true
+      - name: date
+        label: Fecha de publicación
+        type: date
+        required: true
+      - name: image
+        label: Imagen
+        type: image
+      - name: image_alt
+        label: Qué se ve en la imagen (para quien no puede verla)
+        type: string
+      - name: published
+        label: Publicado
+        description: Déjalo apagado mientras sea borrador.
+        type: boolean
+        default: false
+      - name: body
+        label: Texto del artículo
+        type: rich-text
