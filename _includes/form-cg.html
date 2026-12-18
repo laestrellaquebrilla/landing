@@ -1,4 +1,4 @@
-<form class="cg-form form-cg" novalidate>
+<form class="cg-form form-cg" novalidate{% if include.aqui %} data-gracias="aqui"{% endif %}>
   {% if include.solo_correo %}<label class="campo">Tu correo
     <input type="email" name="email" autocomplete="email" required>
   </label>{% else %}<div class="fila">

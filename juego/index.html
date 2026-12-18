@@ -6,7 +6,9 @@ description: Estas cinco parejas salen del juego de memoria que viene en la caja
 noindex: true
 sitemap: false
 menu: cuento
+enlace_cg: true
 clase: pagina-juego
+scripts: [/js/cosas-grandes.js]
 ---
 <section class="juego-cabecera">
   <div class="envoltorio estrecho centro">
@@ -43,7 +45,17 @@ clase: pagina-juego
       <p>Tres montañas hermanas. En la primera se construye un palacio. En la segunda crecen árboles, plantas y flores. En la tercera no pasa nada de nada.</p>
       <p class="juego-destacada">Un cuento sobre esperar cuando parece que no pasa nada.</p>
       <p>Es para niños de 3 a 6 años, escrito e ilustrado a mano. Llega en una caja con detalles para los pequeños y para los mayores. Uno de ellos es el juego completo: doce parejas, seis del cuento y seis de nuestra fe.</p>
-      <p><a class="boton boton--dorado" href="/las-tres-montanas-hermanas/">Ver el cuento por dentro</a></p>
+      <p class="juego-botones"><a class="boton boton--dorado" href="/las-tres-montanas-hermanas/">Ver el cuento por dentro</a> <a class="juego-enlace" href="/las-tres-montanas-hermanas/#caja">Lo que llega en la caja</a></p>
     </div>
+  </div>
+</section>
+
+<section class="seccion guia-final juego-cg">
+  <div class="envoltorio estrecho centro">
+    <img src="/img/estrella.png" alt="" width="209" height="203" class="estrella">
+    <h2>Cosas grandes</h2>
+    <p>Cada día 1, un correo para vivir con ojos de niño el mes que empieza. Se lee en tres minutos.</p>
+    {% include form-cg.html solo_correo=true aqui=true %}
+    {% if site.data.cg_publicada or page.enlace_cg %}<p class="guia-ver"><a href="/cosas-grandes/">Ver cómo es Cosas grandes</a></p>{% endif %}
   </div>
 </section>
