@@ -447,3 +447,23 @@ details p { margin-top: .6rem; }
 .guia-libros b { display: block; font-family: var(--mali); font-size: 1.05rem; line-height: 1.25; }
 .guia-libros span { display: block; font-family: var(--cardo); font-style: italic; opacity: .8; margin-top: .2rem; }
 @media (max-width: 560px) { .guia-libros b { font-size: .92rem; } .guia-libros span { font-size: .9rem; } }
+
+/* /juego/: para quien recibe la muestra del juego de parejas */
+.juego-cabecera { background: var(--azul); color: var(--papel); text-align: center; padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(2.5rem, 6vw, 4rem); overflow: hidden; }
+.juego-cabecera .antetitulo { color: var(--papel); opacity: .85; }
+.juego-cabecera h1 { font-family: var(--mali); font-weight: 700; font-size: clamp(2.1rem, 6vw, 3.6rem); line-height: 1.12; margin: .3rem auto .8rem; max-width: 16ch; }
+.juego-cabecera .entrada { font-style: italic; opacity: .9; max-width: 38ch; margin: 0 auto; font-size: 1.2rem; }
+.juego-cartas { list-style: none; padding: 0 1rem; margin: 2.4rem auto 0; display: flex; justify-content: center; gap: clamp(.4rem, 1.6vw, 1rem); max-width: 900px; }
+.juego-cartas li { flex: 1 1 0; max-width: 175px; }
+@media (max-width: 560px) { .juego-cartas { flex-wrap: wrap; } .juego-cartas li { flex: 0 0 29%; } }
+.juego-cartas img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10%; background: var(--papel); box-shadow: 0 10px 24px rgba(0,0,0,.28); display: block; }
+.juego-cartas li:nth-child(odd) img { transform: rotate(-3deg); }
+.juego-cartas li:nth-child(even) img { transform: rotate(2.5deg) translateY(6px); }
+.juego-pasos { font-family: var(--cardo); font-size: 1.2rem; line-height: 1.6; padding-left: 1.4rem; display: grid; gap: .6rem; max-width: 34em; margin: 1.4rem auto; }
+.juego-nota { font-style: italic; opacity: .85; text-align: center; max-width: 36em; margin: 1.4rem auto 0; }
+.juego-cuento .envoltorio { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: clamp(2rem, 6vw, 4rem); align-items: center; max-width: 960px; }
+.juego-portada { width: 100%; border-radius: 16px; box-shadow: 0 22px 46px rgba(22,45,70,.18); transform: rotate(-2deg); }
+.juego-cuento h2 { font-size: clamp(2rem, 5vw, 2.8rem); margin: .2rem 0 .8rem; }
+.juego-cuento p { margin: 0 0 1rem; }
+.juego-destacada { font-family: var(--cardo); font-style: italic; font-size: clamp(1.35rem, 3vw, 1.6rem); line-height: 1.4; }
+@media (max-width: 760px) { .juego-cuento .envoltorio { grid-template-columns: minmax(0, 1fr); } .juego-portada { max-width: 320px; margin: 0 auto; } }
