@@ -27,6 +27,10 @@
       <li><b>Dios saca bien de lo que nos duele.</b> Las lágrimas de la tercera montaña se convierten en el río. San Pablo lo dice así: «a los que aman a Dios todo les sirve para el bien» (<a href="https://www.conferenciaepiscopal.es/biblia/romanos/">Rom 8,28</a>). Y el Catecismo añade que eso, «con el tiempo, se puede descubrir» (<a href="https://www.vatican.va/archive/catechism_sp/p1s2c1p4_sp.html">CEC 312</a>). Es lo que dice la página del libro: hay cosas que solo entendemos cuando pasa el tiempo.</li>
       <li><b>La esperanza no se apoya en nuestras fuerzas.</b> El Catecismo habla de esperar «apoyándonos no en nuestras fuerzas, sino en los auxilios de la gracia» (<a href="https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html">CEC 1817</a>). La tercera montaña no planea el río ni se lo gana. Llora porque quiere ayudar, y el agua sale.</li>
     </ul>
+    <figure class="guia-figura">
+      <img src="/img/guia/escena-10.jpg" alt="La tercera montaña llora y sus lágrimas bajan como un río hasta las montañas amarillas por la sequía" width="1000" height="1000" loading="lazy">
+      <figcaption>Las lágrimas que se convierten en río.</figcaption>
+    </figure>
     <h3>Lo que es lectura del cuento, no doctrina</h3>
     <ul class="guia-lista">
       <li><b>La vocecita.</b> El cuento no dice de quién es. Muchas familias leerán que es Dios, y es una lectura natural. Si los niños preguntan, se les puede contar que Dios no suele hablar con una voz que se oye con los oídos, sino en el corazón, cuando rezamos y a través de los que nos quieren.</li>
@@ -52,10 +56,17 @@
       <li>¿Alguna vez te ha pasado algo bueno que no esperabas?</li>
     </ol>
     <p>Si sale una respuesta que no esperabais, no hace falta corregirla. Muchas veces basta con preguntar: «¿Y por qué crees eso?».</p>
+    {% assign art_esperar = site.posts | where_exp: "p", "p.url contains 'ensenar-a-esperar'" | first %}{% if art_esperar %}<p class="guia-seguir">Para seguir leyendo: <a href="{{ art_esperar.url }}">{{ art_esperar.title }}</a></p>{% endif %}
 
     <h2 id="juegos">Los juegos del libro</h2>
     <ul class="guia-lista">
       <li><b>La cara de la tercera montaña.</b> Es la única montaña con cara. Pasad las páginas y preguntad cómo está: tranquila, triste, llorando, en paz. Así aprenden a poner nombre a lo que sienten.</li>
+      <li class="guia-caras-li"><ul class="guia-caras" aria-label="Las caras de la tercera montaña a lo largo del cuento">
+        <li><img src="/img/guia/cara-tranquila.jpg" alt="" width="400" height="400" loading="lazy"><span>Tranquila</span></li>
+        <li><img src="/img/guia/cara-triste.jpg" alt="" width="400" height="400" loading="lazy"><span>Triste</span></li>
+        <li><img src="/img/guia/cara-llorando.jpg" alt="" width="400" height="400" loading="lazy"><span>Llorando</span></li>
+        <li><img src="/img/guia/cara-en-paz.jpg" alt="" width="400" height="400" loading="lazy"><span>En paz</span></li>
+      </ul></li>
       <li><b>Del verde al amarillo, y vuelta al verde.</b> Con la sequía, las montañas se vuelven amarillas. Con el río, vuelven a ser verdes. Buscad la página en la que cambia.</li>
       <li><b>Buscar y contar.</b> El pajarito azul, los erizos, los zorritos, las mariposas, los patitos del estanque, el pez del río y los niños que se bañan.</li>
     </ul>
@@ -71,3 +82,16 @@
     {% if site.data.cg_publicada or page.enlace_cg %}<p class="guia-ver"><a href="/cosas-grandes/">Ver cómo es Cosas grandes</a></p>{% endif %}
   </div>
 </section>
+{% if page.universo %}
+<section class="seccion guia-universo">
+  <div class="envoltorio centro">
+    <h2>Este cuento no está solo</h2>
+    <p>Es el primero de tres. Los tres hablan de confiar, cada uno a su manera.</p>
+    <ul class="guia-libros">
+      <li><a href="/las-tres-montanas-hermanas/"><img src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas" width="1000" height="1000" loading="lazy"><b>Las tres montañas hermanas</b><span>El que tenéis en casa</span></a></li>
+      <li><a href="/#proximamente"><img src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora" width="1000" height="1000" loading="lazy"><b>La zarzamora</b><span>El próximo</span></a></li>
+      <li><a href="/#proximamente"><img src="/img/dibujos/tercer-cuento.svg" alt="Un barco pequeño en un mar de noche, bajo una estrella" width="800" height="800" loading="lazy"><b>El tercer cuento</b><span>Escribiéndose</span></a></li>
+    </ul>
+  </div>
+</section>
+{% endif %}
