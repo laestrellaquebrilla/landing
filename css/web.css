@@ -511,7 +511,10 @@ details p { margin-top: .6rem; }
 .crece-fila { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.6rem, 2vw, 1.4rem); max-width: 900px; margin: 0 auto; }
 .crece-fila img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 16px 32px rgba(22,45,70,.15); }
 .sinopsis { padding-block: clamp(3rem, 7vw, 5rem); }
-.sinopsis p { font-size: clamp(1.3rem, 2.6vw, 1.6rem); line-height: 1.55; max-width: 34ch; margin: 0 auto .9rem; font-style: italic; }
+.sinopsis-tarjeta { max-width: 680px; margin: 0 auto; background: var(--azul); color: var(--papel); border-radius: 24px; padding: clamp(2.2rem, 6vw, 3.6rem) clamp(1.6rem, 6vw, 4rem); text-align: center; box-shadow: 0 30px 60px rgba(22,45,70,.22); }
+.sinopsis-tarjeta .antetitulo { color: var(--papel); opacity: .75; margin: 0 0 1.2rem; }
+.sinopsis-tarjeta p:not(.antetitulo) { font-size: clamp(1.25rem, 2.6vw, 1.55rem); line-height: 1.55; max-width: 32ch; margin: 0 auto .9rem; font-style: italic; }
+.sinopsis-tarjeta p:last-child { margin-bottom: 0; }
 .sinopsis-estrella { width: 44px; height: auto; margin: 0 auto 1.4rem; display: block; }
 /* Página del primer cuento (21-dic) */
 .libro-portada h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); margin: .3rem 0 1rem; line-height: 1.1; }
