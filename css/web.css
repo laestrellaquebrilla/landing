@@ -465,7 +465,6 @@ details p { margin-top: .6rem; }
 .moras--mini .mora { width: 20px; height: 24px; }
 .coleccion .mora--madura { color: #7A5A9E; }
 @media (max-width: 760px) { .estante { grid-template-columns: minmax(0, 1fr); max-width: 320px; gap: 3rem; } }
-.ini-cuento-img { width: 100%; border-radius: 22px; box-shadow: 0 24px 50px rgba(22,45,70,.15); transform: rotate(-2deg); }
 .escena-fija h2 { font-size: clamp(2rem, 4.5vw, 2.9rem); margin: .3rem 0 .8rem; }
 .escena-fija .entrada { max-width: 40ch; margin: 0 auto; font-size: 1.3rem; font-style: italic; }
 .caja-nueva { overflow: hidden; }
@@ -497,15 +496,23 @@ details p { margin-top: .6rem; }
 .aviso-web form { grid-template-columns: minmax(0, 1fr); } .aviso-web form > * { min-width: 0; } .aviso-web form input[type=text], .aviso-web form input[type=email] { width: 100%; box-sizing: border-box; min-width: 0; }
 .cuento-sinopsis { font-size: 1.15rem; line-height: 1.6; max-width: 44ch; }
 .coleccion-despues { font-style: italic; opacity: .8; margin: 0 0 1.6rem; }
-.proximos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 2rem); max-width: 980px; margin: 0 auto; }
-.proximo { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 1.3rem; align-items: start; background: rgba(248,247,242,.06); border: 1px solid rgba(248,247,242,.14); border-radius: 18px; padding: 1.4rem; }
-.proximo img { width: 150px; height: 150px; object-fit: cover; border-radius: 12px; box-shadow: 0 14px 28px rgba(0,0,0,.35); }
-.proximo .antetitulo { margin: 0; color: var(--papel); opacity: .75; }
-.proximo h3 { font-size: 1.4rem; margin: .2rem 0 .5rem; }
-.proximo p { margin: 0 0 .6rem; font-size: 1.05rem; line-height: 1.5; }
-.proximo .proximo-nota { font-style: italic; opacity: .85; font-size: 1rem; }
-@media (max-width: 860px) { .proximos { grid-template-columns: minmax(0, 1fr); max-width: 520px; } }
-@media (max-width: 480px) { .proximo { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; } .proximo img { width: 180px; height: 180px; } .proximo .moras { justify-content: center; } }
+.coleccion .proximos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 2rem); max-width: 860px; margin: 0 auto; justify-content: stretch; }
+.coleccion .proximo { display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--papel); color: var(--azul); border-radius: 20px; padding: clamp(1.4rem, 3vw, 2rem); }
+.coleccion .proximo img { display: block; width: 180px; height: 180px; object-fit: cover; border-radius: 12px; box-shadow: 0 14px 28px rgba(22,45,70,.25); margin: 0 auto 1.1rem; }
+.coleccion .proximo h3 { font-size: 1.45rem; margin: 0 0 .5rem; color: var(--azul); }
+.coleccion .proximo p { margin: 0 0 .7rem; font-size: 1.05rem; line-height: 1.5; max-width: 34ch; }
+.coleccion .proximo .proximo-nota { font-style: italic; font-size: 1rem; }
+.coleccion .proximo .moras { justify-content: center; }
+.coleccion .proximo .mora--madura { color: #2A2240; }
+.coleccion .proximo .estado { border-color: rgba(22,45,70,.4); color: var(--azul); }
+@media (max-width: 760px) { .coleccion .proximos { grid-template-columns: minmax(0, 1fr); max-width: 420px; } }
+.crece h2 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); margin: 0 0 .6rem; }
+.crece .entrada { font-style: italic; font-size: 1.25rem; max-width: 40ch; margin: 0 auto 2rem; }
+.crece-fila { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.6rem, 2vw, 1.4rem); max-width: 900px; margin: 0 auto; }
+.crece-fila img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 16px 32px rgba(22,45,70,.15); }
+.sinopsis { padding-block: clamp(3rem, 7vw, 5rem); }
+.sinopsis p { font-size: clamp(1.3rem, 2.6vw, 1.6rem); line-height: 1.55; max-width: 34ch; margin: 0 auto .9rem; font-style: italic; }
+.sinopsis-estrella { width: 44px; height: auto; margin: 0 auto 1.4rem; display: block; }
 /* Página del primer cuento (21-dic) */
 .libro-portada h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); margin: .3rem 0 1rem; line-height: 1.1; }
 .boton--claro { background: var(--papel); color: var(--azul); }
