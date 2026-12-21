@@ -443,26 +443,51 @@ details p { margin-top: .6rem; }
 .juego-enlace { font-family: var(--mali); font-size: 1.1rem; color: var(--azul); text-underline-offset: 4px; }
 .juego-cg h2 { font-family: var(--mali); font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0 0 .6rem; }
 
-/* Colección en el inicio (21-dic): los tres cuentos */
-/* La zarzamora: el próximo cuento, con moras que maduran */
-.zarza { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: clamp(2rem, 6vw, 4.5rem); align-items: center; max-width: 1000px; margin: 0 auto; }
-.zarza-portada { width: 100%; border-radius: 18px; box-shadow: 0 24px 50px rgba(22,45,70,.18); transform: rotate(-2deg); }
-.zarza h2 { font-size: clamp(2.2rem, 5vw, 3rem); margin: .2rem 0 .8rem; }
+/* Inicio como presentación del proyecto (21-dic) */
+.coleccion-titulo { font-size: clamp(2.2rem, 5vw, 3.2rem); margin: .3rem auto 1rem; max-width: 18ch; }
+.coleccion .antetitulo { color: var(--papel); opacity: .8; }
+.coleccion-entrada { max-width: 46ch; margin: 0 auto clamp(2.5rem, 6vw, 3.5rem); font-size: 1.25rem; }
+.estante { list-style: none; padding: 0; margin: 0 auto; max-width: 1040px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.4rem, 4vw, 3rem); align-items: start; }
+.estante-libro { display: grid; justify-items: center; text-align: center; gap: .35rem; position: relative; }
+.estante-libro img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; box-shadow: 0 22px 40px rgba(0,0,0,.45); margin-bottom: 1rem; }
+.estante-libro:nth-child(2) img { transform: rotate(1.5deg); }
+.estante-libro:nth-child(1) img { transform: rotate(-1.5deg); }
+.estante-libro:not(.estante-libro--primero) img { opacity: .82; }
+.estante-num { font-family: var(--mali); font-weight: 700; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid rgba(248,247,242,.5); display: grid; place-items: center; font-size: 1rem; }
+.estante-libro h3 { font-size: clamp(1.25rem, 2.4vw, 1.5rem); margin: .3rem 0 0; }
+.estante-cosa { font-style: italic; font-size: 1.2rem; margin: 0; opacity: .9; }
+.estado { font-family: var(--mali); font-size: .9rem; border: 1.5px solid rgba(248,247,242,.55); border-radius: 999px; padding: .2rem .9rem; margin-top: .4rem; }
+.estado--ya { background: var(--dorado); border-color: var(--dorado); color: var(--azul); }
 .moras { display: flex; gap: .55rem; margin: 1.4rem 0 .4rem; }
 .mora { width: 34px; height: 40px; color: #C8424E; }
 .mora--madura { color: #2A2240; }
-.moras-nota { font-style: italic; opacity: .85; margin: 0 0 1.2rem; }
-.zarza--espejo { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); margin-top: clamp(3.5rem, 8vw, 6rem); }
-.zarza--espejo .zarza-portada { order: 2; transform: rotate(2deg); }
-.zarza--espejo .zarza-texto { order: 1; }
-@media (max-width: 760px) { .zarza--espejo { grid-template-columns: minmax(0, 1fr); } .zarza--espejo .zarza-portada { order: 0; } }
-.etiqueta-pronto { font-family: var(--mali); font-size: .9rem; border: 1.5px solid var(--azul); border-radius: 999px; padding: .2rem .8rem; }
-@media (max-width: 760px) { .zarza { grid-template-columns: minmax(0, 1fr); } .zarza-portada { max-width: 340px; margin: 0 auto; } }
-.coleccion-titulo { font-size: clamp(2.2rem, 5vw, 3.2rem); margin: .3rem 0 clamp(2.5rem, 6vw, 4rem); }
-.coleccion .zarza + .zarza { margin-top: clamp(3.5rem, 8vw, 6rem); }
-.asoma { margin: 1.4rem 0 0; }
-.asoma img { width: 100%; border-radius: 12px; box-shadow: 0 14px 30px rgba(22,45,70,.15); }
-.asoma figcaption { font-style: italic; opacity: .8; margin-top: .5rem; font-size: 1rem; }
+.moras--mini { gap: .3rem; margin: .3rem 0 0; }
+.moras--mini .mora { width: 20px; height: 24px; }
+.coleccion .mora--madura { color: #7A5A9E; }
+@media (max-width: 760px) { .estante { grid-template-columns: minmax(0, 1fr); max-width: 320px; gap: 3rem; } }
+.ini-cuento-img { width: 100%; border-radius: 22px; box-shadow: 0 24px 50px rgba(22,45,70,.15); transform: rotate(-2deg); }
+.escena-fija h2 { font-size: clamp(2rem, 4.5vw, 2.9rem); margin: .3rem 0 .8rem; }
+.escena-fija .entrada { max-width: 40ch; margin: 0 auto; font-size: 1.3rem; font-style: italic; }
+.caja-nueva { overflow: hidden; }
+.caja-nueva .envoltorio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.caja-nueva h2 { font-size: clamp(2rem, 4.5vw, 2.9rem); margin: .3rem 0 1rem; }
+.caja-nueva .caja-texto p { font-size: 1.25rem; }
+.caja-nueva .caja-texto .destacado, .destacado { font-style: italic; font-size: clamp(1.4rem, 3vw, 1.8rem); line-height: 1.4; margin-top: 1.2rem; }
+.caja-svg { width: 100%; height: auto; display: block; overflow: visible; }
+.caja-svg .caja-halo, .caja-svg .caja-haz { transform-origin: 350px 330px; transform-box: view-box; }
+.caja-svg .caja-halo { animation: halo 5s ease-in-out infinite; }
+.caja-svg .sube { animation: sube 7s ease-in-out infinite; }
+.caja-svg .s2 { animation-delay: -2.3s; animation-duration: 8s; }
+.caja-svg .s3 { animation-delay: -4.6s; animation-duration: 7.5s; }
+.caja-svg .s4 { animation-delay: -1.2s; animation-duration: 9s; }
+.caja-svg .s5 { animation-delay: -5.5s; animation-duration: 6.5s; }
+.caja-svg .caja-haz { animation: haz 6s ease-in-out infinite; }
+@keyframes haz { 0%,100% { opacity: .7; } 50% { opacity: 1; } }
+.caja-dibujo { max-width: 480px; margin: 0 auto; width: 100%; }
+@keyframes sube { 0% { transform: translate(0, 40px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translate(0, -230px); opacity: 0; } }
+@keyframes halo { 0%, 100% { transform: scale(.94); opacity: .85; } 50% { transform: scale(1.04); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .caja-svg .sube, .caja-svg .caja-halo, .caja-svg .caja-haz { animation: none; } .caja-svg .s1 { transform: translate(0,-60px); } }
+@media (max-width: 760px) { .caja-nueva .envoltorio { grid-template-columns: minmax(0, 1fr); text-align: center; } .caja-dibujo { max-width: 360px; margin: 0 auto; } }
 .aviso-cg { border-top: 1px solid rgba(248,247,242,.25); padding-top: 1.1rem; margin-top: .4rem; display: grid; gap: .3rem; }
 .aviso-cg .antetitulo { color: var(--papel); opacity: .8; margin: 0; }
 .aviso-cg h3 { font-size: 1.7rem; margin: 0; }
@@ -470,3 +495,4 @@ details p { margin-top: .6rem; }
 .aviso-web .envoltorio > * { min-width: 0; }
 @media (max-width: 760px) { .aviso-web .envoltorio { grid-template-columns: minmax(0, 1fr); } }
 .aviso-web form { grid-template-columns: minmax(0, 1fr); } .aviso-web form > * { min-width: 0; } .aviso-web form input[type=text], .aviso-web form input[type=email] { width: 100%; box-sizing: border-box; min-width: 0; }
+.cuento-sinopsis { font-size: 1.15rem; line-height: 1.6; max-width: 44ch; }

@@ -1,0 +1,30 @@
+<svg class="caja-svg" viewBox="0 0 700 700" role="img" aria-label="Una caja azul abierta de la que sale luz y suben estrellas">
+  <defs>
+    <clipPath id="caja-ventana"><circle cx="350" cy="350" r="330"/></clipPath>
+    <radialGradient id="caja-cielo" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#FCE9BB"/><stop offset=".6" stop-color="#F8EFD8"/><stop offset="1" stop-color="#F3EEDF"/></radialGradient>
+    <radialGradient id="caja-halo"><stop offset="0" stop-color="#F5B639" stop-opacity=".6"/><stop offset=".5" stop-color="#F5B639" stop-opacity=".2"/><stop offset="1" stop-color="#F5B639" stop-opacity="0"/></radialGradient>
+    <linearGradient id="caja-haz" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F5B639" stop-opacity=".55"/><stop offset="1" stop-color="#F5B639" stop-opacity="0"/></linearGradient>
+    <linearGradient id="caja-dentro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5B639"/><stop offset="1" stop-color="#FCE4A0"/></linearGradient>
+  </defs>
+  <g clip-path="url(#caja-ventana)">
+    <rect width="700" height="700" fill="url(#caja-cielo)"/>
+    <circle class="caja-halo" cx="350" cy="300" r="230" fill="url(#caja-halo)"/>
+    <path class="caja-haz" d="M262 352 L438 352 L560 60 L140 60 Z" fill="url(#caja-haz)"/>
+    <path d="M0 540 C120 480 230 500 330 540 S560 500 700 470 L700 700 L0 700 Z" fill="#7CAA69"/>
+    <path d="M0 600 C150 560 290 590 420 600 S620 570 700 580 L700 700 L0 700 Z" fill="#5F9163"/>
+    <ellipse cx="350" cy="578" rx="150" ry="16" fill="#162D46" opacity=".18"/>
+    <path d="M272 328 L428 328 L418 262 L282 262 Z" fill="#2A4A6B"/>
+    <path d="M252 360 L272 328 L428 328 L448 360 Z" fill="url(#caja-dentro)"/>
+    <path d="M252 360 L272 328 L196 302 L170 336 Z" fill="#1F3A57"/>
+    <path d="M448 360 L428 328 L504 302 L530 336 Z" fill="#1F3A57"/>
+    <path d="M252 360 L448 360 L440 576 L260 576 Z" fill="#162D46"/>
+    <path d="M252 360 L448 360 L456 404 L244 404 Z" fill="#22405F"/>
+    <image href="/img/estrella.png" x="318" y="440" width="64" height="62"/>
+    <g class="sube s1"><image href="/img/estrella.png" x="330" y="280" width="40" height="39"/></g>
+    <g class="sube s2"><image href="/img/estrella.png" x="286" y="300" width="22" height="21"/></g>
+    <g class="sube s3"><image href="/img/estrella.png" x="392" y="296" width="28" height="27"/></g>
+    <g class="sube s4"><image href="/img/estrella.png" x="362" y="310" width="16" height="15"/></g>
+    <g class="sube s5"><image href="/img/estrella.png" x="306" y="312" width="12" height="12"/></g>
+  </g>
+  <circle cx="350" cy="350" r="329" fill="none" stroke="#162D46" stroke-opacity=".12" stroke-width="2"/>
+</svg>
