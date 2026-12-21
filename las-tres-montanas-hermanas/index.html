@@ -1,0 +1,55 @@
+---
+layout: web
+landing: true
+permalink: /las-tres-montanas-hermanas/
+title: Las tres montañas hermanas, un cuento sobre esperar
+description: Un cuento cristiano sobre esperar cuando parece que no pasa nada. Para niños de 3 a 6 años, escrito e ilustrado a mano. Llega el 6 de enero.
+image: /img/portada.jpg
+clase: pagina-libro
+scripts: [/js/aviso.js, /js/web.js]
+---
+<section class="seccion ini-cuento ini-cuento--primero libro-portada" id="cuento">
+  <div class="envoltorio">
+    <div class="ini-cuento-img"><img src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas" width="1000" height="1000"></div>
+    <div>
+      <p class="antetitulo">Nuestro primer cuento · Llega el 6 de enero</p>
+      <h1>Las tres montañas hermanas</h1>
+      <p class="ini-linea">Un cuento sobre esperar cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
+      <div class="ini-botones" style="margin-top:1.6rem">
+        <a class="boton boton--dorado" href="#aviso">Avisadme cuando salga</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion sinopsis">
+  <div class="envoltorio">
+    <div class="sinopsis-tarjeta">
+      <img class="sinopsis-estrella" src="/img/estrella.png" alt="" width="209" height="203">
+      <p class="antetitulo">La historia</p>
+      <p>Érase una vez tres montañas hermanas.</p>
+      <p>En la primera se construyó un precioso palacio. La segunda se llenó de árboles, animales y flores. Pero en la tercera… no pasó <span class="nada">nada de nada</span>.</p>
+      <p>Mientras sus hermanas se llenaban de vida, ella seguía allí, esperando.</p>
+    </div>
+  </div>
+</section>
+
+{% include sec-escena.html %}
+{% include sec-hechos.html %}
+{% include sec-caja.html %}
+
+<section class="seccion seccion--azul coleccion coleccion--corta">
+  <div class="envoltorio centro">
+    <p class="antetitulo">La colección</p>
+    <h2 class="coleccion-titulo">Una colección para aprender a confiar</h2>
+    <p class="entrada coleccion-entrada">Cada cuento guarda una cosa grande que los niños entienden a la primera. Se leen por separado; juntos, se completan.</p>
+    <div class="coleccion-mini">
+      <img src="/img/portada.jpg" alt="Las tres montañas hermanas" width="1000" height="1000" loading="lazy">
+      <img src="/img/zarzamora-portada.jpg" alt="La zarzamora" width="1000" height="1000" loading="lazy">
+      <img src="/img/dibujos/tercer-cuento.svg" alt="El tercer cuento, todavía en secreto" width="800" height="800" loading="lazy">
+    </div>
+    <a class="boton boton--claro" href="/#coleccion">Conocer la colección</a>
+  </div>
+</section>
+
+{% include aviso.html cg=true %}

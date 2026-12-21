@@ -6,7 +6,7 @@ title: Cuentos sencillos sobre cosas grandes
 description: Historias para descubrir la fe desde pequeños. Cuentos ilustrados a mano e impresos en España. El primer cuento llega el 6 de enero.
 image: /img/portada.jpg
 clase: pagina-inicio
-scripts: [/js/aviso.js]
+scripts: [/js/aviso.js, /js/web.js]
 ---
 <section class="ini-portada ini-portada--centrada">
   <div class="envoltorio">
@@ -22,16 +22,35 @@ scripts: [/js/aviso.js]
 </section>
 <div class="ini-montanas" aria-hidden="true"><img src="/img/montanas.webp" alt="" width="1280" height="789"><img class="ini-sol" src="/img/sol.png" alt="" width="230" height="230"></div>
 
-<section class="seccion ini-cuento ini-cuento--primero">
+<section class="seccion ini-cuento ini-cuento--primero" id="cuento">
   <div class="envoltorio">
-    <a href="/las-tres-montanas-hermanas.html" class="ini-cuento-img"><img src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas" width="1000" height="1000"></a>
+    <a href="/las-tres-montanas-hermanas/" class="ini-cuento-img"><img src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas" width="1000" height="1000"></a>
     <div>
       <p class="antetitulo">Nuestro primer cuento</p>
       <h2>Las tres montañas hermanas</h2>
-      <p class="ini-linea">Una historia para aprender a confiar, incluso cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
+      <p class="ini-linea">Un cuento sobre esperar cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
       <div class="ini-botones" style="margin-top:1.6rem">
-        <a class="boton" href="/las-tres-montanas-hermanas.html">Ver el cuento por dentro</a>
+        <a class="boton" href="/las-tres-montanas-hermanas/">Ver el cuento por dentro</a>
       </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="seccion seccion--arena crece">
+  <div class="envoltorio centro">
+    <h2>La escena no cambia de sitio</h2>
+    <p class="entrada">La historia crece sobre ella. Así, los que aún no saben leer la siguen solo mirando.</p>
+    <div class="crece-fila">
+      <img src="/img/escena-01.jpg" alt="Tres montañas hermanas bajo el sol" width="900" height="900" loading="lazy">
+      <img src="/img/escena-02.jpg" alt="En la primera montaña aparece un palacio" width="900" height="900" loading="lazy">
+      <img src="/img/escena-04.jpg" alt="La segunda se llena de árboles y flores; la tercera sigue igual" width="900" height="900" loading="lazy">
     </div>
   </div>
 </section>
@@ -47,18 +66,35 @@ scripts: [/js/aviso.js]
   </div>
 </section>
 
-
-<section class="seccion">
+<section class="seccion seccion--azul coleccion" id="coleccion">
   <div class="envoltorio">
-    <h2 class="centro">Hechos para manos pequeñas</h2>
-    <ul class="detalles-web">
-      <li><img src="/img/estrella.png" alt="" width="209" height="203"><p><b>18 × 18 cm</b>Un tamaño cómodo para que los sujeten y pasen las páginas ellos solos.</p></li>
-      <li><img src="/img/estrella.png" alt="" width="209" height="203"><p><b>Para leerlos una y otra vez</b>Imposible de romper o rasgar: páginas de plástico libre de PVC que aguantan el agua y se limpian con un paño. Sí, también si estáis merendando plátano.</p></li>
-      <li><img src="/img/estrella.png" alt="" width="209" height="203"><p><b>Espiral y esquinas redondeadas</b>Se abren del todo y se quedan abiertos solos, en la mesa o en el suelo, donde os pille. Y sin picos que se claven.</p></li>
-      <li><img src="/img/estrella.png" alt="" width="209" height="203"><p><b>Escritos e ilustrados a mano</b>Por una madre que hace cada cuento primero para sus hijos.</p></li>
-      <li><img src="/img/estrella.png" alt="" width="209" height="203"><p><b>Impresos en España</b>En tiradas pequeñas y cuidadas.</p></li>
-    </ul>
+    <p class="antetitulo centro">La colección</p>
+    <h2 class="centro coleccion-titulo">Una colección para aprender a confiar</h2>
+    <p class="entrada centro coleccion-entrada">Cada cuento guarda una cosa grande que los niños entienden a la primera. Se leen por separado; juntos, se completan.</p>
+    <p class="coleccion-despues centro">Después de Las tres montañas hermanas, llegan dos más</p>
+    <div class="proximos">
+      <article class="proximo">
+        <img src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora" width="1000" height="1000" loading="lazy">
+        <div>
+          <h3>La zarzamora</h3>
+          <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
+          <div class="moras moras--mini" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">{% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}</div>
+          <p class="proximo-nota">Siete moras. Cuando estén todas maduras, el cuento estará listo.</p>
+        </div>
+      </article>
+      <article class="proximo">
+        <img src="/img/dibujos/tercer-cuento.svg" alt="Un barco pequeño en un mar de noche, bajo una estrella" width="800" height="800" loading="lazy">
+        <div>
+          <h3>Su título todavía es un secreto</h3>
+          <p>Érase una vez un barco nuevo y reluciente, pero un buen día se lo llevó una corriente… y se perdió.</p>
+          <span class="estado">Escribiéndose</span>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
-{% include aviso.html %}
+{% include sec-caja.html %}
+
+
+{% include aviso.html cg=true %}

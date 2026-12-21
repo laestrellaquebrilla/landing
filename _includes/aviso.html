@@ -4,6 +4,11 @@
       <img src="/img/estrella.png" alt="" width="209" height="203">
       <h2>Antes que a nadie</h2>
       <p>Dejadnos vuestro correo. La mañana del 6 de enero, día de Reyes, os escribiremos primero a vosotros.</p>
+      {% if include.cg %}<div class="aviso-cg">
+        <p class="antetitulo">Y desde febrero</p>
+        <h3>Cosas grandes</h3>
+        <p>Cada día 1, un correo para vivir con ojos de niño el mes que empieza. Se lee en tres minutos.</p>
+      </div>{% endif %}
     </div>
     <form id="form-aviso" novalidate>
       <label class="campo" for="nombre">Tu nombre
@@ -14,7 +19,7 @@
       </label>
       <label class="permiso" for="permiso">
         <input id="permiso" type="checkbox" name="permiso" required>
-        <span>Quiero que me aviséis el 6 de enero. Podéis darme de baja cuando queráis. He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span>
+        <span>{% if include.cg %}Quiero que me aviséis el 6 de enero y recibir Cosas grandes cada día 1.{% else %}Quiero que me aviséis el 6 de enero.{% endif %} Podéis darme de baja cuando queráis. He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span>
       </label>
       <button class="boton" type="submit" id="enviar">Quiero ser de los primeros</button>
       <p class="mensaje" id="mensaje" role="status" aria-live="polite"></p>

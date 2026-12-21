@@ -2,12 +2,13 @@
 layout: web
 permalink: /edicion-cero/
 title: Edición cero · Las tres montañas hermanas
-description: Una página solo para las 25 familias de la edición cero.
+description: Solo para las 25 primeras familias de Las tres montañas hermanas.
 noindex: true
 sitemap: false
 landing: true
 clase: pagina-ec
 ---
+{% assign ec = "/img/edicion-cero/" %}
 <section class="ec-cabecera">
   <div class="envoltorio estrecho centro">
     <p class="antetitulo">Edición cero · solo para las 25 primeras familias</p>
@@ -15,8 +16,11 @@ clase: pagina-ec
     <p class="entrada">Vuestro cuento ha llegado solo, con su carta. Los que salgan a la venta el 6 de enero irán en una caja con detalles pensados para seguir con la historia fuera del cuento.</p>
   </div>
   <figure class="ec-mesa">
-    <img src="/img/edicion-cero/caja.jpg" alt="El cuento rodeado de lo que lleva la caja: un sobre para los pequeños con su nombre, las semillas, el juego de parejas, un sobre para los mayores con la oración y el marcapáginas" width="2000" height="1250">
+    <button class="ec-ampliar" type="button" data-grande="{{ ec }}caja-grande.jpg" aria-label="Ver la caja en grande">
+      <img src="{{ ec }}caja.jpg" alt="El cuento rodeado de lo que lleva la caja: un sobre para los pequeños, las semillas, el juego de parejas, un sobre para los mayores con la oración y el marcapáginas" width="2400" height="1500">
+    </button>
   </figure>
+  <p class="ec-pista">Pulsad sobre cualquier imagen para verla en grande.</p>
 </section>
 
 <section class="seccion">
@@ -28,8 +32,8 @@ clase: pagina-ec
 <section class="seccion seccion--arena ec-pieza">
   <div class="envoltorio">
     <div class="ec-fotos">
-      <img src="/img/edicion-cero/semillas.jpg" alt="Tarjeta Para los pequeños: estas semillas son como las de la segunda montaña" width="800" height="800" loading="lazy">
-      <img src="/img/edicion-cero/semillas-plantar.jpg" alt="Tarjeta Cómo plantarlas, con diez círculos para contar los días de espera" width="800" height="800" loading="lazy">
+      <button class="ec-ampliar" type="button" data-grande="{{ ec }}semillas-grande.jpg"><img src="{{ ec }}semillas.jpg" alt="Tarjeta Para los pequeños: estas semillas son como las de la segunda montaña" width="900" height="900" loading="lazy"></button>
+      <button class="ec-ampliar" type="button" data-grande="{{ ec }}semillas-plantar-grande.jpg"><img src="{{ ec }}semillas-plantar.jpg" alt="Tarjeta Cómo plantarlas, con diez círculos para contar los días de espera" width="900" height="900" loading="lazy"></button>
     </div>
     <div>
       <p class="antetitulo">Para los pequeños</p>
@@ -42,28 +46,9 @@ clase: pagina-ec
 
 <section class="seccion ec-pieza ec-pieza--al-reves">
   <div class="envoltorio">
-    <ul class="ec-cartas" aria-label="Algunas cartas del juego">
-      <li><img src="/img/edicion-cero/juego-nino.jpg" alt="El Niño Jesús" width="400" height="400" loading="lazy"></li>
-      <li><img src="/img/edicion-cero/juego-sol.jpg" alt="El sol" width="400" height="400" loading="lazy"></li>
-      <li><img src="/img/edicion-cero/juego-maria.jpg" alt="María espera a Jesús" width="400" height="400" loading="lazy"></li>
-      <li><img src="/img/edicion-cero/juego-semillas.jpg" alt="Las semillas" width="400" height="400" loading="lazy"></li>
-      <li><img src="/img/edicion-cero/juego-rio.jpg" alt="El río" width="400" height="400" loading="lazy"></li>
-      <li><img src="/img/edicion-cero/juego-jose.jpg" alt="San José sonriente" width="400" height="400" loading="lazy"></li>
-    </ul>
-    <div>
-      <p class="antetitulo">Para los pequeños</p>
-      <h2>El juego de parejas</h2>
-      <p>Doce parejas: seis salen del cuento y seis, de nuestra fe. Cada carta lleva su nombre debajo.</p>
-      <p>Al levantar dos, dicen en voz alta lo que ven. Jugando, el sol, el río o el Niño Jesús se quedan con ellos.</p>
-    </div>
-  </div>
-</section>
-
-<section class="seccion seccion--arena ec-pieza">
-  <div class="envoltorio">
     <div class="ec-fotos ec-fotos--oracion">
-      <img src="/img/edicion-cero/oracion.jpg" alt="Tarjeta Una oración para los días de tercera montaña" width="900" height="584" loading="lazy">
-      <img src="/img/edicion-cero/oracion-dorso.jpg" alt="Dorso de la tarjeta: Todo lo hizo bueno a su tiempo, Eclesiastés 3,11" width="900" height="584" loading="lazy">
+      <button class="ec-ampliar" type="button" data-grande="{{ ec }}oracion-grande.jpg"><img src="{{ ec }}oracion.jpg" alt="Tarjeta Una oración para los días de tercera montaña" width="1000" height="648" loading="lazy"></button>
+      <button class="ec-ampliar" type="button" data-grande="{{ ec }}oracion-dorso-grande.jpg"><img src="{{ ec }}oracion-dorso.jpg" alt="Dorso de la tarjeta: Todo lo hizo bueno a su tiempo, Eclesiastés 3,11" width="1000" height="648" loading="lazy"></button>
     </div>
     <div>
       <p class="antetitulo">Para los mayores</p>
@@ -74,18 +59,47 @@ clase: pagina-ec
   </div>
 </section>
 
-<section class="seccion ec-pieza ec-pieza--al-reves">
+<section class="seccion seccion--arena ec-juego">
+  <div class="envoltorio">
+    <div class="ec-juego-texto">
+      <p class="antetitulo">Para los pequeños</p>
+      <h2>El juego de parejas</h2>
+      <p>Doce parejas: unas salen del cuento y otras, de nuestra fe. Cada carta lleva su nombre debajo. Al levantar dos, dicen en voz alta lo que ven, y jugando se quedan con ellos el sol, el río o el Niño Jesús.</p>
+    </div>
+    <ul class="ec-cartas" aria-label="Las cartas del juego">
+      {% assign cartas = "corona:La corona|semillas:Las semillas|sol:El sol|rosa:La rosa|tercera-montana:La tercera montaña|rio:El río|nino:El Niño Jesús|maria:María espera a Jesús|jose:San José sonriente|eucaristia:Jesús en la Eucaristía|oro:El oro, el incienso y la mirra|portal:El portal de Belén|instrucciones:Cómo se juega|instrucciones-dorso:El dorso de las instrucciones" | split: "|" %}
+      {% for c in cartas %}{% assign p = c | split: ":" %}<li><button class="ec-ampliar" type="button" data-grande="{{ ec }}juego-{{ p[0] }}-grande.jpg"><img src="{{ ec }}juego-{{ p[0] }}.jpg" alt="{{ p[1] }}" width="400" height="400" loading="lazy"></button></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="seccion ec-pieza">
   <div class="envoltorio">
     <div class="ec-fotos ec-fotos--marca">
-      <img src="/img/edicion-cero/marcapaginas.jpg" alt="Marcapáginas: Gracias por leer (y leerles)" width="360" height="1194" loading="lazy">
-      <img src="/img/edicion-cero/marcapaginas-dorso.jpg" alt="Dorso del marcapáginas: Cuentos sencillos sobre cosas grandes" width="360" height="1194" loading="lazy">
+      <button class="ec-ampliar" type="button" data-grande="{{ ec }}marcapaginas-grande.jpg"><img src="{{ ec }}marcapaginas.jpg" alt="Marcapáginas: Gracias por leer (y leerles)" width="420" height="1393" loading="lazy"></button>
+      <button class="ec-ampliar" type="button" data-grande="{{ ec }}marcapaginas-dorso-grande.jpg"><img src="{{ ec }}marcapaginas-dorso.jpg" alt="Dorso del marcapáginas: Cuentos sencillos sobre cosas grandes" width="420" height="1393" loading="lazy"></button>
     </div>
     <div>
       <p class="antetitulo">Para todos</p>
       <h2>Un marcapáginas</h2>
       <p>«Gracias por leer (y leerles)». Porque leer con ellos es lo más importante de todo esto.</p>
-      <p>Y en la última página del libro, un código lleva a una guía para hablar del cuento en casa: lo que hay detrás, lo que enseña la Iglesia y preguntas para después de leerlo.</p>
-      <p class="ec-botones"><a class="boton" href="/las-tres-montanas-hermanas/guia/">Ver la guía</a></p>
+      <p>Por detrás, un código lleva a nuestra web, para que sepáis siempre dónde encontrarnos.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--arena ec-pieza ec-pieza--al-reves">
+  <div class="envoltorio">
+    <div class="ec-fotos ec-fotos--libro">
+      <button class="ec-ampliar" type="button" data-grande="{{ ec }}libro-ultima-grande.jpg"><img src="{{ ec }}libro-ultima.jpg" alt="Última página del libro, Para quien acompaña este cuento, con el código que lleva a la guía" width="900" height="900" loading="lazy"></button>
+    </div>
+    <div>
+      <p class="antetitulo">En el libro</p>
+      <h2>Una guía para los mayores</h2>
+      <p>En la última página del libro, un código lleva a una guía para hablarlo en casa: lo que hay detrás de la historia, lo que enseña la Iglesia y preguntas para después de leerlo.</p>
+      <p>Esta página es nueva y vuestro ejemplar todavía no la lleva. La guía ya la podéis leer.</p>
+      <p class="ec-botones"><a class="boton" href="/las-tres-montanas-hermanas/guia/">Leer la guía</a></p>
     </div>
   </div>
 </section>
@@ -106,18 +120,30 @@ clase: pagina-ec
 </section>
 
 <section class="seccion ec-form" id="preguntas">
-  <div class="envoltorio estrecho">
-    <div class="centro">
-      <h2>Tres preguntas muy cortas</h2>
-      <p class="entrada">Me ayudáis mucho respondiéndolas: quiero saber qué es lo que más os ha gustado.</p>
-    </div>
-    <iframe data-tally-src="https://tally.so/embed/bZx5e2?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="1400" frameborder="0" marginheight="0" marginwidth="0" title="Edición cero · Las tres montañas hermanas"></iframe>
-    <p class="ec-respaldo">Si no veis las preguntas, <a href="https://tally.so/r/bZx5e2">abridlas aquí</a>.</p>
-    <p class="ec-firma">Gracias por ser parte del comienzo.<br><span>Paula</span></p>
+  <div class="envoltorio estrecho centro">
+    <h2>Tres preguntas muy cortas</h2>
+    <p class="entrada">Me ayudáis mucho respondiéndolas: quiero saber qué es lo que más os ha gustado.</p>
+    <p><a class="boton boton--dorado" href="https://tally.so/r/bZx5e2">Responder las preguntas</a></p>
+    <p class="ec-firma">Gracias por ser parte del comienzo.</p>
+    <img class="ec-firma-img" src="/img/correo/firma-paula.png" alt="Paula García Mora" width="420" height="365">
   </div>
 </section>
-<script async src="https://tally.so/widgets/embed.js" onload="Tally.loadEmbeds()"></script>
+
+<dialog class="ec-visor" aria-label="Imagen en grande">
+  <button class="ec-cerrar" type="button" aria-label="Cerrar">×</button>
+  <img src="" alt="">
+</dialog>
 <script>
-  /* Si el script de Tally tarda o no carga, mostramos el formulario igualmente */
-  setTimeout(function () { document.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(function (e) { e.src = e.dataset.tallySrc; }); }, 2500);
+(function () {
+  var visor = document.querySelector('.ec-visor'), img = visor.querySelector('img');
+  document.querySelectorAll('.ec-ampliar').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!visor.showModal) { window.open(b.dataset.grande); return; }
+      img.src = b.dataset.grande; img.alt = b.querySelector('img').alt;
+      visor.showModal();
+    });
+  });
+  visor.addEventListener('click', function () { visor.close(); });
+  visor.addEventListener('close', function () { img.removeAttribute('src'); });
+})();
 </script>
