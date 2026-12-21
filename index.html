@@ -43,6 +43,18 @@ scripts: [/js/aviso.js, /js/web.js]
 
 
 
+<section class="seccion seccion--arena crece">
+  <div class="envoltorio centro">
+    <h2>La escena no cambia de sitio</h2>
+    <p class="entrada">La historia crece sobre ella. Así, los que aún no saben leer la siguen solo mirando.</p>
+    <div class="crece-fila">
+      <img src="/img/escena-01.jpg" alt="Tres montañas hermanas bajo el sol" width="900" height="900" loading="lazy">
+      <img src="/img/escena-02.jpg" alt="En la primera montaña aparece un palacio" width="900" height="900" loading="lazy">
+      <img src="/img/escena-04.jpg" alt="La segunda se llena de árboles y flores; la tercera sigue igual" width="900" height="900" loading="lazy">
+    </div>
+  </div>
+</section>
+
 <section class="seccion seccion--arena">
   <div class="envoltorio">
     <h2 class="centro">Así son nuestros cuentos</h2>
@@ -58,13 +70,12 @@ scripts: [/js/aviso.js, /js/web.js]
   <div class="envoltorio">
     <p class="antetitulo centro">La colección</p>
     <h2 class="centro coleccion-titulo">Una colección para aprender a confiar</h2>
-    <p class="entrada centro coleccion-entrada">Cada cuento guarda una cosa grande, en una historia que los niños entienden a la primera. La misma mano, la misma escena que crece, un mismo universo. Se leen por separado; juntos, se completan.</p>
+    <p class="entrada centro coleccion-entrada">Cada cuento guarda una cosa grande que los niños entienden a la primera. Se leen por separado; juntos, se completan.</p>
     <p class="coleccion-despues centro">Después de Las tres montañas hermanas, llegan dos más</p>
     <div class="proximos">
       <article class="proximo">
         <img src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora" width="1000" height="1000" loading="lazy">
         <div>
-          <p class="antetitulo">El segundo</p>
           <h3>La zarzamora</h3>
           <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
           <div class="moras moras--mini" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">{% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}</div>
@@ -74,9 +85,8 @@ scripts: [/js/aviso.js, /js/web.js]
       <article class="proximo">
         <img src="/img/dibujos/tercer-cuento.svg" alt="Un barco pequeño en un mar de noche, bajo una estrella" width="800" height="800" loading="lazy">
         <div>
-          <p class="antetitulo">El tercero</p>
           <h3>Su título todavía es un secreto</h3>
-          <p>Érase un barco nuevo y reluciente, hasta que un buen día se lo llevó una corriente… y se perdió.</p>
+          <p>Érase una vez un barco nuevo y reluciente, pero un buen día se lo llevó una corriente… y se perdió.</p>
           <span class="estado">Escribiéndose</span>
         </div>
       </article>
