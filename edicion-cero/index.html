@@ -17,7 +17,7 @@ clase: pagina-ec
   </div>
   <figure class="ec-mesa">
     <button class="ec-ampliar" type="button" data-grande="{{ ec }}caja-grande.jpg" aria-label="Ver la caja en grande">
-      <img src="{{ ec }}caja.jpg" alt="El cuento rodeado de lo que lleva la caja: un sobre para los pequeños, las semillas, el juego de parejas, un sobre para los mayores con la oración y el marcapáginas" width="2400" height="1500">
+      <img src="{{ ec }}caja.jpg" alt="El cuento con lo que lleva la caja: para los pequeños, la tarjeta y la bolsita de semillas; para los mayores, la oración y el marcapáginas; abajo, el juego de parejas" width="2400" height="1440">
     </button>
   </figure>
   <p class="ec-pista">Pulsad sobre cualquier imagen para verla en grande.</p>
@@ -44,7 +44,22 @@ clase: pagina-ec
   </div>
 </section>
 
-<section class="seccion ec-pieza ec-pieza--al-reves">
+<section class="seccion ec-juego">
+  <div class="envoltorio">
+    <div class="ec-juego-texto">
+      <p class="antetitulo">Para los pequeños</p>
+      <h2>El juego de parejas</h2>
+      <p>Doce parejas: unas salen del cuento y otras, de nuestra fe. Cada carta lleva su nombre debajo. Al levantar dos, dicen en voz alta lo que ven, y jugando se quedan con ellos el sol, el río o el Niño Jesús.</p>
+    </div>
+    <ul class="ec-cartas" aria-label="Las cartas del juego">
+      {% assign cartas = "corona:La corona|semillas:Las semillas|sol:El sol|rosa:La rosa|tercera-montana:La tercera montaña|rio:El río|nino:El Niño Jesús|maria:María espera a Jesús|jose:San José sonriente|eucaristia:Jesús en la Eucaristía|oro:El oro, el incienso y la mirra|portal:El portal de Belén|instrucciones:Cómo se juega|instrucciones-dorso:El dorso de las instrucciones" | split: "|" %}
+      {% for c in cartas %}{% assign p = c | split: ":" %}<li><button class="ec-ampliar" type="button" data-grande="{{ ec }}juego-{{ p[0] }}-grande.jpg"><img src="{{ ec }}juego-{{ p[0] }}.jpg" alt="{{ p[1] }}" width="400" height="400" loading="lazy"></button></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="seccion seccion--arena ec-pieza ec-pieza--al-reves">
   <div class="envoltorio">
     <div class="ec-fotos ec-fotos--oracion">
       <button class="ec-ampliar" type="button" data-grande="{{ ec }}oracion-grande.jpg"><img src="{{ ec }}oracion.jpg" alt="Tarjeta Una oración para los días de tercera montaña" width="1000" height="648" loading="lazy"></button>
@@ -59,20 +74,6 @@ clase: pagina-ec
   </div>
 </section>
 
-<section class="seccion seccion--arena ec-juego">
-  <div class="envoltorio">
-    <div class="ec-juego-texto">
-      <p class="antetitulo">Para los pequeños</p>
-      <h2>El juego de parejas</h2>
-      <p>Doce parejas: unas salen del cuento y otras, de nuestra fe. Cada carta lleva su nombre debajo. Al levantar dos, dicen en voz alta lo que ven, y jugando se quedan con ellos el sol, el río o el Niño Jesús.</p>
-    </div>
-    <ul class="ec-cartas" aria-label="Las cartas del juego">
-      {% assign cartas = "corona:La corona|semillas:Las semillas|sol:El sol|rosa:La rosa|tercera-montana:La tercera montaña|rio:El río|nino:El Niño Jesús|maria:María espera a Jesús|jose:San José sonriente|eucaristia:Jesús en la Eucaristía|oro:El oro, el incienso y la mirra|portal:El portal de Belén|instrucciones:Cómo se juega|instrucciones-dorso:El dorso de las instrucciones" | split: "|" %}
-      {% for c in cartas %}{% assign p = c | split: ":" %}<li><button class="ec-ampliar" type="button" data-grande="{{ ec }}juego-{{ p[0] }}-grande.jpg"><img src="{{ ec }}juego-{{ p[0] }}.jpg" alt="{{ p[1] }}" width="400" height="400" loading="lazy"></button></li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
 
 <section class="seccion ec-pieza">
   <div class="envoltorio">
