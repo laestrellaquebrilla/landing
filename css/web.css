@@ -506,3 +506,10 @@ details p { margin-top: .6rem; }
 .proximo .proximo-nota { font-style: italic; opacity: .85; font-size: 1rem; }
 @media (max-width: 860px) { .proximos { grid-template-columns: minmax(0, 1fr); max-width: 520px; } }
 @media (max-width: 480px) { .proximo { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; } .proximo img { width: 180px; height: 180px; } .proximo .moras { justify-content: center; } }
+/* Página del primer cuento (21-dic) */
+.libro-portada h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); margin: .3rem 0 1rem; line-height: 1.1; }
+.boton--claro { background: var(--papel); color: var(--azul); }
+.coleccion--corta .coleccion-entrada { margin-bottom: 2rem; }
+.coleccion-mini { display: flex; justify-content: center; gap: clamp(.8rem, 3vw, 1.6rem); margin: 0 auto 2.2rem; }
+.coleccion-mini img { width: clamp(90px, 22vw, 170px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 12px; box-shadow: 0 14px 28px rgba(0,0,0,.35); }
+.coleccion-mini img:first-child { transform: rotate(-3deg); } .coleccion-mini img:last-child { transform: rotate(3deg); }
