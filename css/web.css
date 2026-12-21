@@ -523,3 +523,60 @@ details p { margin-top: .6rem; }
 .coleccion-mini { display: flex; justify-content: center; gap: clamp(.8rem, 3vw, 1.6rem); margin: 0 auto 2.2rem; }
 .coleccion-mini img { width: clamp(90px, 22vw, 170px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 12px; box-shadow: 0 14px 28px rgba(0,0,0,.35); }
 .coleccion-mini img:first-child { transform: rotate(-3deg); } .coleccion-mini img:last-child { transform: rotate(3deg); }
+
+/* ===== Edición cero (página oculta para las 25 familias, 18-21 dic 2026) ===== */
+.ec-cabecera { background: var(--azul); color: var(--papel); text-align: center; padding: clamp(2.5rem, 6vw, 4rem) 0 1.4rem; overflow: hidden; }
+.ec-cabecera .antetitulo { color: var(--papel); opacity: .85; }
+.ec-cabecera h1 { font-size: clamp(2.3rem, 7vw, 4.2rem); margin: .3rem auto .8rem; }
+.ec-cabecera .entrada { font-style: italic; opacity: .9; max-width: 38ch; margin: 0 auto; font-size: 1.2rem; }
+.ec-mesa { margin: clamp(2rem, 5vw, 3rem) auto 0; max-width: 1200px; padding: 0 max(12px, env(safe-area-inset-left, 0px)); }
+.ec-mesa img { width: 100%; border-radius: 18px; }
+.ec-pista { font-style: italic; font-size: 1rem; opacity: .8; margin-top: .9rem; }
+.ec-ampliar { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: inherit; }
+.ec-ampliar:focus-visible { outline: 3px solid var(--dorado); outline-offset: 4px; }
+.ec-destacada { font-style: italic; font-size: clamp(1.4rem, 3.2vw, 1.85rem); line-height: 1.4; max-width: 30ch; margin: 0 auto; }
+.ec-pieza .envoltorio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 4.5rem); align-items: center; max-width: 1020px; }
+.ec-pieza--al-reves .envoltorio > :first-child { order: 2; }
+.ec-pieza h2, .ec-juego h2 { font-size: clamp(1.9rem, 4.6vw, 2.6rem); margin: .2rem 0 .9rem; }
+.ec-pieza p, .ec-juego p { margin: 0 0 1rem; }
+.ec-fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.ec-fotos img { width: 100%; border-radius: 14px; box-shadow: 0 16px 34px rgba(22,45,70,.18); }
+.ec-fotos > :first-child img { transform: rotate(-2deg); }
+.ec-fotos > :last-child img { transform: rotate(1.5deg) translateY(12px); }
+.ec-fotos--oracion { grid-template-columns: 1fr; gap: 1.2rem; max-width: 480px; justify-self: center; width: 100%; }
+.ec-fotos--oracion > :last-child img { transform: rotate(1.5deg); }
+.ec-fotos--marca { max-width: 320px; justify-self: center; width: 100%; }
+.ec-fotos--libro { grid-template-columns: 1fr; max-width: 440px; justify-self: center; width: 100%; }
+.ec-fotos--libro img { border-radius: 22px; }
+.ec-fotos--libro > :last-child img { transform: rotate(-1.5deg); }
+.ec-juego-texto { max-width: 40em; margin: 0 auto 2.2rem; text-align: center; }
+.ec-cartas { list-style: none; margin: 0 auto; padding: 0; max-width: 1000px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(.6rem, 1.6vw, 1.1rem); }
+.ec-cartas img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10%; box-shadow: 0 8px 20px rgba(22,45,70,.18); }
+.ec-cartas li:nth-child(odd) img { transform: rotate(-2deg); }
+.ec-cartas li:nth-child(even) img { transform: rotate(2deg) translateY(4px); }
+.ec-botones { margin-top: 1.4rem !important; }
+.ec-estrella { width: 54px; margin: 0 auto .8rem; }
+.ec-venta h2 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: .8rem; }
+.ec-venta .entrada { max-width: 32ch; margin: 0 auto; font-style: italic; }
+.ec-datos { list-style: none; padding: 0; margin: 1.8rem auto; display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; }
+.ec-datos li { border: 1.5px solid rgba(248,247,242,.35); border-radius: 999px; padding: .45rem 1.2rem; font-size: 1.05rem; }
+.ec-datos b { font-family: var(--mali); font-weight: 700; margin-right: .35rem; }
+.ec-precio { font-size: clamp(1.4rem, 3.4vw, 1.8rem); margin: 0 0 .5rem; }
+.ec-precio b { font-family: var(--cardo); font-weight: 700; }
+.ec-venta a { color: var(--papel); }
+.ec-form h2 { font-size: clamp(1.9rem, 4.6vw, 2.6rem); margin-bottom: .6rem; }
+.ec-form .entrada { max-width: 34ch; margin: 0 auto 1.8rem; font-style: italic; }
+.ec-firma { font-style: italic; font-size: 1.3rem; margin-top: 3rem; }
+.ec-firma-img { width: 150px; margin: .8rem auto 0; }
+.ec-visor { padding: 0; border: 0; background: transparent; max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh; cursor: zoom-out; }
+.ec-visor::backdrop { background: rgba(14,24,40,.92); }
+.ec-visor img { position: absolute; inset: 0; margin: auto; max-width: 94vw; max-height: 90vh; width: auto; height: auto; object-fit: contain; border-radius: 12px; }
+.ec-cerrar { position: absolute; top: 12px; right: 16px; z-index: 2; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--papel); color: var(--azul); font-size: 2rem; line-height: 1; cursor: pointer; }
+@media (max-width: 860px) { .ec-cartas { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .ec-pieza .envoltorio { grid-template-columns: minmax(0, 1fr); }
+  .ec-pieza--al-reves .envoltorio > :first-child { order: 0; }
+  .ec-mesa { padding: 0 8px; }
+  .ec-mesa img { border-radius: 12px; }
+  .ec-cartas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
