@@ -496,3 +496,13 @@ details p { margin-top: .6rem; }
 @media (max-width: 760px) { .aviso-web .envoltorio { grid-template-columns: minmax(0, 1fr); } }
 .aviso-web form { grid-template-columns: minmax(0, 1fr); } .aviso-web form > * { min-width: 0; } .aviso-web form input[type=text], .aviso-web form input[type=email] { width: 100%; box-sizing: border-box; min-width: 0; }
 .cuento-sinopsis { font-size: 1.15rem; line-height: 1.6; max-width: 44ch; }
+.coleccion-despues { font-style: italic; opacity: .8; margin: 0 0 1.6rem; }
+.proximos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 2rem); max-width: 980px; margin: 0 auto; }
+.proximo { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 1.3rem; align-items: start; background: rgba(248,247,242,.06); border: 1px solid rgba(248,247,242,.14); border-radius: 18px; padding: 1.4rem; }
+.proximo img { width: 150px; height: 150px; object-fit: cover; border-radius: 12px; box-shadow: 0 14px 28px rgba(0,0,0,.35); }
+.proximo .antetitulo { margin: 0; color: var(--papel); opacity: .75; }
+.proximo h3 { font-size: 1.4rem; margin: .2rem 0 .5rem; }
+.proximo p { margin: 0 0 .6rem; font-size: 1.05rem; line-height: 1.5; }
+.proximo .proximo-nota { font-style: italic; opacity: .85; font-size: 1rem; }
+@media (max-width: 860px) { .proximos { grid-template-columns: minmax(0, 1fr); max-width: 520px; } }
+@media (max-width: 480px) { .proximo { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; } .proximo img { width: 180px; height: 180px; } .proximo .moras { justify-content: center; } }
