@@ -6,7 +6,8 @@ title: Cuentos sencillos sobre cosas grandes
 description: Historias para descubrir la fe desde pequeños. Cuentos ilustrados a mano e impresos en España. El primer cuento llega el 6 de enero.
 image: /img/portada.jpg
 clase: pagina-inicio
-scripts: [/js/aviso.js]
+css: [/css/caja.css]
+scripts: [/js/aviso.js, /js/web.js]
 ---
 <section class="ini-portada ini-portada--centrada">
   <div class="envoltorio">
@@ -22,20 +23,6 @@ scripts: [/js/aviso.js]
 </section>
 <div class="ini-montanas" aria-hidden="true"><img src="/img/montanas.webp" alt="" width="1280" height="789"><img class="ini-sol" src="/img/sol.png" alt="" width="230" height="230"></div>
 
-<section class="seccion ini-cuento ini-cuento--primero">
-  <div class="envoltorio">
-    <a href="/las-tres-montanas-hermanas.html" class="ini-cuento-img"><img src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas" width="1000" height="1000"></a>
-    <div>
-      <p class="antetitulo">Nuestro primer cuento</p>
-      <h2>Las tres montañas hermanas</h2>
-      <p class="ini-linea">Una historia para aprender a confiar, incluso cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
-      <div class="ini-botones" style="margin-top:1.6rem">
-        <a class="boton" href="/las-tres-montanas-hermanas.html">Ver el cuento por dentro</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="seccion seccion--arena">
   <div class="envoltorio">
     <h2 class="centro">Así son nuestros cuentos</h2>
@@ -47,6 +34,69 @@ scripts: [/js/aviso.js]
   </div>
 </section>
 
+
+<section class="seccion coleccion" id="cuentos">
+  <div class="envoltorio">
+    <p class="antetitulo centro">La colección</p>
+    <h2 class="centro coleccion-titulo">Tres cuentos para empezar</h2>
+
+    <div class="zarza" id="cuento">
+      <img class="zarza-portada" src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas" width="1000" height="1000">
+      <div class="zarza-texto">
+        <p class="antetitulo">El primero · Llega el 6 de enero</p>
+        <h2>Las tres montañas hermanas</h2>
+        <p>Una historia para aprender a confiar, incluso cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
+        <figure class="asoma">
+          <img src="/img/pagina-01.jpg" alt="Las primeras páginas del cuento: tres montañas verdes y un sol" loading="lazy">
+          <figcaption>Así empieza.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="zarza zarza--espejo">
+      <img class="zarza-portada" src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora: una zarzamora sonriente junto a una valla, de noche" width="1000" height="1000" loading="lazy">
+      <div class="zarza-texto">
+        <p class="antetitulo">El segundo</p>
+        <h2>La zarzamora</h2>
+        <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
+        <div class="moras" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">
+          {% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}
+        </div>
+        <p class="moras-nota">Siete moras. Cuando estén todas maduras, el cuento estará listo.</p>
+      </div>
+    </div>
+
+    <div class="zarza">
+      <img class="zarza-portada" src="/img/dibujos/tercer-cuento.svg" alt="Un barco pequeño a lo lejos, en un mar de noche, bajo una estrella" width="800" height="800" loading="lazy">
+      <div class="zarza-texto">
+        <p class="antetitulo">El tercero</p>
+        <h2>Su título todavía es un secreto</h2>
+        <p>Érase un barco nuevo y reluciente, hasta que un buen día se lo llevó una corriente… y se perdió.</p>
+        <span class="etiqueta-pronto">Escribiéndose</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion caja-seccion" id="caja">
+  <div class="envoltorio">
+    <p class="antetitulo">La caja</p>
+    <h2>Cada cuento llega en una caja</h2>
+    <div class="caja-escena">
+      <div class="caja-luz" aria-hidden="true"></div>
+      <div class="caja-base">
+        <div class="caja-dentro">
+          <p>Junto al libro van unos detalles para que la historia siga fuera de sus páginas: unos para los pequeños y otros, para los mayores.</p>
+          <p class="mali caja-final">Lo que hay dentro, lo descubriréis al abrirla.</p>
+        </div>
+      </div>
+      <div class="caja-tapa" aria-hidden="true"><img src="/img/estrella.png" alt=""></div>
+      <i class="vuela vuela--1" aria-hidden="true"><img src="/img/sol-estrella.png" alt=""></i>
+      <i class="vuela vuela--2" aria-hidden="true"><img src="/img/sol-estrella.png" alt=""></i>
+      <i class="vuela vuela--3" aria-hidden="true"><img src="/img/sol-estrella.png" alt=""></i>
+    </div>
+  </div>
+</section>
 
 <section class="seccion">
   <div class="envoltorio">
@@ -61,4 +111,4 @@ scripts: [/js/aviso.js]
   </div>
 </section>
 
-{% include aviso.html %}
+{% include aviso.html cg=true %}
