@@ -1,6 +1,7 @@
 // Formulario de reseñas: lo envía al buzón de La Estrella que Brilla (Google Apps Script, hoja y carpeta privadas).
 (function () {
   var DESTINO = 'https://script.google.com/macros/s/AKfycbwH66PyHhssd_VOcma_uaB0h-2KhVFMpQLIECzhagf3W43JKoqAicrDXFwal6mT0BFh/exec';
+  var COSAS_GRANDES = 'https://assets.mailerlite.com/jsonp/2096244/forms/207012193511671291/subscribe';
   var MAX_FOTOS = 3;
   var LADO = 1600;
 
@@ -14,6 +15,15 @@
   var fotos = [];
 
   function falta(texto, campo) { mensaje.textContent = texto; if (campo) campo.focus(); }
+
+  // Mismo formulario de MailerLite que la página de Cosas grandes. Si falla, la hoja guarda que lo pidieron.
+  function apuntarCosasGrandes(correo) {
+    var datos = new FormData();
+    datos.append('fields[email]', correo);
+    datos.append('ml-submit', '1');
+    datos.append('anticsrf', 'true');
+    fetch(COSAS_GRANDES, { method: 'POST', body: datos }).catch(function () {});
+  }
 
   // Reduce la foto y la vuelve a guardar: pesa menos y pierde datos ocultos como el lugar donde se hizo.
   function reducir(archivo) {
@@ -75,7 +85,6 @@
     if (!d.get('texto').trim()) return falta('Falta escribir la reseña.', form.elements.texto);
     if (fotos.length && !form.elements.permisofotos.checked) return falta('Marcad la casilla de las fotos para que podamos publicarlas.', form.elements.permisofotos);
     if (!d.get('firma').trim()) return falta('Falta la firma.', form.elements.firma);
-    if (!d.get('origen')) return falta('Decidnos cómo llegó el libro a vuestra casa.', form.elements.origen[0]);
     if (!form.elements.correo.value || !form.elements.correo.checkValidity()) return falta('Revisad el correo: parece que falta algo.', form.elements.correo);
     if (!form.elements.permiso.checked) return falta('Marcad la casilla para que podamos publicarla.', form.elements.permiso);
 
@@ -84,10 +93,11 @@
     // Se envía como texto sencillo porque Apps Script no admite la comprobación previa de otros tipos.
     fetch(DESTINO, { method: 'POST', body: JSON.stringify({
       estrellas: Number(d.get('estrellas')), texto: d.get('texto').trim(), firma: d.get('firma').trim(),
-      origen: d.get('origen'), correo: d.get('correo').trim(), instagram: form.elements.instagram.checked,
+      correo: d.get('correo').trim(), instagram: form.elements.instagram.checked, cosasgrandes: form.elements.cosasgrandes.checked,
       fotos: fotos.map(function (f) { return f.split(',')[1]; })
     }) }).then(function (r) { return r.json(); }).then(function (r) {
       if (!r.ok) throw new Error('no guardada');
+      if (form.elements.cosasgrandes.checked) apuntarCosasGrandes(d.get('correo').trim());
       var gracias = document.getElementById('resena-gracias');
       form.hidden = true;
       gracias.hidden = false;

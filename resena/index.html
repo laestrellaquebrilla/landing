@@ -34,16 +34,12 @@ scripts: [/js/resena.js]
       <label class="campo"><span>Cómo firmáis</span>
         <input type="text" name="firma" maxlength="120" required>
         <small>Así se leerá en la web. Por ejemplo: «Paula, madre de Sofía y Lucas». También vale con las iniciales.</small></label>
-      <fieldset class="resena-origen">
-        <legend>¿Cómo llegó a vuestra casa?</legend>
-        <label class="permiso"><input type="radio" name="origen" value="compra"><span>Lo compramos en esta web</span></label>
-        <label class="permiso"><input type="radio" name="origen" value="regalo"><span>Nos lo regalaron</span></label>
-      </fieldset>
       <label class="campo"><span>Vuestro correo</span>
         <input type="email" name="correo" autocomplete="email" maxlength="150" required>
         <small>No se publica. Si lo comprasteis aquí, poned el mismo del pedido: así sabemos que la compra es real.</small></label>
       <label class="permiso"><input type="checkbox" name="permiso" required><span>He leído la <a href="/legal.html#privacidad">política de privacidad</a> y podéis publicar la reseña en la web con esta firma.</span></label>
       <label class="permiso"><input type="checkbox" name="instagram"><span>También podéis compartirlo en Instagram.</span></label>
+      <label class="permiso"><input type="checkbox" name="cosasgrandes"><span>Quiero recibir Cosas grandes, el correo de cada día 1 para vivir la fe con ojos de niño.</span></label>
       <label class="trampa" aria-hidden="true">Dejad esto vacío <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
       <p class="mensaje" role="alert"></p>
       <button class="boton" type="submit">Enviar nuestra reseña</button>
