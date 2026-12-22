@@ -580,3 +580,56 @@ details p { margin-top: .6rem; }
   .ec-mesa img { border-radius: 12px; }
   .ec-cartas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Reseñas propias: bloque de la ficha y formulario de /resena/ */
+.resenas-cab { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; }
+.resenas-cab h2 { font-size: clamp(2rem, 4vw, 2.7rem); margin-top: .3rem; }
+.resenas-media { margin-top: .6rem; }
+.resenas-lista { list-style: none; padding: 0; margin: 2.2rem 0 1.6rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+.resenas-lista li { background: #fff; border-radius: 20px; padding: 1.7rem; box-shadow: 0 10px 30px rgba(22,45,70,.07); display: flex; flex-direction: column; gap: .9rem; }
+.resenas-estrellas { display: flex; gap: .25rem; }
+.resenas-estrellas img { width: 24px; }
+.resenas-estrellas .apagada { filter: grayscale(1); opacity: .3; }
+.resenas-texto { font-size: 1.15rem; overflow-wrap: anywhere; }
+.resenas-pie { margin-top: auto; font-size: 1rem; font-style: italic; }
+.resenas-pie span { display: block; font-style: normal; font-size: .9rem; opacity: .8; }
+.resenas-como { font-size: 1rem; opacity: .85; max-width: 44em; }
+.resena-pagina .envoltorio { max-width: 680px; }
+.resena-pagina h1 { font-size: clamp(2.1rem, 5vw, 3rem); }
+.resena-intro { margin-top: 1rem; }
+.resena-form { background: #fff; border-radius: 24px; padding: clamp(1.4rem, 4vw, 2.6rem); margin-top: 2.2rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.6rem; box-shadow: 0 10px 30px rgba(22,45,70,.07); }
+.resena-form .campo input, .resena-form textarea { width: 100%; min-width: 0; }
+.resena-form fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.resena-form legend, .resena-form .campo > span { font-size: 1.15rem; padding: 0; margin-bottom: .4rem; }
+.resena-form small { font-size: .98rem; opacity: .8; }
+.resena-form textarea { min-height: 9.5rem; border: 1.5px solid rgba(22,45,70,.35); border-radius: 12px; padding: .8rem .9rem; font: inherit; line-height: 1.5; background: #fff; color: var(--azul); resize: vertical; }
+.resena-form textarea:focus { border-color: var(--azul); outline: none; box-shadow: 0 0 0 3px rgba(245,182,57,.45); }
+.elige-estrellas { display: inline-flex; flex-direction: row-reverse; }
+.elige-estrellas input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.elige-estrellas label { cursor: pointer; padding: .3rem; border-radius: 10px; }
+.elige-estrellas img { width: 40px; filter: grayscale(1); opacity: .3; transition: filter .15s ease, opacity .15s ease; }
+.elige-estrellas input:checked ~ label img, .elige-estrellas label:hover img, .elige-estrellas label:hover ~ label img { filter: none; opacity: 1; }
+.elige-estrellas input:focus-visible + label { outline: 3px solid var(--azul); }
+.resena-form .permiso { display: flex; gap: .7rem; align-items: flex-start; font-size: 1.05rem; cursor: pointer; }
+.resena-form .permiso input { width: 22px; height: 22px; margin-top: 4px; flex-shrink: 0; accent-color: var(--azul); }
+.resena-form .trampa { position: absolute; left: -9999px; }
+.resena-form .mensaje:empty { display: none; }
+.resena-gracias { margin-top: 2.2rem; background: #fff; border-radius: 24px; padding: clamp(1.8rem, 5vw, 3rem); text-align: center; display: grid; gap: 1rem; justify-items: center; }
+.resena-gracias[hidden], .resena-form[hidden] { display: none; }
+.resena-gracias img { width: 64px; }
+@media (max-width: 860px) { .resenas-lista { grid-template-columns: minmax(0, 1fr); } }
+.resenas-fotos { display: flex; gap: .5rem; }
+.resenas-fotos a { flex: 0 1 33%; }
+.resenas-fotos img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; }
+.resena-fotos { gap: .6rem; }
+.fotos-boton { align-self: start; position: relative; font-family: var(--mali); cursor: pointer; border: 1.5px dashed rgba(22,45,70,.45); border-radius: 12px; padding: .7rem 1.3rem; }
+.fotos-boton:hover { border-color: var(--azul); background: var(--papel); }
+.fotos-boton:focus-within { box-shadow: 0 0 0 3px rgba(245,182,57,.45); }
+.resena-form .fotos-boton input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; min-height: 0; cursor: pointer; }
+.fotos-lista { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .8rem; }
+.fotos-lista:empty { display: none; }
+.fotos-lista li { display: grid; gap: .3rem; justify-items: center; }
+.fotos-lista img { width: 96px; height: 96px; object-fit: cover; border-radius: 12px; }
+.fotos-lista button { font: inherit; font-size: .95rem; background: none; border: 0; padding: .3rem; color: var(--azul); text-decoration: underline; cursor: pointer; }
+.resena-fotos .permiso input { min-height: 0; padding: 0; }
+.resena-form .permiso[hidden] { display: none; }
