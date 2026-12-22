@@ -23,20 +23,27 @@ scripts: [/js/resena.js]
       </fieldset>
       <label class="campo"><span>Vuestra reseña</span>
         <textarea name="texto" maxlength="1500" required></textarea>
-        <small>Escribid lo que pensáis de verdad, también lo que cambiaríais.</small></label>
+        <small>Lo que más os ha gustado y por qué se lo recomendaríais a otra familia.</small></label>
+      <div class="campo resena-fotos">
+        <span id="fotos-titulo">Fotos del libro en casa <i>(opcional)</i></span>
+        <label class="fotos-boton"><input type="file" id="fotos" accept="image/*" multiple aria-describedby="fotos-ayuda">Añadir fotos</label>
+        <small id="fotos-ayuda">Hasta 3. En las manos de los niños, abierto en la mesa o en su estantería.</small>
+        <ul class="fotos-lista" aria-live="polite"></ul>
+        <label class="permiso" id="permiso-fotos" hidden><input type="checkbox" name="permisofotos"><span>Podéis publicar estas fotos en la web. Si sale algún niño, somos sus padres o tenemos el permiso de sus padres.</span></label>
+      </div>
       <label class="campo"><span>Cómo firmáis</span>
         <input type="text" name="firma" maxlength="120" required>
-        <small>Así se leerá en la web. Por ejemplo: «Raquel, tía de Marta y Juan». También vale con las iniciales.</small></label>
+        <small>Así se leerá en la web. Por ejemplo: «Paula, madre de Sofía y Lucas». También vale con las iniciales.</small></label>
       <fieldset class="resena-origen">
         <legend>¿Cómo llegó a vuestra casa?</legend>
-        <label class="permiso"><input type="radio" name="origen" value="Lo compramos en la web"><span>Lo compramos en esta web</span></label>
-        <label class="permiso"><input type="radio" name="origen" value="Nos lo regalaron"><span>Nos lo regalaron</span></label>
+        <label class="permiso"><input type="radio" name="origen" value="compra"><span>Lo compramos en esta web</span></label>
+        <label class="permiso"><input type="radio" name="origen" value="regalo"><span>Nos lo regalaron</span></label>
       </fieldset>
       <label class="campo"><span>Vuestro correo</span>
         <input type="email" name="correo" autocomplete="email" maxlength="150" required>
         <small>No se publica. Si lo comprasteis aquí, poned el mismo del pedido: así sabemos que la compra es real.</small></label>
       <label class="permiso"><input type="checkbox" name="permiso" required><span>He leído la <a href="/legal.html#privacidad">política de privacidad</a> y podéis publicar la reseña en la web con esta firma.</span></label>
-      <label class="permiso"><input type="checkbox" name="instagram"><span>También podéis compartirla en Instagram.</span></label>
+      <label class="permiso"><input type="checkbox" name="instagram"><span>También podéis compartirlo en Instagram.</span></label>
       <label class="trampa" aria-hidden="true">Dejad esto vacío <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
       <p class="mensaje" role="alert"></p>
       <button class="boton" type="submit">Enviar nuestra reseña</button>
@@ -45,7 +52,7 @@ scripts: [/js/resena.js]
     <div class="resena-gracias" id="resena-gracias" tabindex="-1" hidden>
       <img src="/img/estrella.png" alt="" width="209" height="203">
       <h2>Gracias por contárnoslo</h2>
-      <p>La leemos y, en unos días, la veréis en la página del cuento.</p>
+      <p>La leemos y la publicaremos en la página del cuento.</p>
       <p><a href="/las-tres-montanas-hermanas/">Volver a Las tres montañas hermanas</a></p>
     </div>
   </div>

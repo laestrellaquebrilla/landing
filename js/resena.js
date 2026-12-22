@@ -1,17 +1,70 @@
-// Formulario de reseñas: guarda la respuesta en el formulario de Google de La Estrella que Brilla.
+// Formulario de reseñas: lo envía al buzón de La Estrella que Brilla (Google Apps Script, hoja y carpeta privadas).
 (function () {
-  var DESTINO = 'https://docs.google.com/forms/d/e/1FAIpQLScd8RoVqIiYyBhVMLmg9PYaNpyFFgzyQE39-6T2wYU5xWWOvg/formResponse';
-  var CAMPOS = {
-    estrellas: 'entry.269855236', texto: 'entry.180667971', firma: 'entry.283656936',
-    origen: 'entry.1605415926', correo: 'entry.212041234', instagram: 'entry.877276083'
-  };
+  var DESTINO = 'https://script.google.com/macros/s/PENDIENTE/exec';
+  var MAX_FOTOS = 3;
+  var LADO = 1600;
 
   var form = document.getElementById('resena');
   if (!form) return;
   var mensaje = form.querySelector('.mensaje');
   var boton = form.querySelector('button[type=submit]');
+  var entrada = document.getElementById('fotos');
+  var lista = form.querySelector('.fotos-lista');
+  var permisoFotos = document.getElementById('permiso-fotos');
+  var fotos = [];
 
   function falta(texto, campo) { mensaje.textContent = texto; if (campo) campo.focus(); }
+
+  // Reduce la foto y la vuelve a guardar: pesa menos y pierde datos ocultos como el lugar donde se hizo.
+  function reducir(archivo) {
+    return new Promise(function (bien, mal) {
+      var url = URL.createObjectURL(archivo);
+      var img = new Image();
+      img.onload = function () {
+        var k = Math.min(1, LADO / Math.max(img.naturalWidth, img.naturalHeight));
+        var c = document.createElement('canvas');
+        c.width = Math.round(img.naturalWidth * k);
+        c.height = Math.round(img.naturalHeight * k);
+        var x = c.getContext('2d');
+        x.fillStyle = '#fff';
+        x.fillRect(0, 0, c.width, c.height);
+        x.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        bien(c.toDataURL('image/jpeg', 0.85));
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); mal(); };
+      img.src = url;
+    });
+  }
+
+  function pintar() {
+    lista.textContent = '';
+    fotos.forEach(function (f, i) {
+      var li = document.createElement('li');
+      var img = document.createElement('img');
+      img.src = f; img.alt = 'Foto ' + (i + 1);
+      var b = document.createElement('button');
+      b.type = 'button'; b.textContent = 'Quitar'; b.setAttribute('aria-label', 'Quitar la foto ' + (i + 1));
+      b.onclick = function () { fotos.splice(i, 1); pintar(); entrada.focus(); };
+      li.append(img, b);
+      lista.append(li);
+    });
+    permisoFotos.hidden = !fotos.length;
+    if (!fotos.length) form.elements.permisofotos.checked = false;
+  }
+
+  entrada.addEventListener('change', function () {
+    var elegidas = Array.from(entrada.files);
+    entrada.value = '';
+    mensaje.textContent = '';
+    boton.disabled = true;
+    elegidas.reduce(function (antes, archivo) {
+      return antes.then(function () {
+        if (fotos.length >= MAX_FOTOS) return falta('Caben 3 fotos. Quitad alguna si queréis cambiarla.');
+        return reducir(archivo).then(function (f) { fotos.push(f); }, function () { falta('No hemos podido abrir una de las fotos. Probad con otra.'); });
+      });
+    }, Promise.resolve()).then(function () { boton.disabled = false; pintar(); });
+  });
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -20,18 +73,21 @@
     if (d.get('web')) return;
     if (!d.get('estrellas')) return falta('Elegid cuántas estrellas le ponéis.', form.querySelector('#e5'));
     if (!d.get('texto').trim()) return falta('Falta escribir la reseña.', form.elements.texto);
+    if (fotos.length && !form.elements.permisofotos.checked) return falta('Marcad la casilla de las fotos para que podamos publicarlas.', form.elements.permisofotos);
     if (!d.get('firma').trim()) return falta('Falta la firma.', form.elements.firma);
     if (!d.get('origen')) return falta('Decidnos cómo llegó el libro a vuestra casa.', form.elements.origen[0]);
     if (!form.elements.correo.value || !form.elements.correo.checkValidity()) return falta('Revisad el correo: parece que falta algo.', form.elements.correo);
     if (!form.elements.permiso.checked) return falta('Marcad la casilla para que podamos publicarla.', form.elements.permiso);
 
-    var datos = new URLSearchParams();
-    Object.keys(CAMPOS).forEach(function (k) {
-      datos.append(CAMPOS[k], k === 'instagram' ? (form.elements.instagram.checked ? 'Sí' : 'No') : d.get(k).trim());
-    });
     boton.disabled = true;
-    // Google no deja leer su respuesta desde otra web (no-cors): solo se detecta si no hay conexión.
-    fetch(DESTINO, { method: 'POST', mode: 'no-cors', body: datos }).then(function () {
+    boton.classList.add('enviando');
+    // Se envía como texto sencillo porque Apps Script no admite la comprobación previa de otros tipos.
+    fetch(DESTINO, { method: 'POST', body: JSON.stringify({
+      estrellas: Number(d.get('estrellas')), texto: d.get('texto').trim(), firma: d.get('firma').trim(),
+      origen: d.get('origen'), correo: d.get('correo').trim(), instagram: form.elements.instagram.checked,
+      fotos: fotos.map(function (f) { return f.split(',')[1]; })
+    }) }).then(function (r) { return r.json(); }).then(function (r) {
+      if (!r.ok) throw new Error('no guardada');
       var gracias = document.getElementById('resena-gracias');
       form.hidden = true;
       gracias.hidden = false;
@@ -39,7 +95,8 @@
       gracias.scrollIntoView({ block: 'center' });
     }).catch(function () {
       boton.disabled = false;
-      falta('No se ha podido enviar. Probad otra vez en un momento.');
+      boton.classList.remove('enviando');
+      falta('No se ha podido enviar. Probad otra vez en un momento o escribidnos a hola@laestrellaquebrilla.com.');
     });
   });
 })();
