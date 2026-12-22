@@ -84,7 +84,7 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
 .cg-quien .texto { display: grid; gap: 1rem; font-size: 1.22rem; }
 .cg-quien .firma { width: 150px; margin-top: .2rem; }
 .cg-dia { text-align: center; }
-.cg-dia ul { list-style: none; padding: 0; margin: 2.2rem auto 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2rem); max-width: 1100px; }
+.cg-dia ul { list-style: none; padding: 0; margin: 2.2rem auto 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2rem); max-width: 1100px; }
 .cg-dia li { background: #fff; border-radius: 20px; padding: 1.8rem 1.3rem 1.6rem; box-shadow: 0 10px 30px rgba(22,45,70,.07); display: grid; justify-items: center; align-content: start; gap: .7rem; }
 .cg-dia li img { width: 42px; height: 42px; }
 .cg-dia li b { font-family: var(--mali); font-weight: 400; font-size: 1.3rem; }
