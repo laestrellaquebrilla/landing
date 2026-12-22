@@ -85,6 +85,7 @@
     if (!d.get('texto').trim()) return falta('Falta escribir la reseña.', form.elements.texto);
     if (fotos.length && !form.elements.permisofotos.checked) return falta('Marcad la casilla de las fotos para que podamos publicarlas.', form.elements.permisofotos);
     if (!d.get('firma').trim()) return falta('Falta la firma.', form.elements.firma);
+    if (!d.get('origen')) return falta('Decidnos cómo llegó el cuento a vuestra casa.', form.elements.origen[0]);
     if (!form.elements.correo.value || !form.elements.correo.checkValidity()) return falta('Revisad el correo: parece que falta algo.', form.elements.correo);
     if (!form.elements.permiso.checked) return falta('Marcad la casilla para que podamos publicarla.', form.elements.permiso);
 
@@ -93,7 +94,7 @@
     // Se envía como texto sencillo porque Apps Script no admite la comprobación previa de otros tipos.
     fetch(DESTINO, { method: 'POST', body: JSON.stringify({
       estrellas: Number(d.get('estrellas')), texto: d.get('texto').trim(), firma: d.get('firma').trim(),
-      correo: d.get('correo').trim(), instagram: form.elements.instagram.checked, cosasgrandes: form.elements.cosasgrandes.checked,
+      origen: d.get('origen'), correo: d.get('correo').trim(), instagram: form.elements.instagram.checked, cosasgrandes: form.elements.cosasgrandes.checked,
       fotos: fotos.map(function (f) { return f.split(',')[1]; })
     }) }).then(function (r) { return r.json(); }).then(function (r) {
       if (!r.ok) throw new Error('no guardada');

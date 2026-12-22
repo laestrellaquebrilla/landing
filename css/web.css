@@ -610,6 +610,7 @@ details p { margin-top: .6rem; }
 .elige-estrellas img { width: 40px; filter: grayscale(1); opacity: .3; transition: filter .15s ease, opacity .15s ease; }
 .elige-estrellas input:checked ~ label img, .elige-estrellas label:hover img, .elige-estrellas label:hover ~ label img { filter: none; opacity: 1; }
 .elige-estrellas input:focus-visible + label { outline: 3px solid var(--azul); }
+.resena-origen { display: grid; gap: .5rem; }
 .resena-form .permiso { display: flex; gap: .7rem; align-items: flex-start; font-size: 1.05rem; cursor: pointer; }
 .resena-form .permiso input { width: 22px; height: 22px; margin-top: 4px; flex-shrink: 0; accent-color: var(--azul); }
 .resena-form .trampa { position: absolute; left: -9999px; }
