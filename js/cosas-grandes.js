@@ -31,7 +31,7 @@ var MAILERLITE_CG = { cuenta: '2096244', formulario: '207012193511671291' };
   var compartir = document.getElementById('compartir-cg');
   if (compartir) compartir.addEventListener('click', function () {
     var url = 'https://www.laestrellaquebrilla.com/cosas-grandes/';
-    if (navigator.share) { navigator.share({ title: 'Cosas grandes', text: 'Cada día 1, un correo para vivir con ojos de niño el mes que empieza.', url: url }).catch(function () {}); }
+    if (navigator.share) { navigator.share({ title: 'Cosas grandes', text: 'Cada día 1, un correo para vivir la fe con ojos de niño en el mes que empieza.', url: url }).catch(function () {}); }
     else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function () { compartir.textContent = 'Enlace copiado.'; }); }
   });
 })();
