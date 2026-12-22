@@ -1,6 +1,6 @@
 // Formulario de reseñas: lo envía al buzón de La Estrella que Brilla (Google Apps Script, hoja y carpeta privadas).
 (function () {
-  var DESTINO = 'https://script.google.com/macros/s/PENDIENTE/exec';
+  var DESTINO = 'https://script.google.com/macros/s/AKfycbwH66PyHhssd_VOcma_uaB0h-2KhVFMpQLIECzhagf3W43JKoqAicrDXFwal6mT0BFh/exec';
   var MAX_FOTOS = 3;
   var LADO = 1600;
 
