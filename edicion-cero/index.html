@@ -7,109 +7,12 @@ noindex: true
 sitemap: false
 landing: true
 clase: pagina-ec
-scripts: [/js/cosas-grandes.js]
 ---
 {% assign ec = "/img/edicion-cero/" %}
-<section class="ec-inicio">
-  <div class="envoltorio estrecho centro">
-    <p class="antetitulo">Edición cero · solo para las 25 primeras familias</p>
-    <h1>Bienvenidos al comienzo</h1>
-  </div>
-</section>
-<nav class="ec-pestanas" role="tablist" aria-label="Apartados">
-  <a href="#detras" role="tab" data-panel="detras" aria-selected="true">Detrás de los cuentos</a>
-  <a href="#la-caja" role="tab" data-panel="la-caja">Lo que llevará la caja</a>
-  <a href="#cosas-grandes" role="tab" data-panel="cosas-grandes">Cosas grandes</a>
-  <a href="#preguntas" role="tab" data-panel="preguntas">Tres preguntas</a>
-</nav>
-
-<div class="ec-panel" id="detras" role="tabpanel">
-<section class="seccion ec-estrella-intro">
-  <div class="envoltorio estrecho centro">
-    <img src="/img/estrella.png" alt="" width="209" height="203" class="ec-estrella">
-    <h2>Cuentos sencillos sobre cosas grandes</h2>
-    <p class="entrada">Historias para descubrir la fe desde pequeños</p>
-  </div>
-</section>
-<section class="seccion ini-cuento ec-primer">
-  <div class="envoltorio">
-    <div class="ini-cuento-img"><img src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas" width="1000" height="1000" loading="lazy"></div>
-    <div>
-      <p class="antetitulo">Nuestro primer cuento</p>
-      <h2>Las tres montañas hermanas</h2>
-      <p class="ini-linea">Un cuento sobre esperar cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
-      <p class="ec-vuestro">Es el que tenéis en casa.</p>
-    </div>
-  </div>
-</section>
-<section class="seccion seccion--azul ec-venta">
-  <div class="envoltorio estrecho centro">
-    <img src="/img/estrella.png" alt="" width="209" height="203" class="ec-estrella">
-    <h2>La edición que sale a la venta</h2>
-    <p class="entrada">La Estrella que Brilla es, desde este mes, una editorial. El cuento ya tiene su sitio:</p>
-    <ul class="ec-datos">
-      <li><b>ISBN</b> 979-13-993498-0-1</li>
-      <li><b>Depósito legal</b> AS 03252-2026</li>
-      <li><b>Impreso en España</b></li>
-    </ul>
-    <p class="ec-precio">El cuento con su caja, <b>24,90&nbsp;€</b></p>
-    <p>A la venta desde el 6 de enero. Llega en su caja, listo para regalar.</p>
-  </div>
-</section>
-<section class="seccion seccion--arena">
-  <div class="envoltorio">
-    <h2 class="centro">Así son nuestros cuentos</h2>
-    <div class="rasgos-web">
-      <div><img src="/img/estrella.png" alt="" width="209" height="203"><h3>Lo grande, a su medida</h3><p>Creemos que las grandes verdades de la fe también son para los más pequeños. Por eso las convertimos en cuentos que ellos sí pueden entender.</p></div>
-      <div><img src="/img/estrella.png" alt="" width="209" height="203"><h3>Primero, un buen cuento para niños</h3><p>Historias sencillas, visuales y bonitas, para que las disfruten de verdad y pidan leerlas <em>otra vez</em>.</p></div>
-      <div><img src="/img/estrella.png" alt="" width="209" height="203"><h3>También para los mayores</h3><p>Al final, una página para vosotros: para seguir hablando en casa de lo que habéis leído juntos y para que la historia os acompañe también en vuestra fe.</p></div>
-    </div>
-  </div>
-</section>
-<section class="seccion crece">
-  <div class="envoltorio centro">
-    <h2>La escena no cambia de sitio</h2>
-    <p class="entrada">La historia crece sobre ella. Así, los que aún no saben leer la siguen solo mirando.</p>
-    <div class="crece-fila">
-      <img src="/img/escena-01.jpg" alt="Tres montañas hermanas bajo el sol" width="900" height="900" loading="lazy">
-      <img src="/img/escena-02.jpg" alt="En la primera montaña aparece un palacio" width="900" height="900" loading="lazy">
-      <img src="/img/escena-04.jpg" alt="La segunda se llena de árboles y flores; la tercera sigue igual" width="900" height="900" loading="lazy">
-    </div>
-  </div>
-</section>
-<section class="seccion seccion--azul coleccion">
-  <div class="envoltorio">
-    <p class="antetitulo centro">La colección</p>
-    <h2 class="centro coleccion-titulo">Una colección para aprender a confiar</h2>
-    <p class="entrada centro coleccion-entrada">Cada cuento guarda una cosa grande que los niños entienden a la primera. Se leen por separado; juntos, se completan.</p>
-    <p class="coleccion-despues centro">Después de Las tres montañas hermanas, llegan dos más</p>
-    <div class="proximos">
-      <article class="proximo">
-        <img src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora" width="1000" height="1000" loading="lazy">
-        <div>
-          <h3>La zarzamora</h3>
-          <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
-          <div class="moras moras--mini" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">{% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}</div>
-          <p class="proximo-nota">Siete moras. Cuando estén todas maduras, el cuento estará listo.</p>
-        </div>
-      </article>
-      <article class="proximo">
-        <img src="/img/dibujos/tercer-cuento.svg" alt="Un barco pequeño en un mar de noche, bajo una estrella" width="800" height="800" loading="lazy">
-        <div>
-          <h3>Su título todavía es un secreto</h3>
-          <p>Érase una vez un barco nuevo y reluciente, pero un buen día se lo llevó una corriente… y se perdió.</p>
-          <span class="estado">Escribiéndose</span>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-</div>
-
-<div class="ec-panel" id="la-caja" role="tabpanel">
 <section class="ec-cabecera">
   <div class="envoltorio estrecho centro">
-    <h2>Lo que llevará la caja</h2>
+    <p class="antetitulo">Edición cero · solo para las 25 primeras familias</p>
+    <h1>Lo que llevará la caja</h1>
     <p class="entrada">Vuestro cuento ha llegado solo, con su carta. Los que salgan a la venta el 6 de enero irán en una caja con detalles pensados para seguir con la historia fuera del cuento.</p>
   </div>
   <figure class="ec-mesa">
@@ -202,26 +105,23 @@ scripts: [/js/cosas-grandes.js]
   </div>
 </section>
 
-
-</div>
-
-
-
-
-<div class="ec-panel" id="cosas-grandes" role="tabpanel">
-<section class="seccion ec-cg">
+<section class="seccion seccion--azul ec-venta">
   <div class="envoltorio estrecho centro">
     <img src="/img/estrella.png" alt="" width="209" height="203" class="ec-estrella">
-    <h2>Cosas grandes</h2>
-    <p class="ec-destacada">Cada día 1, un correo para vivir con ojos de niño el mes que empieza.</p>
-    <p class="entrada">Vosotros seréis los primeros en recibirlo.</p>
-    {% include form-cg.html aqui=true %}
+    <h2>La edición que sale a la venta</h2>
+    <p class="entrada">La Estrella que Brilla es, desde este mes, una editorial. El cuento ya tiene su sitio:</p>
+    <ul class="ec-datos">
+      <li><b>ISBN</b> 979-13-993498-0-1</li>
+      <li><b>Depósito legal</b> AS 03252-2026</li>
+      <li><b>Impreso en España</b></li>
+    </ul>
+    <p class="ec-precio">El cuento con su caja, <b>24,90&nbsp;€</b></p>
+    <p>A la venta desde el 6 de enero. Llega en su caja, listo para regalar.</p>
+    <p class="ec-botones"><a class="boton boton--dorado" href="/">Conocer La Estrella que Brilla</a></p>
   </div>
 </section>
-</div>
 
-<div class="ec-panel" id="preguntas" role="tabpanel">
-<section class="seccion ec-form">
+<section class="seccion ec-form" id="preguntas">
   <div class="envoltorio estrecho centro">
     <h2>Tres preguntas muy cortas</h2>
     <p class="entrada">Me ayudáis mucho respondiéndolas: con lo que me digáis podré llegar a más familias.</p>
@@ -230,7 +130,6 @@ scripts: [/js/cosas-grandes.js]
     <img class="ec-firma-img" src="/img/correo/firma-paula.png" alt="Paula García Mora" width="420" height="365">
   </div>
 </section>
-</div>
 
 <dialog class="ec-visor" aria-label="Imagen en grande">
   <button class="ec-cerrar" type="button" aria-label="Cerrar">×</button>
@@ -248,22 +147,5 @@ scripts: [/js/cosas-grandes.js]
   });
   visor.addEventListener('click', function () { visor.close(); });
   visor.addEventListener('close', function () { img.removeAttribute('src'); });
-})();
-(function () {
-  var tabs = document.querySelectorAll('.ec-pestanas [role=tab]'), panels = document.querySelectorAll('.ec-panel');
-  if (!tabs.length) return;
-  document.documentElement.classList.add('ec-js');
-  function abrir(id, mover) {
-    var ok = false;
-    tabs.forEach(function (t) { var si = t.dataset.panel === id; t.setAttribute('aria-selected', si); ok = ok || si; });
-    if (!ok) return false;
-    panels.forEach(function (p) { p.hidden = p.id !== id; });
-    if (mover) document.querySelector('.ec-pestanas').scrollIntoView({ behavior: 'smooth' });
-    return true;
-  }
-  tabs.forEach(function (t) {
-    t.addEventListener('click', function (e) { e.preventDefault(); abrir(t.dataset.panel, true); history.replaceState(null, '', '#' + t.dataset.panel); });
-  });
-  if (!abrir(location.hash.slice(1), false)) abrir('detras', false);
 })();
 </script>
