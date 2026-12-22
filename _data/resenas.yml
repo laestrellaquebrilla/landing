@@ -1,0 +1,11 @@
+# Reseñas de Revi (revi.io). Este archivo lo rellenará una tarea automática
+# (GitHub Actions con el secreto REVI_API_KEY). No editar a mano.
+url_publica: ""
+media: 0
+total: 0
+lista: []
+#  - texto: "…"
+#    autor: "…"
+#    estrellas: 5
+#    fecha: 2027-01-20
+#    verificada: true

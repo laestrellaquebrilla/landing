@@ -472,3 +472,17 @@ details p { margin-top: .6rem; }
 .juego-cg h2 { font-family: var(--mali); font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0 0 .6rem; }
 .proximamente .coleccion-titulo { font-size: clamp(2rem, 5vw, 2.8rem); margin: 0 0 .8rem; }
 .proximamente .coleccion-entrada { max-width: 40em; margin: 0 auto clamp(2.5rem, 6vw, 4rem); }
+
+/* Testimonios y reseñas (Revi) */
+.familias-nota { font-style: italic; opacity: .8; margin-top: 1.4rem; }
+.familias-todas { margin-top: 1rem; }
+.resenas-media { font-family: var(--mali); font-size: 1.3rem; }
+.resenas-media span { color: var(--azul); }
+.resenas-como { font-style: italic; opacity: .85; max-width: 38em; margin: .6rem auto 2rem; }
+.resenas-lista { list-style: none; padding: 0; display: grid; gap: 1rem; }
+.resenas-lista li { background: #fff; border-radius: 18px; padding: 1.4rem 1.6rem; box-shadow: 0 8px 24px rgba(22,45,70,.06); }
+.resenas-estrellas { color: var(--azul); letter-spacing: .1em; margin: 0 0 .4rem; }
+.resenas-texto { font-size: 1.12rem; margin: 0 0 .6rem; }
+.resenas-pie { font-size: .95rem; opacity: .85; margin: 0; }
+.resenas-sello { border: 1px solid var(--linea); border-radius: 999px; padding: .1rem .6rem; font-size: .85rem; }
+.resenas-sello--no { opacity: .7; }

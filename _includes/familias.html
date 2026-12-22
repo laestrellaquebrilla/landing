@@ -1,11 +1,15 @@
+{% assign frases = site.data.familias.frases %}
 <section class="seccion familias">
   <div class="envoltorio">
     <p class="antetitulo centro">Familias que ya lo leen</p>
     <h2 class="centro">Lo que dicen en casa</h2>
     <div class="familias-lista">
-      <blockquote class="pendiente"><p>Aquí irá una frase real de una familia.</p><footer>Nombre y edad de los niños, con su permiso</footer></blockquote>
-      <blockquote class="pendiente"><p>Aquí irá una frase real de una familia.</p><footer>Nombre y edad de los niños, con su permiso</footer></blockquote>
-      <blockquote class="pendiente"><p>Aquí irá una frase real de una familia.</p><footer>Nombre y edad de los niños, con su permiso</footer></blockquote>
+      {% if frases and frases.size > 0 %}{% assign antes = false %}{% for f in frases limit: 3 %}
+      <blockquote><p>{{ f.texto }}</p><footer>{{ f.firma }}</footer></blockquote>{% if f.antes_de_la_venta %}{% assign antes = true %}{% endif %}{% endfor %}
+      {% else %}{% for i in (1..3) %}
+      <blockquote class="pendiente"><p>Aquí irá una frase real de una familia.</p><footer>Nombre, parentesco de los niños</footer></blockquote>{% endfor %}{% endif %}
     </div>
+    {% if antes %}<p class="familias-nota centro">Lo leyeron antes de que saliera a la venta.</p>{% endif %}
+    {% if site.data.resenas.total > 0 %}<p class="centro familias-todas"><a href="/las-tres-montanas-hermanas/#resenas">Leer todas las reseñas</a></p>{% endif %}
   </div>
 </section>
