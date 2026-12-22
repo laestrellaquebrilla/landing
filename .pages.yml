@@ -42,3 +42,18 @@ content:
       - name: body
         label: Texto del artículo
         type: rich-text
+  - name: resenas
+    label: Reseñas del cuento
+    type: file
+    path: _data/resenas.yml
+    fields:
+      - name: lista
+        label: Reseñas (publicar todas las reales, sin cambiar el texto)
+        type: object
+        list: true
+        fields:
+          - { name: texto, label: Reseña, type: text, required: true }
+          - { name: firma, label: "Firma (Raquel, tía de Marta y Juan)", type: string, required: true }
+          - { name: estrellas, label: Estrellas (de 1 a 5), type: number, required: true, options: { min: 1, max: 5 } }
+          - { name: fecha, label: Fecha, type: date, required: true }
+          - { name: origen, label: Cómo llegó a su casa, type: select, required: true, options: { values: [{ value: compra, label: Compra comprobada }, { value: regalo, label: Lo recibió de regalo }] } }

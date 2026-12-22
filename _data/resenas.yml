@@ -1,11 +1,10 @@
-# Reseñas de Revi (revi.io). Este archivo lo rellenará una tarea automática
-# (GitHub Actions con el secreto REVI_API_KEY). No editar a mano.
-url_publica: ""
-media: 0
-total: 0
+# Reseñas del cuento, recogidas en /resena/ y comprobadas antes de publicarlas.
+# Se publican TODAS las reales, también las de pocas estrellas, sin cambiar el texto.
+# origen: «compra» (el correo coincide con el de un pedido) o «regalo».
+# firma: «Nombre, parentesco de nombre(s) de los niños» (p. ej. «Raquel, tía de Marta y Juan»).
 lista: []
 #  - texto: "…"
-#    autor: "…"
+#    firma: "…"
 #    estrellas: 5
 #    fecha: 2027-01-20
-#    verificada: true
+#    origen: compra

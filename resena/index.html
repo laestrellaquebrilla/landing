@@ -1,0 +1,52 @@
+---
+layout: web
+permalink: /resena/
+title: Dejar una reseña de Las tres montañas hermanas
+description: Contadnos cómo ha ido la lectura de Las tres montañas hermanas.
+noindex: true
+sitemap: false
+clase: resena-pagina
+scripts: [/js/resena.js]
+---
+<section class="seccion">
+  <div class="envoltorio">
+    <p class="antetitulo">Las tres montañas hermanas</p>
+    <h1>Contadnos cómo ha ido la lectura</h1>
+    <p class="resena-intro">Qué preguntaron los niños, qué les hizo reír, en qué página se quedaron mirando. Otras familias lo leerán antes de decidirse.</p>
+
+    <form class="resena-form" id="resena" novalidate>
+      <fieldset>
+        <legend>¿Cuántas estrellas le ponéis?</legend>
+        <div class="elige-estrellas">
+          {% for i in (1..5) reversed %}<input type="radio" name="estrellas" id="e{{ i }}" value="{{ i }}"><label for="e{{ i }}"><img src="/img/estrella.png" alt="{{ i }} de 5" width="209" height="203"></label>{% endfor %}
+        </div>
+      </fieldset>
+      <label class="campo"><span>Vuestra reseña</span>
+        <textarea name="texto" maxlength="1500" required></textarea>
+        <small>Escribid lo que pensáis de verdad, también lo que cambiaríais.</small></label>
+      <label class="campo"><span>Cómo firmáis</span>
+        <input type="text" name="firma" maxlength="120" required>
+        <small>Así se leerá en la web. Por ejemplo: «Raquel, tía de Marta y Juan». También vale con las iniciales.</small></label>
+      <fieldset class="resena-origen">
+        <legend>¿Cómo llegó a vuestra casa?</legend>
+        <label class="permiso"><input type="radio" name="origen" value="Lo compramos en la web"><span>Lo compramos en esta web</span></label>
+        <label class="permiso"><input type="radio" name="origen" value="Nos lo regalaron"><span>Nos lo regalaron</span></label>
+      </fieldset>
+      <label class="campo"><span>Vuestro correo</span>
+        <input type="email" name="correo" autocomplete="email" maxlength="150" required>
+        <small>No se publica. Si lo comprasteis aquí, poned el mismo del pedido: así sabemos que la compra es real.</small></label>
+      <label class="permiso"><input type="checkbox" name="permiso" required><span>He leído la <a href="/legal.html#privacidad">política de privacidad</a> y podéis publicar la reseña en la web con esta firma.</span></label>
+      <label class="permiso"><input type="checkbox" name="instagram"><span>También podéis compartirla en Instagram.</span></label>
+      <label class="trampa" aria-hidden="true">Dejad esto vacío <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
+      <p class="mensaje" role="alert"></p>
+      <button class="boton" type="submit">Enviar nuestra reseña</button>
+    </form>
+
+    <div class="resena-gracias" id="resena-gracias" tabindex="-1" hidden>
+      <img src="/img/estrella.png" alt="" width="209" height="203">
+      <h2>Gracias por contárnoslo</h2>
+      <p>La leemos y, en unos días, la veréis en la página del cuento.</p>
+      <p><a href="/las-tres-montanas-hermanas/">Volver a Las tres montañas hermanas</a></p>
+    </div>
+  </div>
+</section>
