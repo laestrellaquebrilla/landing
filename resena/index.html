@@ -2,7 +2,7 @@
 layout: web
 permalink: /resena/
 title: Dejar una reseña de Las tres montañas hermanas
-description: Contadnos cómo ha ido la lectura de Las tres montañas hermanas.
+description: Contadnos qué pasó en casa al leer Las tres montañas hermanas.
 noindex: true
 sitemap: false
 clase: resena-pagina
@@ -10,9 +10,9 @@ scripts: [/js/resena.js]
 ---
 <section class="seccion">
   <div class="envoltorio">
-    <p class="antetitulo">Las tres montañas hermanas</p>
-    <h1>Contadnos cómo ha ido la lectura</h1>
-    <p class="resena-intro">Qué preguntaron los niños, qué les hizo reír, en qué página se quedaron mirando. Otras familias lo leerán antes de decidirse.</p>
+    <p class="antetitulo">Vuestra reseña de Las tres montañas hermanas</p>
+    <h1>Ahora contáis vosotros</h1>
+    <p class="resena-intro">Qué preguntaron los niños, qué les hizo reír, en qué página se quedaron mirando. Otras familias os leerán antes de decidirse.</p>
 
     <form class="resena-form" id="resena" novalidate>
       <fieldset>
@@ -23,13 +23,13 @@ scripts: [/js/resena.js]
       </fieldset>
       <label class="campo"><span>Vuestra reseña</span>
         <textarea name="texto" maxlength="1500" required></textarea>
-        <small>Lo que más os ha gustado y por qué se lo recomendaríais a otra familia.</small></label>
+        <small>Lo que le diríais a otra familia que todavía no lo conoce.</small></label>
       <div class="campo resena-fotos">
         <span id="fotos-titulo">Fotos del libro en casa <i>(opcional)</i></span>
         <label class="fotos-boton"><input type="file" id="fotos" accept="image/*" multiple aria-describedby="fotos-ayuda">Añadir fotos</label>
-        <small id="fotos-ayuda">Hasta 3. En las manos de los niños, abierto en la mesa o en su estantería.</small>
+        <small id="fotos-ayuda">Hasta 3, sin las caras de los niños: el libro en sus manos, abierto en la mesa o en su estantería.</small>
         <ul class="fotos-lista" aria-live="polite"></ul>
-        <label class="permiso" id="permiso-fotos" hidden><input type="checkbox" name="permisofotos"><span>Podéis publicar estas fotos en la web. Si sale algún niño, somos sus padres o tenemos el permiso de sus padres.</span></label>
+        <label class="permiso" id="permiso-fotos" hidden><input type="checkbox" name="permisofotos"><span>Podéis publicar estas fotos en la web. Si se ve la cara de algún niño, la taparéis con una estrella.</span></label>
       </div>
       <label class="campo"><span>Cómo firmáis</span>
         <input type="text" name="firma" maxlength="120" required>
