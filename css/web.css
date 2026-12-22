@@ -529,3 +529,5 @@ details p { margin-top: .6rem; }
 .fotos-lista button { font: inherit; font-size: .95rem; background: none; border: 0; padding: .3rem; color: var(--azul); text-decoration: underline; cursor: pointer; }
 .resena-fotos .permiso input { min-height: 0; padding: 0; }
 .resena-form .permiso[hidden] { display: none; }
+
+.resena-origen { display: grid; gap: .5rem; }

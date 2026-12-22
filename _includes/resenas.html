@@ -14,10 +14,10 @@
         <div class="resenas-estrellas" role="img" aria-label="{{ x.estrellas }} de 5 estrellas">{% for i in (1..5) %}<img src="/img/estrella.png" alt="" width="209" height="203"{% if i > x.estrellas %} class="apagada"{% endif %} loading="lazy">{% endfor %}</div>
         <p class="resenas-texto">{{ x.texto | escape | newline_to_br }}</p>
         {% if x.fotos and x.fotos.size > 0 %}<div class="resenas-fotos">{% for f in x.fotos %}<a href="{{ f }}"><img src="{{ f }}" alt="Foto que acompaña la reseña de {{ x.firma | escape }}" loading="lazy"></a>{% endfor %}</div>{% endif %}
-        <p class="resenas-pie">{{ x.firma | escape }}{% if x.origen == "compra" %}<span>Compra comprobada</span>{% endif %}</p>
+        <p class="resenas-pie">{{ x.firma | escape }}<span>{% if x.origen == "compra" %}Compra comprobada{% else %}Lo recibió de regalo{% endif %}</span></p>
       </li>{% endfor %}
     </ul>
-    <p class="resenas-como">Publicamos todas las reseñas, tal como nos las escriben. «Compra comprobada» quiere decir que el correo coincide con el de un pedido de esta web. Las primeras familias recibieron el cuento de regalo, antes de que saliera a la venta.</p>
+    <p class="resenas-como">Publicamos todas las reseñas, tal como nos las escriben. «Compra comprobada» quiere decir que el correo coincide con el de un pedido de esta web.</p>
   </div>
 </section>
 {% endif %}
