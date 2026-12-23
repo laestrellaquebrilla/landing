@@ -1,0 +1,9 @@
+# Cómo se vende el cuento en la ficha. Se decide el lunes 4 de enero por la mañana.
+# modo: "compra" (botón de Stripe) o "reserva" (formulario sin cobro, aviso cuando estén los libros).
+modo: compra
+# Solo en modo compra: si los libros aún no han llegado, la fecha desde la que se envían, p. ej. "el 12 de enero". Vacío = no se muestra.
+envios_desde: ""
+# Solo en modo reserva: id del formulario de MailerLite del grupo «Reservas». Vacío = vista previa, no guarda.
+formulario_reservas: ""
+# Lo que se ve bajo el botón. Sin decidir: tapa y medida pueden cambiar (Paula valora tapa dura 20 × 20).
+ficha_mini: "18 × 18 cm · 24 páginas · Espiral · Plástico libre de PVC · Impreso en España"

@@ -531,3 +531,10 @@ details p { margin-top: .6rem; }
 .resena-form .permiso[hidden] { display: none; }
 
 .resena-origen { display: grid; gap: .5rem; }
+
+/* Reserva sin cobro (modo reserva en _data/venta.yml) */
+.form-reserva { display: grid; gap: .9rem; margin: 1.2rem 0 .4rem; max-width: 30rem; }
+.form-reserva .fila { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; gap: .8rem; }
+.form-reserva input[type=email], .form-reserva select { width: 100%; box-sizing: border-box; min-height: 48px; border: 1px solid var(--linea); border-radius: 12px; padding: .6rem .8rem; font: inherit; background: #fff; }
+.form-reserva .nota { font-style: italic; font-size: .98rem; opacity: .85; margin: 0; }
+.form-reserva .mensaje--error { color: #9b2c2c; }

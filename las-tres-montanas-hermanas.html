@@ -8,7 +8,7 @@ description: Un cuento cristiano sobre esperar cuando parece que no pasa nada. P
 image: /img/portada.jpg
 menu: cuento
 clase: pagina-libro
-scripts: [/js/web.js]
+scripts: [/js/web.js, /js/reserva.js]
 ---
 <section class="producto">
   <div class="envoltorio">
@@ -26,14 +26,17 @@ scripts: [/js/web.js]
       <h1>Las tres montañas hermanas</h1>
       <p class="ficha-linea">¿Qué pasa cuando parece que no pasa <span class="nada">nada de nada</span>?</p>
       <p class="precio precio--grande">24,90 € <span>IVA incluido, con su caja</span></p>
-      <p class="envio-linea">Envío a domicilio: 3,90 € · Llega en 3 a 5 días laborables</p>
-      <a class="boton boton--grande" href="#" data-stripe>Comprar el cuento</a>
+      {% if site.data.venta.modo == "reserva" %}<p class="envio-linea">Los estamos terminando en la imprenta. Reservadlo y os avisamos el día que se pueda comprar.</p>
+      {% include form-reserva.html %}
       <ul class="confianza">
-        <li>Al comprar nos decís el nombre de vuestros pequeños y lo escribimos a mano en su sobre.</li>
+        <li>Al comprarlo nos decís el nombre de vuestros pequeños y lo escribimos a mano en su sobre.</li>{% else %}<p class="envio-linea">Envío a domicilio: 3,90 € · {% if site.data.venta.envios_desde != "" %}Lo enviamos a partir {{ site.data.venta.envios_desde }}{% else %}Llega en 3 a 5 días laborables{% endif %}</p>
+      {% include boton-libro.html clase="boton boton--grande" ficha=true %}
+      <ul class="confianza">
+        <li>Al comprar nos decís el nombre de vuestros pequeños y lo escribimos a mano en su sobre.</li>{% endif %}
         <li>Llega en su caja, con detalles para los pequeños y para los mayores.</li>
-        <li>Pago seguro con tarjeta, Apple Pay o Google Pay.</li>
+        {% if site.data.venta.modo != "reserva" %}<li>Pago seguro con tarjeta, Apple Pay o Google Pay.</li>{% endif %}
       </ul>
-      <p class="ficha-mini">18 × 18 cm · 24 páginas · Espiral · Plástico libre de PVC · Impreso en España</p>
+      <p class="ficha-mini">{{ site.data.venta.ficha_mini }}</p>
     </div>
   </div>
 </section>
@@ -121,7 +124,7 @@ scripts: [/js/web.js]
     <div>
       <h2>Las tres montañas hermanas</h2>
       <p class="precio">24,90 € <span>con su caja</span></p>
-      <a class="boton boton--dorado" href="#" data-stripe>Comprar el cuento</a>
+      {% if site.data.venta.modo == "reserva" %}<a class="boton boton--dorado" href="#reservar">Reservar el cuento</a>{% else %}{% include boton-libro.html clase="boton boton--dorado" ficha=true %}{% endif %}
     </div>
   </div>
 </section>

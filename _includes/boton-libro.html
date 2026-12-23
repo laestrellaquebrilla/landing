@@ -1,0 +1,1 @@
+{% if site.data.venta.modo == "reserva" %}<a class="{{ include.clase }}" href="/las-tres-montanas-hermanas/#reservar">Reservar el cuento</a>{% else %}<a class="{{ include.clase }}" href="{% if include.ficha %}#{% else %}/las-tres-montanas-hermanas/{% endif %}"{% if include.ficha %} data-stripe{% endif %}>Comprar el cuento</a>{% endif %}

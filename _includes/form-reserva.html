@@ -1,0 +1,14 @@
+<form class="form-reserva" id="reservar" novalidate data-formulario="{{ site.data.venta.formulario_reservas }}">
+  <div class="fila">
+    <label class="campo">Vuestro correo
+      <input type="email" name="email" autocomplete="email" required>
+    </label>
+    <label class="campo campo--corto">Cuántos
+      <select name="ejemplares"><option>1</option><option>2</option><option>3</option><option>4</option><option value="5">5 o más</option></select>
+    </label>
+  </div>
+  <label class="permiso"><input type="checkbox" name="permiso" required> <span>He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span></label>
+  <button class="boton boton--grande" type="submit">Reservar el cuento</button>
+  <p class="nota">No se paga nada ahora. Cuando estén listos, os escribimos primero a vosotros para comprarlo.</p>
+  <p class="mensaje" role="status" aria-live="polite"></p>
+</form>

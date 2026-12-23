@@ -7,6 +7,6 @@
       <a href="/cosas-grandes/"{% if page.menu == "cosas-grandes" %} aria-current="page"{% endif %}>Cosas grandes</a>
       <a href="/blog/"{% if page.menu == "blog" %} aria-current="page"{% endif %}>Preguntas grandes</a>
     </nav>
-    <a class="cab-comprar" href="/las-tres-montanas-hermanas/">Comprar el cuento</a>
+    {% include boton-libro.html clase="cab-comprar" %}
   </div>
 </header>
