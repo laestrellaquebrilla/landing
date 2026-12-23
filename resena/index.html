@@ -7,6 +7,8 @@ noindex: true
 sitemap: false
 clase: resena-pagina
 scripts: [/js/resena.js]
+# Fotos en pausa: los primeros ejemplares no son la edición final. Para volver a pedirlas, poner true.
+fotos: false
 ---
 <section class="seccion">
   <div class="envoltorio">
@@ -24,6 +26,7 @@ scripts: [/js/resena.js]
       <label class="campo"><span>Vuestra reseña</span>
         <textarea name="texto" maxlength="1500" required></textarea>
         <small>Lo que le diríais a otra familia que todavía no lo conoce.</small></label>
+      {% if page.fotos %}
       <div class="campo resena-fotos">
         <span id="fotos-titulo">Fotos del libro en casa <i>(opcional)</i></span>
         <label class="fotos-boton"><input type="file" id="fotos" accept="image/*" multiple aria-describedby="fotos-ayuda">Añadir fotos</label>
@@ -31,6 +34,7 @@ scripts: [/js/resena.js]
         <ul class="fotos-lista" aria-live="polite"></ul>
         <label class="permiso" id="permiso-fotos" hidden><input type="checkbox" name="permisofotos"><span>Podéis publicar estas fotos en la web. Si se ve la cara de algún niño, la taparéis con una estrella.</span></label>
       </div>
+      {% endif %}
       <label class="campo"><span>Cómo firmáis</span>
         <input type="text" name="firma" maxlength="120" required>
         <small>Así se leerá en la web. Por ejemplo: «Paula, madre de Sofía y Lucas». También vale con las iniciales.</small></label>
