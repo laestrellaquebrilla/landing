@@ -1,1 +1,1 @@
-<figure class="dibujo{% if include.clase %} {{ include.clase }}{% endif %}"><img src="/img/dibujos/{{ include.img }}.svg" alt="{{ include.texto }}" width="800" height="800" loading="lazy"></figure>
+<figure class="dibujo{% if include.clase %} {{ include.clase }}{% endif %}"><img src="/img/dibujos/{{ include.img }}.webp" alt="{{ include.texto }}" width="800" height="{{ include.alto | default: 800 }}" loading="lazy"></figure>
