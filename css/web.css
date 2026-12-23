@@ -370,7 +370,7 @@ details p { margin-top: .6rem; }
 .taller img { width: 46px; }
 .taller span { font-family: var(--mali); color: var(--papel); font-size: 1.1rem; }
 .dibujo { margin: 0; }
-.dibujo img { width: 100%; height: auto; display: block; }
+.dibujo img { width: 100%; height: auto; display: block; border-radius: 18px; }
 .pilares-lista .dibujo { max-width: 260px; width: 100%; }
 .quien-hace .dibujo, .caja-web .dibujo { max-width: 440px; width: 100%; justify-self: center; }
 .preg-indice { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: 1.6rem 0 1rem; }
