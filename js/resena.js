@@ -63,7 +63,8 @@
     if (!fotos.length) form.elements.permisofotos.checked = false;
   }
 
-  entrada.addEventListener('change', function () {
+  // El campo de fotos solo está en la página cuando resena/index.html tiene «fotos: true».
+  if (entrada) entrada.addEventListener('change', function () {
     var elegidas = Array.from(entrada.files);
     entrada.value = '';
     mensaje.textContent = '';
