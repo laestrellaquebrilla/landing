@@ -579,7 +579,18 @@ details p { margin-top: .6rem; }
   .ec-mesa { padding: 0 8px; }
   .ec-mesa img { border-radius: 12px; }
   .ec-cartas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* En el móvil, la etiqueta y el título van encima de las fotos */
+  .ec-pieza .envoltorio { gap: 0; }
+  .ec-pieza .envoltorio > div:not(.ec-fotos) { display: contents; }
+  .ec-pieza .antetitulo { order: -2; }
+  .ec-pieza h2 { order: -1; }
+  .ec-pieza .ec-fotos { order: 0; margin-bottom: 1.6rem; }
+  .ec-pieza .envoltorio > div > p:not(.antetitulo) { order: 1; }
 }
+.ec-cab-leer { margin: 1.2rem auto 0; max-width: 38ch; font-size: 1.1rem; }
+.ec-cab-resena { margin: 1.4rem auto 0; display: flex; flex-direction: column; align-items: center; gap: .7rem; }
+.ec-cab-resena span { font-size: 1.05rem; opacity: .9; }
+#resena { scroll-margin-top: 1rem; }
 
 /* Reseñas propias: bloque de la ficha y formulario de /resena/ */
 .resenas-cab { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; flex-wrap: wrap; }
