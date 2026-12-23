@@ -634,3 +634,7 @@ details p { margin-top: .6rem; }
 .fotos-lista button { font: inherit; font-size: .95rem; background: none; border: 0; padding: .3rem; color: var(--azul); text-decoration: underline; cursor: pointer; }
 .resena-fotos .permiso input { min-height: 0; padding: 0; }
 .resena-form .permiso[hidden] { display: none; }
+/* Editorial (23-dic) */
+.editorial h2 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); margin: .2rem 0 .8rem; }
+.editorial .entrada { max-width: 40ch; margin: 0 auto; }
+.ec-datos--claro li { border-color: rgba(22,45,70,.35); color: var(--azul); }
