@@ -589,6 +589,8 @@ details p { margin-top: .6rem; }
 }
 .ec-cab-leer { margin: 1.2rem auto 0; max-width: 38ch; font-size: 1.1rem; }
 .ec-cab-resena { margin: 1.4rem auto 0; display: flex; flex-direction: column; align-items: center; gap: .7rem; }
+.ec-cab-web { margin: 1rem auto 0; font-size: 1rem; }
+.ec-cab-web a { color: inherit; opacity: .85; text-decoration: underline; text-underline-offset: 3px; }
 .ec-cab-resena span { font-size: 1.05rem; opacity: .9; }
 #resena { scroll-margin-top: 1rem; }
 
