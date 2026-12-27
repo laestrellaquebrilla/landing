@@ -2,7 +2,12 @@
 # Se publican TODAS las reales, también las de pocas estrellas, sin cambiar el texto.
 # origen: «compra» (el correo coincide con el de un pedido) y se muestra «Compra comprobada», o «regalo», y se muestra «Lo recibió de regalo».
 # firma: «Nombre, parentesco de nombre(s) de los niños» (p. ej. «Paula, madre de Sofía y Lucas»).
-lista: []
+lista:
+  - texto: "Hemos leído el libro con Daniela que es muy pequeña y aun no es capaz de entender la mayoría de cosas. Sin embargo le han encantado los colores y sus páginas y ver como mi voz le contaba la historia. Según vaya creciendo Daniela, crecerá con el libro e irá entendiendo su historia y estoy segura que aprenderá a confiar."
+    firma: "Emma, madre de Daniela"
+    estrellas: 5
+    fecha: 2026-12-25
+    origen: regalo
 #  - texto: "…"
 #    firma: "…"
 #    estrellas: 5
