@@ -28,8 +28,14 @@ body{margin:0;background:var(--azul);color:var(--claro);font:1.2rem/1.6 Cardo,se
 img{display:block;height:auto}
 .cielo img{position:absolute;opacity:.85}
 body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);background:linear-gradient(#0000,#162D46)}
-.montes{position:absolute;left:50%;bottom:0;width:100%;max-width:min(480px,54svh);-webkit-mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000);mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000);transform:translateX(-50%);filter:brightness(.42) saturate(.75);transition:filter 2.5s}
-.montes.luz{filter:brightness(.86) saturate(.95)}
+.montes{position:absolute;left:50%;bottom:0;width:100%;max-width:min(480px,54svh);transform:translateX(-50%)}
+.montes .monte{position:relative;-webkit-mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000);mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000)}
+.monte img{width:100%}
+.montes .noche{filter:brightness(.5) saturate(.8);transition:filter 2.5s}
+.montes.luz .noche{filter:brightness(.9) saturate(.95)}
+/* las mismas montañas, claras solo alrededor de cada estrella */
+.montes .claras{position:absolute;inset:0;filter:brightness(1.02);--m:radial-gradient(circle at 36% 13%,#000,#0000 27%),radial-gradient(circle at 62.5% 10%,#000,#0000 27%),radial-gradient(circle at 96% 24%,#000c,#0000 22%);-webkit-mask:var(--m);mask:var(--m)}
+.montes .farol{position:absolute;transform:translate(-50%,-50%);filter:drop-shadow(0 0 9px #F9E3AEcc)}
 /* sobre */
 #portada{position:relative;height:100svh;min-height:560px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;padding:0 16px min(52vw,26svh)}
 #sobre{appearance:none;border:0;background:none;padding:0;cursor:pointer;color:var(--azul);position:relative;width:min(86vw,420px);aspect-ratio:640/430;animation:flota 5s ease-in-out infinite}
@@ -69,7 +75,15 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
 </head>
 <body>
 <div class="cielo" aria-hidden="true"></div>
-<img class="montes" id="montes" src="/img/montanas.webp" alt="Las tres montañas hermanas, dormidas" width="1280" height="789">
+<div class="montes" id="montes">
+  <div class="monte">
+  <img class="noche" src="/img/montanas.webp" alt="Las tres montañas hermanas, dormidas bajo las estrellas" width="1280" height="789">
+  <img class="claras" src="/img/montanas.webp" alt="" width="1280" height="789">
+  </div>
+  <img class="farol" src="estrella.webp" alt="" style="left:36%;top:13%;width:7%">
+  <img class="farol" src="estrella.webp" alt="" style="left:62.5%;top:10%;width:5.5%">
+  <img class="farol" src="estrella.webp" alt="" style="left:96%;top:24%;width:4.5%">
+</div>
 <main>
   <section id="portada">
     <h1 class="nombre" id="nombre"></h1>
