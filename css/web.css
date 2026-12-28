@@ -538,3 +538,5 @@ details p { margin-top: .6rem; }
 .form-reserva input[type=email], .form-reserva select { width: 100%; box-sizing: border-box; min-height: 48px; border: 1px solid var(--linea); border-radius: 12px; padding: .6rem .8rem; font: inherit; background: #fff; }
 .form-reserva .nota { font-style: italic; font-size: .98rem; opacity: .85; margin: 0; }
 .form-reserva .mensaje--error { color: #9b2c2c; }
+.proximo-frase { font-family: var(--cardo); font-style: italic; font-size: clamp(1.25rem, 2.6vw, 1.45rem); margin: -.3rem 0 .8rem; }
+.zarza-texto .form-aviso-libro { margin-top: 1.4rem; }

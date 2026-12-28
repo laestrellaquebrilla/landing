@@ -78,14 +78,15 @@ scripts: [/js/aviso-libro.js]
     <div class="zarza">
       <img class="zarza-portada" src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora: una zarzamora sonriente junto a una valla, de noche" width="1000" height="1000" loading="lazy">
       <div class="zarza-texto">
-        <p class="antetitulo">El próximo cuento</p>
+        <p class="antetitulo">Próximamente</p>
         <h2>La zarzamora</h2>
+        {% if site.data.proximos.zarzamora.frase != "" %}<p class="proximo-frase">{{ site.data.proximos.zarzamora.frase }}</p>{% endif %}
         <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
         <div class="moras" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">
           {% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}
         </div>
         <p class="moras-nota">Siete moras. Cuando estén todas maduras, el cuento estará listo.</p>
-        <form class="form-aviso-libro" data-formulario="{{ site.data.zarzamora.formulario_mailerlite }}" novalidate>
+        <form class="form-aviso-libro" data-formulario="{{ site.data.proximos.zarzamora.formulario }}" novalidate>
           <label class="campo">Tu correo<input type="email" name="email" autocomplete="email" required></label>
           <label class="permiso"><input type="checkbox" name="permiso" required><span>He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span></label>
           <button class="boton" type="submit">Avisadme cuando salga</button>
@@ -93,14 +94,19 @@ scripts: [/js/aviso-libro.js]
         </form>
       </div>
     </div>
-    <div class="zarza zarza--espejo">
-      <img class="zarza-portada" src="/img/dibujos/tercer-cuento.webp" alt="Un barco pequeño a lo lejos, en un mar de noche, bajo una estrella" width="800" height="800" loading="lazy">
+    {% assign b = site.data.proximos.barco %}<div class="zarza zarza--espejo">
+      <img class="zarza-portada" src="{{ b.portada }}" alt="{{ b.portada_alt }}" width="800" height="800" loading="lazy">
       <div class="zarza-texto">
-        <p class="antetitulo">Y después</p>
-        <h2>El tercer cuento</h2>
+        <p class="antetitulo">Próximamente</p>
+        <h2>{{ b.titulo }}</h2>
+        {% if b.frase != "" %}<p class="proximo-frase">{{ b.frase }}</p>{% endif %}
         <p>Érase una vez un barco nuevo y reluciente, pero un buen día se lo llevó una corriente… y se perdió.</p>
-        <p class="moras-nota">Su título todavía es un secreto. Con él, los tres cuentos estarán juntos.</p>
-        <span class="etiqueta-pronto">Escribiéndose</span>
+        <form class="form-aviso-libro" data-formulario="{{ b.formulario }}" novalidate>
+          <label class="campo">Tu correo<input type="email" name="email" autocomplete="email" required></label>
+          <label class="permiso"><input type="checkbox" name="permiso" required><span>He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span></label>
+          <button class="boton" type="submit">Avisadme cuando salga</button>
+          <p class="mensaje" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </div>
   </div>

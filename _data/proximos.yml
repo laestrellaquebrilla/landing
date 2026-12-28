@@ -1,0 +1,12 @@
+# Los cuentos que vienen. Las frases las define el hilo «Definir la frase de cada cuento»
+# y la portada de El barco llega del hilo «Dar forma al cuento de El barco».
+# frase vacía = no se muestra. formulario = id del formulario de MailerLite (vacío = vista previa, no guarda).
+zarzamora:
+  frase: ""
+  formulario: "207112538493552017"
+barco:
+  titulo: "El tercer cuento"
+  frase: ""
+  portada: "/img/dibujos/tercer-cuento.webp"
+  portada_alt: "Un barco pequeño a lo lejos, en un mar de noche, bajo una estrella"
+  formulario: ""
