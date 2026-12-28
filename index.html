@@ -28,7 +28,7 @@ scripts: [/js/aviso.js, /js/web.js]
     <div>
       <p class="antetitulo">Nuestro primer cuento</p>
       <h2>Las tres montañas hermanas</h2>
-      <p class="ini-linea">Un cuento sobre esperar cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
+      <p class="ini-linea linea-cosa"><span class="cosa-grande"><img src="/img/estrella.png" alt="" width="209" height="203">Esperar</span> cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
       <div class="ini-botones" style="margin-top:1.6rem">
         <a class="boton" href="/las-tres-montanas-hermanas/">Ver el cuento por dentro</a>
       </div>
@@ -69,14 +69,16 @@ scripts: [/js/aviso.js, /js/web.js]
 <section class="seccion seccion--azul coleccion" id="coleccion">
   <div class="envoltorio">
     <p class="antetitulo centro">La colección</p>
-    <h2 class="centro coleccion-titulo">Una colección para aprender a confiar</h2>
+    <h2 class="centro coleccion-titulo">Una colección para aprender a confiar en Dios</h2>
     <p class="entrada centro coleccion-entrada">Cada cuento guarda una cosa grande que los niños entienden a la primera. Se leen por separado; juntos, se completan.</p>
     <p class="coleccion-despues centro">Después de Las tres montañas hermanas, llegan dos más</p>
     <div class="proximos">
       <article class="proximo">
         <img src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora" width="1000" height="1000" loading="lazy">
         <div>
+          <p class="antetitulo">Próximamente</p>
           <h3>La zarzamora</h3>
+          <p class="proximo-frase linea-cosa"><span class="cosa-grande"><img src="/img/estrella.png" alt="" width="209" height="203">Dejarse cuidar</span> cuando queremos poder con todo solos.</p>
           <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
           <div class="moras moras--mini" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">{% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}</div>
           <p class="proximo-nota">Siete moras. Cuando estén todas maduras, el cuento estará listo.</p>
@@ -85,9 +87,11 @@ scripts: [/js/aviso.js, /js/web.js]
       <article class="proximo">
         <img src="/img/dibujos/tercer-cuento.webp" alt="Un barco pequeño en un mar de noche, bajo una estrella" width="800" height="800" loading="lazy">
         <div>
+          <p class="antetitulo">Próximamente</p>
           <h3>El barco reluciente</h3>
+          <p class="proximo-frase linea-cosa"><span class="cosa-grande"><img src="/img/estrella.png" alt="" width="209" height="203">Volver</span> cuando nos hemos perdido.</p>
           <p>Érase una vez un barco nuevo y reluciente, pero un buen día se lo llevó una corriente… y se perdió.</p>
-          <span class="estado">Escribiéndose</span>
+          <p class="proximo-nota">Escribiéndose</p>
         </div>
       </article>
     </div>
