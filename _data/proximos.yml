@@ -9,6 +9,6 @@ barco:
   titulo: "El barco reluciente"
   palabra: "Volver"
   frase: "cuando nos hemos perdido."
-  portada: "/img/dibujos/tercer-cuento.webp"
-  portada_alt: "Un barco pequeño a lo lejos, en un mar de noche, bajo una estrella"
+  portada: "/img/barco-portada.jpg"
+  portada_alt: "Portada de El barco reluciente"
   formulario: "208089849488475420"
