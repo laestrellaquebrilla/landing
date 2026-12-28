@@ -6,7 +6,7 @@ title: Cuentos sencillos sobre cosas grandes
 description: Historias para descubrir la fe desde pequeños. Cuentos ilustrados a mano e impresos en España. El primer cuento llega el 6 de enero.
 image: /img/portada.jpg
 clase: pagina-inicio
-scripts: [/js/aviso.js, /js/web.js]
+scripts: [/js/aviso.js, /js/aviso-libro.js, /js/web.js]
 ---
 <section class="ini-portada ini-portada--centrada">
   <div class="envoltorio">
@@ -83,6 +83,15 @@ scripts: [/js/aviso.js, /js/web.js]
           <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
           <div class="moras moras--mini" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">{% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}</div>
           <p class="proximo-nota">Siete moras. Cuando estén todas maduras, el cuento estará listo.</p>
+          <details class="proximo-aviso">
+            <summary class="boton" aria-label="Avisadme cuando salga La zarzamora">Avisadme cuando salga</summary>
+            <form class="form-aviso-libro" data-formulario="207112538493552017" novalidate>
+              <label class="campo">Tu correo<input type="email" name="email" autocomplete="email" required></label>
+              <label class="permiso"><input type="checkbox" name="permiso" required><span>He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span></label>
+              <button class="boton" type="submit">Avisadme cuando salga</button>
+              <p class="mensaje" role="status" aria-live="polite"></p>
+            </form>
+          </details>
         </div>
       </article>
       <article class="proximo">
@@ -92,6 +101,15 @@ scripts: [/js/aviso.js, /js/web.js]
           <h3>El barco reluciente</h3>
           <p class="proximo-frase linea-cosa"><span class="cosa-grande"><img src="/img/estrella.png" alt="" width="209" height="203">Volver</span> cuando nos hemos perdido.</p>
           <p>Érase una vez un barco nuevo y reluciente, pero un buen día se lo llevó una corriente… y se perdió.</p>
+          <details class="proximo-aviso">
+            <summary class="boton" aria-label="Avisadme cuando salga El barco reluciente">Avisadme cuando salga</summary>
+            <form class="form-aviso-libro" data-formulario="208089849488475420" novalidate>
+              <label class="campo">Tu correo<input type="email" name="email" autocomplete="email" required></label>
+              <label class="permiso"><input type="checkbox" name="permiso" required><span>He leído la <a href="/legal.html#privacidad">política de privacidad</a>.</span></label>
+              <button class="boton" type="submit">Avisadme cuando salga</button>
+              <p class="mensaje" role="status" aria-live="polite"></p>
+            </form>
+          </details>
         </div>
       </article>
     </div>
