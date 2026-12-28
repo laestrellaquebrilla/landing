@@ -140,17 +140,15 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
   $('saludo').textContent=n==='vuestra casa'?'Querida familia:':({chica:'Querida ',chico:'Querido '}[v]||'Queridos ')+n+':';
   $('toca').textContent=uno?'Toca el sobre para abrirla.':'Tocad el sobre para abrirla.';
   const cuento='<em>Las tres montañas hermanas</em>';
-  if(libro){ // &libro=si: quien ya tiene el cuento y su carta en casa, con texto propio
-    $('web').innerHTML=(uno?'Tú ya conoces a alguien a quien le pasa lo mismo: la tercera montaña del cuento que tienes en casa.':'Vosotros ya conocéis a alguien a quien le pasa lo mismo: la tercera montaña del cuento que tenéis en casa.');
-    $('origen').textContent=`En la carta que iba con él ${uno?'te dije que volvería a escribirte':'os dije que volvería a escribiros'} cuando abriéramos la web. Es hoy, y ya ${uno?'sabes':'sabéis'} por qué tenía que ser la noche de Reyes: todo empezó con la historia que escribí a mi hija Sofía.`;
-    $('nacio').textContent=uno
-      ?'Ahora me gustaría que el cuento llegara a más casas. Si piensas en una familia a la que le vaya a gustar, envíale una carta como esta, con su nombre en el sobre. Lo puedes escribir aquí abajo.'
-      :'Ahora me gustaría que el cuento llegara a más casas. Si pensáis en otra familia a la que le vaya a gustar, enviadle una carta como esta, con su nombre en el sobre. Lo podéis escribir aquí abajo.';
-    $('porque').hidden=true;
+  if(libro){ // &libro=si: quien ya tiene el cuento y su carta en casa
+    $('web').innerHTML=`Hoy hemos abierto la web y presentamos a todos los demás el cuento que ya ${uno?'tienes':'tenéis'} en casa, ${cuento}. `+(uno
+      ?'Si piensas en una familia a la que le vaya a gustar, envíale esta carta con su nombre en el sobre: así es como llegará a más casas.'
+      :'Si pensáis en otra familia a la que le vaya a gustar, enviadle esta carta con su nombre en el sobre: así es como llegará a más casas.');
+    $('origen').textContent=(uno?'Como sabes, t':'Como sabéis, t')+$('origen').textContent.trim().slice(1);
   }else{
     $('web').outerHTML=`<p>Hoy hemos abierto la web y ${uno?'te':'os'} presentamos el primer cuento.</p><p>Es un cuento sobre <em>esperar</em>.</p><p>Se llama ${cuento}, y lo he escrito y dibujado para niños de 3 a 6 años (y también para los mayores que aún estamos <em>aprendiendo a esperar</em>).</p>`;
-    $('porque').textContent=`Por eso, no podía ${uno?'contártelo':'contároslo'} otra noche.`;
   }
+  $('porque').textContent=`Por eso, no podía ${uno?'contártelo':'contároslo'} otra noche.`;
   $('gracias').hidden=!libro;
   $('cierre').textContent=uno?'Hoy, deja tú también los zapatos.':'Hoy, dejad también vuestros zapatos.';
   $('pasar').addEventListener('click',()=>{const o=$('otra');o.hidden=!o.hidden;$('pasar').setAttribute('aria-expanded',!o.hidden);if(!o.hidden)$('quien').focus()});
