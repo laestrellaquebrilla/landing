@@ -8,6 +8,6 @@ envios_desde: "1 de febrero"
 # Solo si hay envios_desde: el último día en que llega como máximo un pedido hecho antes de esa fecha (sale en condiciones de venta).
 entrega_maxima: "15 de febrero"
 # Solo en modo reserva: id del formulario de MailerLite del grupo «Reservas». Vacío = vista previa, no guarda.
-formulario_reservas: ""
+formulario_reservas: "208103039151637891"
 # Lo que se ve bajo el botón. Sin decidir: tapa y medida pueden cambiar (Paula valora tapa dura 20 × 20).
 ficha_mini: "18 × 18 cm · 24 páginas · Espiral · Plástico libre de PVC · Impreso en España"
