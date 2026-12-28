@@ -148,7 +148,7 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
       :'Ahora me gustaría que el cuento llegara a más casas. Si pensáis en otra familia a la que le vaya a gustar, enviadle una carta como esta, con su nombre en el sobre. Lo podéis escribir aquí abajo.';
     $('porque').hidden=true;
   }else{
-    $('web').innerHTML=`Hoy hemos abierto la web y ${uno?'te':'os'} presentamos el primer cuento. Es un cuento sobre <em>esperar</em>. Se llama ${cuento}, y lo he escrito y dibujado para niños de 3 a 6 años (y también para los mayores que aún estamos <em>aprendiendo a esperar</em>).`;
+    $('web').outerHTML=`<p>Hoy hemos abierto la web y ${uno?'te':'os'} presentamos el primer cuento.</p><p>Es un cuento sobre <em>esperar</em>.</p><p>Se llama ${cuento}, y lo he escrito y dibujado para niños de 3 a 6 años (y también para los mayores que aún estamos <em>aprendiendo a esperar</em>).</p>`;
     $('porque').textContent=`Por eso, no podía ${uno?'contártelo':'contároslo'} otra noche.`;
   }
   $('gracias').hidden=!libro;
