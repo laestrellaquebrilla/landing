@@ -654,3 +654,18 @@ details p { margin-top: .6rem; }
 .cosa-grande img, .coleccion .proximo .cosa-grande img { width: 1.25rem; height: auto; margin: 0; border-radius: 0; box-shadow: none; }
 .proximo .cosa-grande { margin: .2rem auto .5rem; }
 @media (max-width: 760px) { .ini-cuento .cosa-grande { margin-inline: auto; } }
+
+/* Aviso de los próximos cuentos: un botón discreto que se abre en la misma tarjeta */
+.coleccion .proximo > div { display: flex; flex-direction: column; flex: 1; width: 100%; }
+.coleccion .proximo .mora { flex-shrink: 0; }
+details.proximo-aviso { margin-top: auto; padding: .8rem 0 0; border: 0; }
+.proximo-aviso summary::after { content: none; }
+.proximo-aviso summary { list-style: none; min-height: 46px; padding: .45rem 1.4rem; font-size: 1.05rem; background: transparent; color: var(--azul); box-shadow: inset 0 0 0 1.5px var(--azul); }
+.proximo-aviso summary::-webkit-details-marker { display: none; }
+.proximo-aviso[open] summary { display: none; }
+.form-aviso-libro { display: grid; gap: .8rem; max-width: 320px; margin: 0 auto; text-align: left; }
+.form-aviso-libro .campo input { width: 100%; min-width: 0; box-sizing: border-box; }
+.form-aviso-libro .mensaje:empty { display: none; }
+.coleccion .proximo .form-aviso-libro .mensaje, .coleccion .proximo .aviso-hecho { margin: 0; max-width: none; color: var(--azul); }
+.coleccion .proximo .form-aviso-libro .mensaje--error { color: #9B2C1F; }
+.coleccion .proximo .aviso-hecho { font-style: italic; font-size: 1.15rem; text-align: center; }
