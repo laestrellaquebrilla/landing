@@ -501,6 +501,8 @@ details p { margin-top: .6rem; }
 .coleccion .proximo img { display: block; width: 180px; height: 180px; object-fit: cover; border-radius: 12px; box-shadow: 0 14px 28px rgba(22,45,70,.25); margin: 0 auto 1.1rem; }
 .coleccion .proximo h3 { font-size: 1.45rem; margin: 0 0 .5rem; color: var(--azul); }
 .coleccion .proximo p { margin: 0 auto .7rem; font-size: 1.05rem; line-height: 1.5; max-width: 34ch; }
+.coleccion .proximo .proximo-frase { font-style: italic; font-size: 1.2rem; line-height: 1.4; max-width: 28ch; text-wrap: balance; }
+.coleccion .proximo-frase .nada { white-space: nowrap; }
 .coleccion .proximo .proximo-nota { font-style: italic; font-size: 1rem; }
 .coleccion .proximo .moras { justify-content: center; }
 .coleccion .proximo .mora--madura { color: #2A2240; }
@@ -651,9 +653,3 @@ details p { margin-top: .6rem; }
 .editorial h2 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); margin: .2rem 0 .8rem; }
 .editorial .entrada { max-width: 40ch; margin: 0 auto; }
 .ec-datos--claro li { border-color: rgba(22,45,70,.35); color: var(--azul); }
-
-/* La cosa grande de cada cuento: una palabra en su píldora (decorativa, no es un botón) */
-.cosa-grande, .coleccion .proximo .cosa-grande { display: inline-flex; align-items: center; gap: .5rem; width: fit-content; max-width: 100%; padding: .3rem 1.1rem .3rem .8rem; border-radius: 999px; background: #FBE6B8; color: var(--azul); font-family: var(--mali); font-weight: 500; font-size: 1.1rem; line-height: 1.4; }
-.cosa-grande { margin: .7rem 0 .9rem; }
-.coleccion .proximo .cosa-grande { margin: 0 auto .9rem; }
-.cosa-grande img, .coleccion .proximo .cosa-grande img { width: 1.25rem; height: auto; margin: 0; border-radius: 0; box-shadow: none; }
