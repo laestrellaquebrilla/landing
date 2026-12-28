@@ -651,3 +651,8 @@ details p { margin-top: .6rem; }
 .editorial h2 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); margin: .2rem 0 .8rem; }
 .editorial .entrada { max-width: 40ch; margin: 0 auto; }
 .ec-datos--claro li { border-color: rgba(22,45,70,.35); color: var(--azul); }
+
+.cg-gracias { text-align: center; }
+.cg-gracias .estrella { width: 70px; margin: 0 auto 1.2rem; }
+.cg-gracias h1 { font-family: var(--mali); font-size: clamp(2.6rem, 7vw, 4rem); margin: 0 0 1rem; }
+.cg-gracias p { font-size: 1.3rem; max-width: 32ch; margin: 0 auto 2rem; }
