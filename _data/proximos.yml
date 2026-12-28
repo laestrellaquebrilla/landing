@@ -1,12 +1,14 @@
 # Los cuentos que vienen. Las frases las define el hilo «Definir la frase de cada cuento»
 # y la portada de El barco llega del hilo «Dar forma al cuento de El barco».
-# frase vacía = no se muestra. formulario = id del formulario de MailerLite (vacío = vista previa, no guarda).
+# palabra = la cosa grande en la píldora; frase = lo que la completa (en cursiva). Vacías = no se muestran. formulario = id del formulario de MailerLite (vacío = vista previa, no guarda).
 zarzamora:
-  frase: "Un cuento sobre dejarse cuidar cuando queremos poder con todo solos."
+  palabra: "Dejarse cuidar"
+  frase: "cuando queremos poder con todo solos."
   formulario: "207112538493552017"
 barco:
   titulo: "El barco reluciente"
-  frase: ""
+  palabra: "Volver"
+  frase: "cuando nos hemos perdido."
   portada: "/img/dibujos/tercer-cuento.webp"
   portada_alt: "Un barco pequeño a lo lejos, en un mar de noche, bajo una estrella"
   formulario: "208089849488475420"

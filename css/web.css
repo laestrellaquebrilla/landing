@@ -540,3 +540,7 @@ details p { margin-top: .6rem; }
 .form-reserva .mensaje--error { color: #9b2c2c; }
 .proximo-frase { font-family: var(--cardo); font-style: italic; font-size: clamp(1.25rem, 2.6vw, 1.45rem); margin: -.3rem 0 .8rem; }
 .zarza-texto .form-aviso-libro { margin-top: 1.4rem; }
+
+/* La cosa grande de cada cuento: su palabra en una píldora (decorativa, no es un botón) y la frase que la completa. Igual que en main (PR #60). */
+.cosa-grande { display: flex; align-items: center; gap: .5rem; width: fit-content; margin: .3rem 0 .6rem; padding: .3rem 1.1rem .3rem .8rem; border-radius: 999px; background: #FBE6B8; color: var(--azul); font-family: var(--mali); font-style: normal; font-weight: 500; font-size: 1.15rem; line-height: 1.4; }
+.cosa-grande img { width: 1.25rem; height: auto; margin: 0; border-radius: 0; box-shadow: none; }

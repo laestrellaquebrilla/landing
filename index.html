@@ -29,7 +29,7 @@ scripts: [/js/aviso-libro.js]
     <div>
       <p class="antetitulo">Nuestro primer cuento</p>
       <h2>Las tres montañas hermanas</h2>
-      <p class="ini-linea">Un cuento sobre esperar cuando parece que no pasa nada de nada.</p>
+      <p class="ini-linea linea-cosa"><span class="cosa-grande"><img src="/img/estrella.png" alt="" width="209" height="203">Esperar</span> cuando parece que no pasa <span class="nada">nada de nada</span>.</p>
       <p class="precio">24,90 € <span>con su caja</span></p>
       <div class="ini-botones">
         <a class="boton" href="/las-tres-montanas-hermanas/">Ver el cuento por dentro</a>
@@ -73,14 +73,14 @@ scripts: [/js/aviso-libro.js]
 
 <section class="seccion proximamente" id="proximamente">
   <div class="envoltorio">
-    <h2 class="centro coleccion-titulo">Una colección para aprender a confiar</h2>
+    <h2 class="centro coleccion-titulo">Una colección para aprender a confiar en Dios</h2>
     <p class="entrada centro coleccion-entrada">Cada cuento guarda una cosa grande que los niños entienden a la primera. Se leen por separado; juntos, se completan.</p>
     <div class="zarza">
       <img class="zarza-portada" src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora: una zarzamora sonriente junto a una valla, de noche" width="1000" height="1000" loading="lazy">
       <div class="zarza-texto">
         <p class="antetitulo">Próximamente</p>
         <h2>La zarzamora</h2>
-        {% if site.data.proximos.zarzamora.frase != "" %}<p class="proximo-frase">{{ site.data.proximos.zarzamora.frase }}</p>{% endif %}
+        {% include cosa-grande.html clase="proximo-frase" palabra=site.data.proximos.zarzamora.palabra frase=site.data.proximos.zarzamora.frase %}
         <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
         <div class="moras" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">
           {% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}
@@ -99,7 +99,7 @@ scripts: [/js/aviso-libro.js]
       <div class="zarza-texto">
         <p class="antetitulo">Próximamente</p>
         <h2>{{ b.titulo }}</h2>
-        {% if b.frase != "" %}<p class="proximo-frase">{{ b.frase }}</p>{% endif %}
+        {% include cosa-grande.html clase="proximo-frase" palabra=b.palabra frase=b.frase %}
         <p>Érase una vez un barco nuevo y reluciente, pero un buen día se lo llevó una corriente… y se perdió.</p>
         <form class="form-aviso-libro" data-formulario="{{ b.formulario }}" novalidate>
           <label class="campo">Tu correo<input type="email" name="email" autocomplete="email" required></label>
