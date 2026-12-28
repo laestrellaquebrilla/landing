@@ -102,9 +102,10 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
       <p class="saludo" id="saludo"></p>
       <p>Esta noche los niños se han ido a dormir sin haber visto nada. No saben por dónde van los Reyes ni si les queda mucho. Pero han dejado los zapatos preparados, porque saben que vienen.</p>
       <p>A los mayores nos cuesta más. Cuando parece que no pasa nada, dejamos de esperar.</p>
-      <p>A la tercera montaña de mi cuento tampoco le pasa nada de nada. Sus hermanas se llenan de vida y ella sigue allí, esperando. El cuento se llama <em>Las tres montañas hermanas</em>, y lo he escrito y dibujado para niños de 3 a 6 años y también para los mayores que aún estamos aprendiendo a esperar.</p>
+      <p>A la tercera montaña de mi cuento tampoco le pasa nada de nada. Sus hermanas se llenan de vida y ella sigue allí, esperando. <span id="cuento">El cuento se llama <em>Las tres montañas hermanas</em>, y lo he escrito y dibujado para niños de 3 a 6 años y también para los mayores que aún estamos aprendiendo a esperar.</span></p>
       <p>Todo empezó con otra historia, una que escribí para mi hija Sofía sobre los Reyes Magos y la estrella que los guió hasta Belén. Esa historia se quedó en casa, pero nos dejó el nombre y la forma de contar las cosas grandes. Así nació La Estrella que Brilla.</p>
-      <p id="manana"></p>
+      <p id="web"></p>
+      <p id="gracias" hidden>Gracias por ser parte del comienzo.</p>
       <p id="cierre"></p>
       <img class="firma" src="/img/correo/firma-paula.png" alt="Paula" width="420" height="365">
     </div>
@@ -120,13 +121,21 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
   const $=i=>document.getElementById(i), b=document.body;
   const SIN_NOMBRE={familia:'vuestra casa'};
   // ?para=Ana-y-familia pone el nombre; &v=chica, chico o pareja cambia la carta (sin v: familia con niños)
-  const q=new URLSearchParams(location.search), v=(q.get('v')||location.hash.slice(1)).toLowerCase();
+  const q=new URLSearchParams(location.search), [h,hl]=location.hash.slice(1).split('-');
+  const v=(q.get('v')||h||'').toLowerCase(), libro=q.get('libro')==='si'||hl==='libro';
   const n=(q.get('para')||'').replace(/[-_]/g,' ').replace(/[^\p{L} ,.]/gu,'').trim().slice(0,40)||SIN_NOMBRE[v]||SIN_NOMBRE.familia;
   const uno=v==='chica'||v==='chico';
   $('nombre').textContent='Una carta para '+n;
   $('saludo').textContent=n==='vuestra casa'?'Querida familia:':({chica:'Querida ',chico:'Querido '}[v]||'Queridos ')+n+':';
   $('toca').textContent=uno?'Toca el sobre para abrirla.':'Tocad el sobre para abrirla.';
-  $('manana').textContent='Mañana abrimos la web y '+(uno?'te':'os')+' presentamos el primer cuento.';
+  // &libro=si: quien ya tiene el cuento en casa
+  if(libro){
+    $('cuento').innerHTML=(uno?'Tú ya la conoces, porque tienes':'Vosotros ya la conocéis, porque tenéis')+' <em>Las tres montañas hermanas</em> en casa.';
+    $('web').textContent='Acabamos de abrir la web y presentamos el cuento a todos los demás. '+(uno
+      ?'Ya puedes entrar. Si piensas en una familia a la que le vaya a gustar, envíale esta carta: así es como llegará a más casas.'
+      :'Ya podéis entrar. Si pensáis en otra familia a la que le vaya a gustar, enviadle esta carta: así es como llegará a más casas.');
+    $('gracias').hidden=false;
+  }else $('web').textContent='Acabamos de abrir la web y '+(uno?'te presentamos el primer cuento. Ya puedes entrar.':'os presentamos el primer cuento. Ya podéis entrar.');
   $('cierre').textContent=uno?'Esta noche, deja tú también los zapatos.':'Esta noche, dejad también vuestros zapatos.';
   $('pasar').href='https://wa.me/?text='+encodeURIComponent('Esta noche los niños ya han enviado su carta. Esta es para vosotros. https://www.laestrellaquebrilla.com/carta/');
   document.querySelector('.cielo').innerHTML=[[9,40,20],[84,70,26],[70,22,14],[31,58,12],[95,150,14],[4,140,15]]
