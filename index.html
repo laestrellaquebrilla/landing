@@ -77,6 +77,7 @@ scripts: [/js/aviso.js, /js/web.js]
         <img src="/img/zarzamora-portada.jpg" alt="Portada de La zarzamora" width="1000" height="1000" loading="lazy">
         <div>
           <h3>La zarzamora</h3>
+          <p class="proximo-frase">Un cuento sobre dejarse cuidar cuando queremos poder con todo solos.</p>
           <p>Érase una vez una zarzamora que creía que podía con todo ella sola. Pero llegó un oso, llegó el mal tiempo… y se dio cuenta de que no.</p>
           <div class="moras moras--mini" role="img" aria-label="{{ site.data.zarzamora.maduras }} de 7 moras maduras">{% for i in (1..7) %}{% if i <= site.data.zarzamora.maduras %}{% include mora.html madura=true %}{% else %}{% include mora.html %}{% endif %}{% endfor %}</div>
           <p class="proximo-nota">Siete moras. Cuando estén todas maduras, el cuento estará listo.</p>
@@ -85,7 +86,8 @@ scripts: [/js/aviso.js, /js/web.js]
       <article class="proximo">
         <img src="/img/dibujos/tercer-cuento.webp" alt="Un barco pequeño en un mar de noche, bajo una estrella" width="800" height="800" loading="lazy">
         <div>
-          <h3>Su título todavía es un secreto</h3>
+          <h3>El barco reluciente</h3>
+          <p class="proximo-frase">Un cuento sobre volver a casa por muy perdidos que estemos.</p>
           <p>Érase una vez un barco nuevo y reluciente, pero un buen día se lo llevó una corriente… y se perdió.</p>
           <span class="estado">Escribiéndose</span>
         </div>
