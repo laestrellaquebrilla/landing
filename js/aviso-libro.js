@@ -11,6 +11,7 @@
       var email = form.email.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisad el correo: parece que le falta algo.', true); form.email.focus(); return; }
       if (!form.permiso.checked) { decir('Marcad la casilla para que podamos escribiros.', true); return; }
+      if (!form.dataset.formulario) { decir('Vista previa: todavía no guarda correos.'); return; }
       btn.disabled = true;
       var d = new FormData();
       d.append('fields[email]', email); d.append('ml-submit', '1'); d.append('anticsrf', 'true');
