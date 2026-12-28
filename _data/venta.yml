@@ -1,8 +1,12 @@
 # Cómo se vende el cuento en la ficha. Se decide el lunes 4 de enero por la mañana.
 # modo: "compra" (botón de Stripe) o "reserva" (formulario sin cobro, aviso cuando estén los libros).
 modo: compra
-# Solo en modo compra: si los libros aún no han llegado, la fecha desde la que se envían, p. ej. "el 12 de enero". Vacío = no se muestra.
-envios_desde: ""
+# Solo en modo compra, mientras los libros no hayan llegado: el día desde el que se envían, SIN «el», p. ej. "1 de febrero"
+# (la web escribe «a partir del 1 de febrero»). Vacío = plazos normales (3 a 5 días laborables).
+# PROVISIONAL (28-dic): cambia cuando la imprenta dé fecha por escrito.
+envios_desde: "1 de febrero"
+# Solo si hay envios_desde: el último día en que llega como máximo un pedido hecho antes de esa fecha (sale en condiciones de venta).
+entrega_maxima: "15 de febrero"
 # Solo en modo reserva: id del formulario de MailerLite del grupo «Reservas». Vacío = vista previa, no guarda.
 formulario_reservas: ""
 # Lo que se ve bajo el botón. Sin decidir: tapa y medida pueden cambiar (Paula valora tapa dura 20 × 20).

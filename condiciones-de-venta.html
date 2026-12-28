@@ -27,7 +27,7 @@ scripts: []
 <ul>
   <li>Enviamos a domicilio a la península y a Baleares. Por ahora no enviamos a Canarias, Ceuta, Melilla ni fuera de España. En Asturias puedes recoger el pedido en mano: te escribimos para quedar.</li>
   <li>Gastos de envío, IVA incluido: 3,90 € a la península y 5,90 € a Baleares. La recogida en mano en Asturias es gratis.</li>
-  <li>Preparamos cada caja a mano y la enviamos en 1 o 2 días laborables desde la compra. Después, Correos la entrega en 2 o 3 días laborables en la península y en 3 o 4 en Baleares. En todo caso, la entrega será como máximo 30 días después del pedido.</li>
+  <li>Preparamos cada caja a mano y la enviamos en 1 o 2 días laborables desde la compra. Después, Correos la entrega en 2 o 3 días laborables en la península y en 3 o 4 en Baleares. {% if site.data.venta.envios_desde != "" %}Los pedidos hechos antes del {{ site.data.venta.envios_desde }} salen a partir de ese día y llegan como máximo el {{ site.data.venta.entrega_maxima }}. Lo verás antes de pagar.{% else %}En todo caso, la entrega será como máximo 30 días después del pedido.{% endif %}</li>
   <li>Si el paquete llega dañado, escríbenos con una foto en las primeras 48 horas y lo solucionamos.</li>
 </ul>
 

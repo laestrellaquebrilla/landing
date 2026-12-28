@@ -29,7 +29,7 @@ scripts: [/js/web.js, /js/reserva.js]
       {% if site.data.venta.modo == "reserva" %}<p class="envio-linea">Los estamos terminando en la imprenta. Reservadlo y os avisamos el día que se pueda comprar.</p>
       {% include form-reserva.html %}
       <ul class="confianza">
-        <li>Al comprarlo nos decís el nombre de vuestros pequeños y lo escribimos a mano en su sobre.</li>{% else %}<p class="envio-linea">Envío a domicilio: 3,90 € · {% if site.data.venta.envios_desde != "" %}Lo enviamos a partir {{ site.data.venta.envios_desde }}{% else %}Llega en 3 a 5 días laborables{% endif %}</p>
+        <li>Al comprarlo nos decís el nombre de vuestros pequeños y lo escribimos a mano en su sobre.</li>{% else %}<p class="envio-linea">Envío a domicilio: 3,90 € · {% if site.data.venta.envios_desde != "" %}Lo enviamos a partir del {{ site.data.venta.envios_desde }}{% else %}Llega en 3 a 5 días laborables{% endif %}</p>
       {% include boton-libro.html clase="boton boton--grande" ficha=true %}
       <ul class="confianza">
         <li>Al comprar nos decís el nombre de vuestros pequeños y lo escribimos a mano en su sobre.</li>{% endif %}
@@ -110,7 +110,7 @@ scripts: [/js/web.js, /js/reserva.js]
 <section class="seccion seccion--arena preguntas-cortas">
   <div class="envoltorio estrecho">
     <h2 class="centro">Antes de comprar</h2>
-    <details><summary>¿Cuánto cuesta el envío y cuándo llega?</summary><p>En la península, 3,90 €: preparamos la caja en 1 o 2 días laborables y Correos la lleva a vuestra casa en 2 o 3 más. A Baleares, 5,90 €, en 4 a 6 días laborables. Si vivís en Asturias, podéis recogerlo en mano sin coste. Lo veréis todo antes de pagar.</p></details>
+    <details><summary>¿Cuánto cuesta el envío y cuándo llega?</summary><p>{% if site.data.venta.envios_desde != "" %}Los primeros salen a partir del {{ site.data.venta.envios_desde }}: los días de abajo cuentan desde entonces. {% endif %}En la península, 3,90 €: preparamos la caja en 1 o 2 días laborables y Correos la lleva a vuestra casa en 2 o 3 más. A Baleares, 5,90 €, en 4 a 6 días laborables. Si vivís en Asturias, podéis recogerlo en mano sin coste. Lo veréis todo antes de pagar.</p></details>
     <details><summary>¿Para qué edad es?</summary><p>Para niños de 3 a 6 años. Los que aún no saben leer lo siguen solo mirando las ilustraciones.</p></details>
     <details><summary>¿Es para regalar?</summary><p>Sí. Llega en su caja, listo para dar. Al comprar nos decís el nombre de los niños y lo escribimos en su sobre.</p></details>
     <details><summary>¿Y si no os convence?</summary><p>Tenéis 14 días desde que lo recibís para devolverlo. Escribidnos y os contamos cómo.</p></details>

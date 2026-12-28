@@ -23,5 +23,5 @@
     ir(0);
   }
   /* Hasta que exista el enlace de pago de Stripe, el botón no lleva a ningún sitio */
-  document.querySelectorAll('[data-stripe]').forEach(function (a) { if (a.getAttribute('href') === '#') a.addEventListener('click', function (e) { e.preventDefault(); a.textContent = 'Disponible el 6 de enero'; }); });
+  document.querySelectorAll('[data-stripe]').forEach(function (a) { if (a.getAttribute('href') === '#') a.addEventListener('click', function (e) { e.preventDefault(); a.textContent = 'Muy pronto'; }); });
 })();
