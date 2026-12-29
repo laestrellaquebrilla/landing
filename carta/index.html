@@ -109,9 +109,9 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
       <p id="web"></p>
       <p id="origen">Todo empezó con una historia que escribí a mi hija Sofía para hablarle de los Reyes Magos y la estrella que los guió hasta Belén. Esa historia se quedó en casa, pero nos dejó el nombre y la forma de contar las cosas grandes.</p>
       <p id="nacio"><strong>Así nació La Estrella que Brilla.</strong></p>
-      <p>Es una editorial de cuentos sencillos sobre cosas grandes, para acercar la fe a los más pequeños. Los escribo y los dibujo yo.</p>
+      <p>Hace unos meses la convertí en una editorial de cuentos sencillos sobre cosas grandes, para acercar la fe a los más pequeños.</p>
+      <p>El primero se llama <em>Las tres montañas hermanas</em>, y es un cuento sobre <em>esperar</em> y <em>confiar</em>. Lo he escrito y dibujado para niños de 3 a 6 años (y también para los mayores que aún estamos aprendiendo).</p>
       <p id="porque"></p>
-      <p>El primer cuento se llama <em>Las tres montañas hermanas</em> y habla de <em>esperar</em>. Es para niños de 3 a 6 años (y también para los mayores que aún estamos <em>aprendiendo a esperar</em>).</p>
       <p id="cierre"></p>
       <img class="firma" src="/img/correo/firma-paula.png" alt="Paula" width="420" height="365">
       <img class="zapatos" src="zapatos.webp" alt="Un par de zapatos de mayor y un par de zapatos de niño, preparados para los Reyes" width="900" height="354">
@@ -140,9 +140,9 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
   $('nombre').textContent='Una carta para '+n;
   $('saludo').textContent=n==='vuestra casa'?'Querida familia:':({chica:'Querida ',chico:'Querido '}[v]||'Queridos ')+n+':';
   $('toca').textContent=uno?'Toca el sobre para abrirla.':'Tocad el sobre para abrirla.';
-  $('web').textContent=`Hoy hemos abierto la web de La Estrella que Brilla, y ${uno?(v==='chica'?'eres de las primeras':'eres de los primeros'):'sois de los primeros'} en entrar.`;
+  $('web').innerHTML=`A mí también me ha costado esperar para poder ${uno?'contarte':'contaros'} que hoy, por fin, <strong>La Estrella que Brilla abre sus puertas.</strong> ${v==='chica'?'Eres de las primeras':v==='chico'?'Eres de los primeros':'Sois los primeros'} en entrar. Mañana se lo contaré a los demás.`;
   $('porque').textContent=`Por eso, no podía ${uno?'contártelo':'contároslo'} otra noche.`;
-  $('cierre').textContent=uno?'Hoy, deja tú también los zapatos.':'Hoy, dejad también vuestros zapatos.';
+  $('cierre').innerHTML=uno?'Y, <em>si no lo has hecho ya</em>, deja tú también los zapatos.':'Y, <em>si no lo habéis hecho ya</em>, dejad también vuestros zapatos.';
   $('pasar').addEventListener('click',()=>{const o=$('otra');o.hidden=!o.hidden;$('pasar').setAttribute('aria-expanded',!o.hidden);if(!o.hidden)$('quien').focus()});
   $('otra').addEventListener('submit',e=>{
     e.preventDefault();
