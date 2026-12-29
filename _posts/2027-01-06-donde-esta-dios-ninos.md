@@ -50,19 +50,15 @@ Entre los 2 y los 7 años, los niños piensan sobre todo con lo que ven y lo que
 
 Pero hay algo que a mí me tranquilizó mucho. Los niños pequeños no piensan en Dios como si fuera una persona más. En un estudio clásico, los investigadores enseñaron a niños de 3 a 7 años una caja de galletas que en realidad tenía piedras, y les preguntaron qué pensarían que había dentro su madre y Dios. Hacia los 5 años, la mayoría ya sabía que su madre se equivocaría. Pero desde los 3, casi todos decían que Dios sabría lo que había de verdad \[4\]. Es decir: están preparados para entender que Dios es distinto. Lo que necesitan son imágenes que puedan tocar.
 
-Algo que nos ha ayudado mucho en casa ha sido hacernos con un niño Jesús para tener en casa.
-
-No dejamos de recordarle que Jesús está en todas partes pero tener un niño al que poder dar un beso antes de irse a dormir nos ayuda mucho a que esté presente en nuestra vida.
-
-Nosotros tenemos el de Impreso en Belén.
-
 ## Lo que nos sirve en casa
 
-**Preguntar antes de contestar.** «¿Y tú dónde crees que está?». Es lo que me hubiera gustado preguntarle antes de yo explicarle nada. Muchas veces su respuesta nos dice qué están pensando de verdad. Creo que preguntarles, sobre cualquier cosa, es una manera muy bonita de conocerles mejor.
+**Nuestro niño Jesús.** Algo que nos ha ayudado mucho en casa ha sido hacernos con un niño Jesús para tener en casa. No dejamos de recordarle que Jesús está en todas partes, pero tener un Niño al que poder dar un beso antes de irse a dormir nos ayuda mucho a que esté presente en nuestra vida.
+
+Nosotros tenemos el de Impreso en Belén. El Niño va en su cuna y a Sofía y a Lucas les encanta darle un beso y volverle a colocar en su lugar. 
+
+**Preguntar antes de contestar.** «¿Y tú dónde crees que está?». Es lo que me hubiera gustado preguntarle antes de yo explicarle nada. Muchas veces su respuesta nos dice qué están pensando de verdad. Creo que preguntarles, sobre cualquier cosa, es una manera muy bonita de conocerles mejor y hacer sentir que lo que piensan también importa. Quiero aquí añadir algo de psicología infantil. 
 
 **Usar algo que no se ve, pero se nota.** El viento no lo vemos, pero vemos cómo mueve las hojas de los árboles. Con Dios pasa algo parecido: no lo vemos, pero vemos lo que hace. Es solo una imagen, y conviene decirlo así: Dios no es el viento.
-
-**Explicar el cielo sin nubes.** «El cielo es estar con Dios. Y Dios también está aquí, en casa, y dentro de ti.»
 
 **Hablarle juntos.** Si Dios está cerca, se le puede hablar en cualquier momento. Jesús dijo que el Padre «ve en lo secreto» (Mt 6,6) \[2\]: no hace falta un sitio especial ni palabras difíciles. Una frase antes de dormir basta.
 
