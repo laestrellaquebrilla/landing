@@ -3,7 +3,7 @@ layout: web
 permalink: /
 title: Cuentos cristianos para niños de 3 a 6 años
 description: Historias para descubrir la fe desde pequeños. Cuentos ilustrados a mano para niños de 3 a 6 años, impresos en España.
-image: /img/portada.jpg
+image: /img/compartir-inicio.jpg
 menu: inicio
 clase: pagina-inicio
 scripts: [/js/aviso-libro.js]
@@ -14,16 +14,27 @@ scripts: [/js/aviso-libro.js]
       <h1>Cuentos sencillos sobre cosas grandes</h1>
       <p class="ini-sub">Historias para descubrir la fe desde pequeños</p>
       <div class="ini-botones">
-        <a class="boton boton--dorado" href="/las-tres-montanas-hermanas/">Conocer el primer cuento</a>
+        <a class="boton boton--dorado" href="#cuentos">Conocer nuestros cuentos</a>
         <a class="enlace-mali enlace-claro" href="/quienes-somos/">Detrás de los cuentos</a>
       </div>
     </div>
-    <a class="ini-libro" href="/las-tres-montanas-hermanas/"><img src="/img/portada.jpg" alt="Portada de Las tres montañas hermanas" width="1000" height="1000"></a>
+    <a class="ini-libro ini-libros" href="#cuentos"><img src="/img/tres-cuentos.webp" alt="Portadas de Las tres montañas hermanas, La zarzamora y El barco reluciente" width="1446" height="512"></a>
   </div>
 </section>
 <div class="ini-montanas" aria-hidden="true"><img src="/img/montanas.webp" alt="" width="1280" height="789"><img class="ini-sol" src="/img/sol.png" alt="" width="230" height="230"></div>
 
-<section class="seccion seccion--arena ini-cuento">
+<section class="seccion pilares">
+  <div class="envoltorio">
+    <h2 class="centro">Así son nuestros cuentos</h2>
+    <div class="pilares-lista">
+      <div>{% include dibujo.html img="lo-grande" texto="Una estrella grande brilla sobre unas colinas pequeñas" %}<h3>Lo grande, a su medida</h3><p>Creemos que las grandes verdades de la fe también son para los más pequeños. Por eso las convertimos en cuentos que ellos sí pueden entender.</p></div>
+      <div>{% include dibujo.html img="buen-cuento" texto="Un libro abierto del que sale una estrella" %}<h3>Primero, un buen cuento para niños</h3><p>Historias sencillas, visuales y bonitas, para que las disfruten de verdad y pidan leerlas <em>otra vez</em>.</p></div>
+      <div>{% include dibujo.html img="leer-juntos" texto="Una estrella grande y otra pequeña brillan juntas" %}<h3>También para los mayores</h3><p>Al final, una página para vosotros: para seguir hablando en casa de lo que habéis leído juntos y para que la historia os acompañe también en vuestra fe.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--arena ini-cuento" id="cuentos">
   <div class="envoltorio">
     <a href="/las-tres-montanas-hermanas/" class="ini-cuento-img"><img src="/img/escena-01.jpg" alt="Tres montañas hermanas, una al lado de otra, bajo el sol" width="900" height="900" loading="lazy"></a>
     <div>
@@ -35,17 +46,6 @@ scripts: [/js/aviso-libro.js]
       <div class="ini-botones">
         <a class="boton" href="/las-tres-montanas-hermanas/">Ver el cuento por dentro</a>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="seccion pilares">
-  <div class="envoltorio">
-    <h2 class="centro">Así son nuestros cuentos</h2>
-    <div class="pilares-lista">
-      <div>{% include dibujo.html img="lo-grande" texto="Una estrella grande brilla sobre unas colinas pequeñas" %}<h3>Lo grande, a su medida</h3><p>Creemos que las grandes verdades de la fe también son para los más pequeños. Por eso las convertimos en cuentos que ellos sí pueden entender.</p></div>
-      <div>{% include dibujo.html img="buen-cuento" texto="Un libro abierto del que sale una estrella" %}<h3>Primero, un buen cuento para niños</h3><p>Historias sencillas, visuales y bonitas, para que las disfruten de verdad y pidan leerlas <em>otra vez</em>.</p></div>
-      <div>{% include dibujo.html img="leer-juntos" texto="Una estrella grande y otra pequeña brillan juntas" %}<h3>También para los mayores</h3><p>Al final, una página para vosotros: para seguir hablando en casa de lo que habéis leído juntos y para que la historia os acompañe también en vuestra fe.</p></div>
     </div>
   </div>
 </section>
