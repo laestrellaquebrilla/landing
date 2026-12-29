@@ -10,8 +10,6 @@ published: false
 ---
 > «Mamá, ¿dónde está Dios?»
 
-\[VUESTRA CASA: quién lo preguntó, Sofía o Lucas, cuántos años tenía, dónde estabais (en el coche, en la bañera, antes de dormir) y qué contestaste tú en ese momento. Dos o tres líneas. Si te pilló por sorpresa, mejor: a todas nos pasa.\]
-
 Una noche, después de rezar, le dije a Sofía que le dijera «Buenas noches» a Jesús, José y María antes de irnos a dormir. Ella me miró sorprendida y me dijo: "¡Pero si Jesús no está aquí" y me preguntó: 
 
 > «¿Dónde está Jesús?»
