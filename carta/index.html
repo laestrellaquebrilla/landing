@@ -112,6 +112,7 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
       <p id="porque"></p>
       <p>Hace unos meses la convertí en una editorial de cuentos sencillos sobre cosas grandes, para acercar la fe a los más pequeños.</p>
       <p>El primero se llama <em>Las tres montañas hermanas</em>, y es un cuento sobre <em>esperar</em> y <em>confiar</em>. Lo he escrito y dibujado para niños de 3 a 6 años (y también para los mayores que aún estamos aprendiendo).</p>
+      <p id="puerta"></p>
       <p id="cierre"></p>
       <img class="firma" src="/img/correo/firma-paula.png" alt="Paula" width="420" height="365">
       <img class="zapatos" src="zapatos.webp" alt="Un par de zapatos de mayor y un par de zapatos de niño, preparados para los Reyes" width="900" height="354">
@@ -142,6 +143,7 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
   $('toca').textContent=uno?'Toca el sobre para abrirla.':'Tocad el sobre para abrirla.';
   $('web').innerHTML=`A mí también me ha costado esperar para poder ${uno?'contarte':'contaros'} que hoy, por fin, <strong>La Estrella que Brilla abre sus puertas.</strong> ${v==='chica'?'Eres de las primeras':v==='chico'?'Eres de los primeros':'Sois los primeros'} en entrar en la web. Mañana se lo contaré a los demás.`;
   $('porque').textContent=`Por eso, no podía ${uno?'contártelo':'contároslo'} otra noche.`;
+  $('puerta').textContent=uno?'La puerta ya está abierta: entra cuando quieras.':'La puerta ya está abierta: entrad cuando queráis.';
   $('cierre').innerHTML=uno?'Y, <em>si no lo has hecho ya</em>, deja tú también los zapatos.':'Y, <em>si no lo habéis hecho ya</em>, dejad también vuestros zapatos.';
   $('pasar').addEventListener('click',()=>{const o=$('otra');o.hidden=!o.hidden;$('pasar').setAttribute('aria-expanded',!o.hidden);if(!o.hidden)$('quien').focus()});
   $('otra').addEventListener('submit',e=>{
