@@ -12,7 +12,7 @@ published: false
 
 \[VUESTRA CASA: quién lo preguntó, Sofía o Lucas, cuántos años tenía, dónde estabais (en el coche, en la bañera, antes de dormir) y qué contestaste tú en ese momento. Dos o tres líneas. Si te pilló por sorpresa, mejor: a todas nos pasa.\]
 
-Una noche, después de rezar, le dije a Sofía que le dijera «Buenas noches» a Jesús, José y María antes de irnos a dormir. Entonces ella me miró sorprendida y me dijo: "¡Jesús no está aquí" y me preguntó: 
+Una noche, después de rezar, le dije a Sofía que le dijera «Buenas noches» a Jesús, José y María antes de irnos a dormir. Ella me miró sorprendida y me dijo: "¡Pero si Jesús no está aquí" y me preguntó: 
 
 > «¿Dónde está Jesús?»
 
@@ -20,7 +20,13 @@ Yo, primeriza, le dije que Jesús estaba en el cielo y señalé hacia arriba.
 
 Entonces ella me respondió, muy segura, que estaba el techo y que no se veía. 
 
-Es una de las primeras preguntas grandes que hacen los niños, y suele llegar cuando menos lo esperamos. No hace falta tener una respuesta perfecta. Hace falta una que sea verdad y que ellos puedan entender.
+Entonces le dije que Dios estaba en todas partes pero, claro, después de mi primera respuesta, esta segunda explicación no le convenció demasiado. 
+
+Creía que el tema se había quedado ahí, pero días después, mientras íbamos en el coche al colegio y tras un rato en silencio mirando por la ventana dijo: «Jesús está en el cielo». 
+
+Los niños entienden mucho más de lo que imaginamos. Y lo recuerdan. 
+
+Esta una de las primeras preguntas grandes que hacen los niños, y suele llegar cuando menos lo esperamos. No hace falta tener una respuesta perfecta y no pasa nada si a la primera te pilló desprevenida. Solo hace falta una que sea verdad y que ellos puedan entender.
 
 ## Una respuesta corta para hoy
 
@@ -36,13 +42,19 @@ La Iglesia enseña que Dios es mucho más grande que todo lo que ha creado y, a 
 
 El salmo 139 lo cuenta con imágenes que un niño entiende muy bien: «Si escalo el cielo, allí estás tú; si me acuesto en el abismo, allí te encuentro» (Sal 139,8) \[2\].
 
-¿Y el cielo? Cuando rezamos «Padre nuestro, que estás en el cielo», no hablamos de un sitio encima de las nubes. El Catecismo explica que el cielo «no designa un lugar, sino la majestad de Dios y su presencia en el corazón de los justos» \[1\]. Dicho para un niño: el cielo es estar con Dios.
+¿Y el cielo? Cuando rezamos «Padre nuestro, que estás en el cielo», no hablamos de un sitio encima de las nubes. El Catecismo explica que el cielo «no designa un lugar, sino la majestad de Dios y su presencia en el corazón de los justos» \[1\]. **Dicho para un niño:** **el cielo es estar con Dios**.
 
 ## Cómo piensa un niño de 3 a 6 años
 
-Entre los 2 y los 7 años, los niños piensan sobre todo con lo que ven y lo que tocan. Jean Piaget llamó a esta etapa preoperacional: todavía les cuesta lo abstracto y se fían mucho de las apariencias \[3\]. Por eso, si decimos «Dios está en el cielo», es muy fácil que se lo imaginen sentado en una nube, y que pregunten por qué no se cae.
+Entre los 2 y los 7 años, los niños piensan sobre todo con lo que ven y lo que tocan. Jean Piaget llamó a esta etapa preoperacional: todavía les cuesta lo abstracto y se fían mucho de las apariencias \[3\]. Por eso, si decimos **«Dios está en el cielo»**, es muy fácil que se lo imaginen sentado en una nube, y que pregunten por qué no se cae o que un techo encima de nuestras cabezas nos impide *verle*. 
 
 Pero hay algo que a mí me tranquilizó mucho. Los niños pequeños no piensan en Dios como si fuera una persona más. En un estudio clásico, los investigadores enseñaron a niños de 3 a 7 años una caja de galletas que en realidad tenía piedras, y les preguntaron qué pensarían que había dentro su madre y Dios. Hacia los 5 años, la mayoría ya sabía que su madre se equivocaría. Pero desde los 3, casi todos decían que Dios sabría lo que había de verdad \[4\]. Es decir: están preparados para entender que Dios es distinto. Lo que necesitan son imágenes que puedan tocar.
+
+Algo que nos ha ayudado mucho en casa ha sido hacernos con un niño Jesús para tener en casa. 
+
+No dejamos de recordarle que Jesús está en todas partes pero tener un niño al que poder dar un beso antes de irse a dormir nos ayuda mucho a que esté presente en nuestra vida. 
+
+Nosotros tenemos el de Impreso en Belén. 
 
 ## Lo que nos sirve en casa
 
