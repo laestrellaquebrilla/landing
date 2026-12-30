@@ -7,11 +7,12 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
   var btn = document.getElementById('enviar');
   function decir(texto, error) { msg.textContent = texto; msg.className = 'mensaje' + (error ? ' mensaje--error' : ''); }
 
+  form.permiso.addEventListener('change', function () { if (form.permiso.checked && form.permiso.closest('.permiso').classList.contains('permiso--falta')) { form.permiso.closest('.permiso').classList.remove('permiso--falta'); decir(''); } });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var email = form.email.value.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisad el correo: parece que le falta algo.', true); form.email.focus(); return; }
-    if (!form.permiso.checked) { decir('Marcad la casilla para que podamos escribiros.', true); return; }
+    if (!form.permiso.checked) { form.permiso.closest('.permiso').classList.add('permiso--falta'); decir('Solo falta un paso: marcad la casilla y podremos escribiros.', true); return; }
 
     var gracias = 'Gracias por estar aquí desde el principio.';
     if (!MAILERLITE.cuenta || !MAILERLITE.formulario) { decir('Vista previa: así se verá el mensaje. ' + gracias); return; }

@@ -6,11 +6,12 @@
   document.querySelectorAll('.form-aviso-libro').forEach(function (form) {
     var msg = form.querySelector('.mensaje'), btn = form.querySelector('button[type=submit]');
     function decir(t, e) { msg.textContent = t; msg.className = 'mensaje' + (e ? ' mensaje--error' : ''); }
+    form.permiso.addEventListener('change', function () { if (form.permiso.checked && form.permiso.closest('.permiso').classList.contains('permiso--falta')) { form.permiso.closest('.permiso').classList.remove('permiso--falta'); decir(''); } });
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var email = form.email.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisad el correo: parece que le falta algo.', true); form.email.focus(); return; }
-      if (!form.permiso.checked) { decir('Marcad la casilla para que podamos escribiros.', true); return; }
+      if (!form.permiso.checked) { form.permiso.closest('.permiso').classList.add('permiso--falta'); decir('Solo falta un paso: marcad la casilla y podremos escribiros.', true); return; }
       btn.disabled = true;
       var d = new FormData();
       d.append('fields[email]', email); d.append('ml-submit', '1'); d.append('anticsrf', 'true');
