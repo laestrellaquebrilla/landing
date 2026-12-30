@@ -65,7 +65,10 @@ mark { background: #F5B63966; color: inherit; padding: 0 .2em; }
 .permiso { display: flex; gap: .6rem; align-items: flex-start; font-size: .98rem; line-height: 1.45; }
 .permiso input { width: 22px; height: 22px; margin-top: 2px; flex-shrink: 0; accent-color: var(--azul); }
 .mensaje { font-size: 1.05rem; min-height: 1.4em; }
-.mensaje--error { color: #9B2C1F; }
+/* Los avisos van en azul, con la estrella delante. La casilla sin marcar se destaca en amarillo claro hasta que se marca. */
+.mensaje--error::before { content: ''; display: inline-block; width: 1.1em; height: 1.1em; margin-right: .4em; vertical-align: -.18em; background: url(/img/estrella.png) center / contain no-repeat; }
+.permiso--falta { background: #FBE6B8; border-radius: 6px; box-shadow: 0 0 0 .55rem #FBE6B8; }
+.permiso--falta input { outline: 3px solid var(--dorado); outline-offset: 1px; border-radius: 3px; }
 
 /* ===== Cosas grandes ===== */
 .cg-banda { background: var(--azul); color: var(--papel); text-align: center; padding: clamp(3rem, 7vw, 4.5rem) 0 clamp(7rem, 12vw, 9rem); }
@@ -311,7 +314,6 @@ details p { margin-top: .6rem; }
 .aviso-web .texto img { width: 54px; }
 .aviso-web form { background: #fff; color: var(--azul); border-radius: 20px; padding: clamp(1.3rem, 4vw, 2rem); display: grid; gap: 1rem; box-shadow: 0 20px 50px rgba(0,0,0,.18); }
 .aviso-web.seccion--azul .mensaje { color: var(--azul); }
-.aviso-web.seccion--azul .mensaje--error { color: #9B2C1F; }
 .aviso-web .mensaje:empty { display: none; }
 @media (max-width: 860px) { .aviso-web .envoltorio { grid-template-columns: minmax(0, 1fr); } }
 .hasta-web { padding-block: 0 3.5rem; text-align: center; }
@@ -669,5 +671,4 @@ details.proximo-aviso { margin-top: auto; padding: .8rem 0 0; border: 0; }
 .form-aviso-libro .campo input { width: 100%; min-width: 0; box-sizing: border-box; }
 .form-aviso-libro .mensaje:empty { display: none; }
 .coleccion .proximo .form-aviso-libro .mensaje, .coleccion .proximo .aviso-hecho { margin: 0; max-width: none; color: var(--azul); }
-.coleccion .proximo .form-aviso-libro .mensaje--error { color: #9B2C1F; }
 .coleccion .proximo .aviso-hecho { font-style: italic; font-size: 1.15rem; text-align: center; }

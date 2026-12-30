@@ -6,11 +6,12 @@ var MAILERLITE_CG = { cuenta: '2096244', formulario: '207012193511671291' };
     var msg = form.querySelector('.mensaje');
     var btn = form.querySelector('button[type=submit]');
     function decir(texto, error) { msg.textContent = texto; msg.className = 'mensaje' + (error ? ' mensaje--error' : ''); }
+    form.permiso.addEventListener('change', function () { if (form.permiso.checked && form.permiso.closest('.permiso').classList.contains('permiso--falta')) { form.permiso.closest('.permiso').classList.remove('permiso--falta'); decir(''); } });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var email = form.email.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { decir('Revisa el correo: parece que le falta algo.', true); form.email.focus(); return; }
-      if (!form.permiso.checked) { decir('Marca la casilla para que pueda escribirte.', true); return; }
+      if (!form.permiso.checked) { form.permiso.closest('.permiso').classList.add('permiso--falta'); decir('Solo falta un paso: marca la casilla y podré escribirte.', true); return; }
       if (!MAILERLITE_CG.formulario) { decir('Vista previa: todavía no guarda correos. Al apuntarse se abrirá la página de gracias.'); return; }
       btn.disabled = true; btn.classList.add('enviando');
       var datos = new FormData();
