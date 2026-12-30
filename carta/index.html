@@ -71,6 +71,8 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
 #otra:not([hidden]){display:grid;gap:12px;margin-top:4px}
 #quien{font:1.15rem/1.3 Cardo,serif;padding:13px 18px;border:0;border-radius:12px;background:#FFFDF7;color:var(--azul);text-align:center;width:100%}
 #quien::placeholder{color:#5B6B7C;font-style:italic}
+.antes{margin:14px 0 0;font-size:1.05rem;font-style:italic}
+.antes a{color:inherit;text-underline-offset:3px}
 #final{height:calc(min(100vw,480px,54svh)*.617 + 190px);position:relative}
 #final .guia{position:absolute;left:50%;top:58px;width:92px;margin-left:-46px;transform:translate(-46vw,-190px) scale(.4);opacity:0;transition:transform 2.4s cubic-bezier(.25,.6,.3,1),opacity .8s;filter:drop-shadow(0 0 26px #F9E3AE88)}
 #final .guia.llega{transform:none;opacity:1}
@@ -125,6 +127,7 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
         <input id="quien" type="text" maxlength="40" autocomplete="off" placeholder="Marta y Luis">
         <button type="submit">Enviarla por WhatsApp</button>
       </form>
+      <p class="antes"><span id="conocia"></span> La Estrella que Brilla, <a href="https://www.laestrellaquebrilla.com/por-que-ha-cambiado/"><span id="cuento"></span> por qué ha cambiado</a>.</p>
     </div>
     <div id="final"><img class="guia" id="guia" src="estrella.webp" alt=""></div>
   </article>
@@ -143,6 +146,8 @@ body::after{content:'';position:absolute;inset:auto 0 0;height:min(14vw,68px);ba
   $('toca').textContent=uno?'Toca el sobre para abrirla.':'Tocad el sobre para abrirla.';
   $('web').innerHTML=`A mí también me ha costado esperar para poder ${uno?'contarte':'contaros'} que hoy, por fin, <strong>La Estrella que Brilla abre sus puertas.</strong> ${v==='chica'?'Eres de las primeras':v==='chico'?'Eres de los primeros':'Sois los primeros'} en entrar en la web. Mañana se lo contaré a los demás.`;
   $('porque').textContent=`Por eso, no podía ${uno?'contártelo':'contároslo'} otra noche.`;
+  $('conocia').textContent=uno?'Si ya conocías':'Si ya conocíais';
+  $('cuento').textContent=uno?'te cuento':'os cuento';
   $('puerta').textContent=uno?'La puerta ya está abierta: entra cuando quieras.':'La puerta ya está abierta: entrad cuando queráis.';
   $('cierre').innerHTML=uno?'Y, <em>si no lo has hecho ya</em>, deja tú también los zapatos.':'Y, <em>si no lo habéis hecho ya</em>, dejad también vuestros zapatos.';
   $('pasar').addEventListener('click',()=>{const o=$('otra');o.hidden=!o.hidden;$('pasar').setAttribute('aria-expanded',!o.hidden);if(!o.hidden)$('quien').focus()});
