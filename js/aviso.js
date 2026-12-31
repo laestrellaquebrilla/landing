@@ -26,7 +26,7 @@ var MAILERLITE = { cuenta: '2096244', formulario: '205408710353225134' };
     fetch('https://assets.mailerlite.com/jsonp/' + MAILERLITE.cuenta + '/forms/' + MAILERLITE.formulario + '/subscribe', { method: 'POST', body: datos })
       .then(function (r) { return r.json(); })
       .then(function (r) {
-        if (r && r.success) { form.reset(); decir(gracias); window.location.href = 'gracias.html'; }
+        if (r && r.success) { if (window.medir) window.medir('se apuntan'); form.reset(); decir(gracias); window.location.href = 'gracias.html'; }
         else { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); }
       })
       .catch(function () { decir('No hemos podido guardar vuestro correo. Probad otra vez en un momento.', true); })
