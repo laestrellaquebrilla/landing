@@ -19,6 +19,7 @@
         .then(function (r) { return r.json(); })
         .then(function (r) {
           if (!r || !r.success) throw new Error('MailerLite no ha aceptado el correo');
+          if (window.medir) window.medir('se apuntan al aviso de un próximo cuento');
           var p = document.createElement('p');
           p.className = 'aviso-hecho'; p.tabIndex = -1; p.textContent = 'Hecho. El día que salga, os escribimos.';
           form.replaceWith(p); p.focus();
