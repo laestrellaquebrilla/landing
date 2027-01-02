@@ -8,6 +8,11 @@ lista:
     estrellas: 5
     fecha: 2026-12-25
     origen: regalo
+  - texto: "Es un cuento que no les deja indiferente!\nLes hace pensar, sentir varias emociones\nY aunque no todo lo entienden como los mayores, da pie a muchas conversaciones dependiendo de la edad del niño.\nEl formato es maravilloso.\nGracias!"
+    firma: "Laura"
+    estrellas: 5
+    fecha: 2027-01-01
+    origen: regalo
 #  - texto: "…"
 #    firma: "…"
 #    estrellas: 5
